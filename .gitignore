@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+# Local consultation data, generated evidence and exports
+artifacts/
+docs/knowledge_visualization/
+*.prof
+.env
+.env.*
+consultation*.json
+private/

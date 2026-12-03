@@ -1,0 +1,32 @@
+{
+  "original_rules": 310,
+  "new_B08_rules": 8,
+  "source_records": 346,
+  "master_families": 240,
+  "multi_branch_families": 39,
+  "source_records_in_multi_branch_families": 145,
+  "singleton_families": 201,
+  "palette_count": 348,
+  "swatches": 1032,
+  "mood_profiles": 26,
+  "input_fields": 82,
+  "module_counts": {
+    "Elicitation": 8,
+    "Composition": 35,
+    "Geometry": 8,
+    "Lighting": 28,
+    "Validation": 10,
+    "Accessibility": 14,
+    "Materials": 23,
+    "Context": 23,
+    "Decision": 8,
+    "Daylight": 19,
+    "Colour science": 16,
+    "Safety": 2,
+    "Function": 24,
+    "Regional style": 17,
+    "Palette retrieval": 5
+  },
+  "regional_theme_profiles": 3,
+  "new_B12_rules": 28
+}

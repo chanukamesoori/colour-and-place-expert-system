@@ -1,0 +1,3714 @@
+[
+  {
+    "id": "MR-001",
+    "module": "Elicitation",
+    "status": "advisory_only",
+    "rules": [
+      "personal-exclusion"
+    ],
+    "linked_source_branches": [
+      "B05-R013"
+    ],
+    "deferred_source_branches": [
+      "B01-R001",
+      "B02-R034",
+      "B07-R033",
+      "B11-R016"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-002",
+    "module": "Elicitation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R002",
+      "B02-R033",
+      "B05-R014",
+      "B05-R015"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-003",
+    "module": "Elicitation",
+    "status": "partially_implemented",
+    "rules": [
+      "ask-room_type",
+      "ask-activity",
+      "ask-spatial_goal",
+      "ask-daylight_level",
+      "ask-theme",
+      "ask-mood",
+      "ask-retained_material",
+      "ask-excluded_family",
+      "ask-glare",
+      "ask-critical_boundary",
+      "ask-occupancy_period",
+      "ask-local_safety_status",
+      "ask-spatial_priority",
+      "ask-mood_priority",
+      "ask-exclusion_scope",
+      "ask-moisture_exposure",
+      "ask-cleaning_frequency",
+      "ask-substrate_condition",
+      "ask-slip_suitability",
+      "ask-moisture_suitability",
+      "ask-boundary_visibility",
+      "ask-finish_washability",
+      "ask-window_orientation",
+      "ask-direct_sun",
+      "ask-shading",
+      "ask-cct_k",
+      "ask-cri_ra",
+      "ask-courtyard_visible",
+      "ask-acoustic_suitability",
+      "ask-retained_wall",
+      "ask-retained_ceiling",
+      "ask-retained_floor",
+      "ask-retained_accent",
+      "explicit-uncertainty",
+      "ask-colour_relationship",
+      "ask-daylight_obstruction",
+      "ask-window_arrangement",
+      "ask-exterior_reflection",
+      "ask-task_location"
+    ],
+    "linked_source_branches": [
+      "B01-R067",
+      "B02-R012",
+      "B04-R006"
+    ],
+    "deferred_source_branches": [
+      "B05-R016"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-004",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R012",
+      "B05-R017"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-005",
+    "module": "Composition",
+    "status": "advisory_only",
+    "rules": [
+      "energetic-guidance"
+    ],
+    "linked_source_branches": [
+      "B05-R023"
+    ],
+    "deferred_source_branches": [
+      "B01-R013",
+      "B07-R021"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-006",
+    "module": "Composition",
+    "status": "advisory_only",
+    "rules": [
+      "surface-proportions"
+    ],
+    "linked_source_branches": [
+      "B03-R013"
+    ],
+    "deferred_source_branches": [
+      "B01-R015",
+      "B03-R009",
+      "B03-R010"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-007",
+    "module": "Composition",
+    "status": "advisory_only",
+    "rules": [
+      "dramatic-guidance"
+    ],
+    "linked_source_branches": [
+      "B05-R010"
+    ],
+    "deferred_source_branches": [
+      "B01-R014",
+      "B05-R021"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-008",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R006",
+      "B05-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-009",
+    "module": "Geometry",
+    "status": "advisory_only",
+    "rules": [
+      "deeper-room",
+      "shorter-room"
+    ],
+    "linked_source_branches": [
+      "B01-R021",
+      "B01-R022"
+    ],
+    "deferred_source_branches": [
+      "B01-R026",
+      "B01-R027",
+      "B05-R012"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-010",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "rendering-independent"
+    ],
+    "linked_source_branches": [
+      "B01-R028"
+    ],
+    "deferred_source_branches": [
+      "B06-R024",
+      "B06-R025"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-011",
+    "module": "Validation",
+    "status": "advisory_only",
+    "rules": [
+      "sample-context"
+    ],
+    "linked_source_branches": [
+      "B03-R015"
+    ],
+    "deferred_source_branches": [
+      "B01-R029",
+      "B04-R020",
+      "B06-R040",
+      "B07-R028",
+      "B07-R034",
+      "B10-R017",
+      "B12-R028"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-012",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "direct-glare",
+      "sun-shading"
+    ],
+    "linked_source_branches": [
+      "B06-R032"
+    ],
+    "deferred_source_branches": [
+      "B01-R032",
+      "B02-R018",
+      "B07-R006",
+      "B07-R029"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-013",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "reflected-glare",
+      "dark-gloss",
+      "washable-wall-glare-tradeoff"
+    ],
+    "linked_source_branches": [
+      "B01-R031",
+      "B06-R021",
+      "B12-R004",
+      "B12-R010"
+    ],
+    "deferred_source_branches": [
+      "B02-R025",
+      "B06-R022",
+      "B07-R022",
+      "B07-R023",
+      "B07-R030"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-014",
+    "module": "Accessibility",
+    "status": "partially_implemented",
+    "rules": [
+      "ask-visual_review",
+      "visual-detail-review"
+    ],
+    "linked_source_branches": [
+      "B02-R019",
+      "B02-R021"
+    ],
+    "deferred_source_branches": [
+      "B01-R034",
+      "B02-R014",
+      "B06-R004"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-015",
+    "module": "Accessibility",
+    "status": "advisory_only",
+    "rules": [
+      "adaptation-transition-review"
+    ],
+    "linked_source_branches": [
+      "B02-R027",
+      "B06-R003",
+      "B09-R014"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-016",
+    "module": "Accessibility",
+    "status": "advisory_only",
+    "rules": [
+      "boundary-first"
+    ],
+    "linked_source_branches": [
+      "B04-R019"
+    ],
+    "deferred_source_branches": [
+      "B01-R016",
+      "B05-R006",
+      "B06-R013"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-017",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "retained-timber"
+    ],
+    "linked_source_branches": [
+      "B12-R019"
+    ],
+    "deferred_source_branches": [
+      "B01-R035",
+      "B01-R037",
+      "B02-R003",
+      "B03-R007",
+      "B10-R007",
+      "B10-R008"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-018",
+    "module": "Validation",
+    "status": "advisory_only",
+    "rules": [
+      "large-samples"
+    ],
+    "linked_source_branches": [
+      "B03-R011"
+    ],
+    "deferred_source_branches": [
+      "B07-R020",
+      "B09-R015"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-019",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R001",
+      "B04-R002",
+      "B04-R004",
+      "B04-R005",
+      "B05-R011",
+      "B07-R031",
+      "B09-R005",
+      "B09-R006"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-020",
+    "module": "Context",
+    "status": "advisory_only",
+    "rules": [
+      "fine-pattern",
+      "distance-review"
+    ],
+    "linked_source_branches": [
+      "B04-R015",
+      "B04-R017",
+      "B09-R008"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-021",
+    "module": "Decision",
+    "status": "partially_implemented",
+    "rules": [
+      "essential-failure-support",
+      "safety-failure-support"
+    ],
+    "linked_source_branches": [
+      "B02-R011",
+      "B12-R013"
+    ],
+    "deferred_source_branches": [
+      "B03-R016"
+    ],
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-022",
+    "module": "Decision",
+    "status": "partially_implemented",
+    "rules": [
+      "select-champion"
+    ],
+    "linked_source_branches": [
+      "B02-R010"
+    ],
+    "deferred_source_branches": [
+      "B08-R007"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-023",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "two-scenes"
+    ],
+    "linked_source_branches": [
+      "B07-R027"
+    ],
+    "deferred_source_branches": [
+      "B02-R017",
+      "B07-R026"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-024",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "deep-room",
+      "uneven-daylight"
+    ],
+    "linked_source_branches": [
+      "B06-R031",
+      "B07-R008"
+    ],
+    "deferred_source_branches": [
+      "B02-R016",
+      "B06-R030",
+      "B07-R009",
+      "B07-R010"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-025",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "tinted-glazing"
+    ],
+    "linked_source_branches": [
+      "B07-R025"
+    ],
+    "deferred_source_branches": [
+      "B06-R033"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-026",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "dim-light-review"
+    ],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R014",
+      "B07-R016",
+      "B11-R008",
+      "B09-R003",
+      "B12-R008"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-027",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R015",
+      "B07-R017"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-028",
+    "module": "Context",
+    "status": "advisory_only",
+    "rules": [
+      "metamerism-review"
+    ],
+    "linked_source_branches": [
+      "B06-R026",
+      "B09-R020"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-029",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R002",
+      "B10-R001",
+      "B10-R002",
+      "B10-R005"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-030",
+    "module": "Colour science",
+    "status": "advisory_only",
+    "rules": [
+      "difference-not-harmony"
+    ],
+    "linked_source_branches": [
+      "B09-R018",
+      "B10-R003"
+    ],
+    "deferred_source_branches": [
+      "B09-R017",
+      "B09-R023",
+      "B10-R004"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-031",
+    "module": "Colour science",
+    "status": "advisory_only",
+    "rules": [
+      "screen-limit"
+    ],
+    "linked_source_branches": [
+      "B09-R001",
+      "B10-R014"
+    ],
+    "deferred_source_branches": [
+      "B09-R019",
+      "B09-R027",
+      "B10-R013",
+      "B10-R016",
+      "B12-R007"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-032",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B08-R001",
+      "B10-R010",
+      "B10-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-033",
+    "module": "Safety",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R006",
+      "B07-R032"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-034",
+    "module": "Function",
+    "status": "advisory_only",
+    "rules": [
+      "task-focus"
+    ],
+    "linked_source_branches": [
+      "B06-R005"
+    ],
+    "deferred_source_branches": [
+      "B01-R046",
+      "B01-R051",
+      "B02-R007"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-035",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R048",
+      "B06-R006"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-036",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R033",
+      "B01-R042",
+      "B08-R002"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-037",
+    "module": "Elicitation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R003"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-038",
+    "module": "Elicitation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R004"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-039",
+    "module": "Elicitation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R005"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-040",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R007"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-041",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-042",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-043",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R010"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-044",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R011"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-045",
+    "module": "Geometry",
+    "status": "partially_implemented",
+    "rules": [
+      "ceiling-higher",
+      "opposite-goals",
+      "ceiling-higher-fit"
+    ],
+    "linked_source_branches": [
+      "B01-R017",
+      "B02-R013"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-046",
+    "module": "Geometry",
+    "status": "partially_implemented",
+    "rules": [
+      "ceiling-lower",
+      "opposite-goals",
+      "ceiling-lower-fit"
+    ],
+    "linked_source_branches": [
+      "B01-R018",
+      "B02-R013"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-047",
+    "module": "Geometry",
+    "status": "advisory_only",
+    "rules": [
+      "wider-room"
+    ],
+    "linked_source_branches": [
+      "B01-R019"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-048",
+    "module": "Geometry",
+    "status": "advisory_only",
+    "rules": [
+      "narrower-room"
+    ],
+    "linked_source_branches": [
+      "B01-R020"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-049",
+    "module": "Geometry",
+    "status": "partially_implemented",
+    "rules": [
+      "grounded-room",
+      "grounded-balance-fit"
+    ],
+    "linked_source_branches": [
+      "B01-R023"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-050",
+    "module": "Geometry",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R024"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-051",
+    "module": "Geometry",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R025"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-052",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R030"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-053",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R036"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-054",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R038",
+      "B12-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-055",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R039"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-056",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R040"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-057",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R041"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-058",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R043"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-059",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R044"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-060",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R045"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-061",
+    "module": "Function",
+    "status": "advisory_only",
+    "rules": [
+      "computer-lrv"
+    ],
+    "linked_source_branches": [
+      "B01-R047"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-062",
+    "module": "Function",
+    "status": "advisory_only",
+    "rules": [
+      "thermal-hot"
+    ],
+    "linked_source_branches": [
+      "B01-R049"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-063",
+    "module": "Function",
+    "status": "advisory_only",
+    "rules": [
+      "thermal-cold"
+    ],
+    "linked_source_branches": [
+      "B01-R050"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-064",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R052"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-065",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R053"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-066",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R054"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-067",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R055"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-068",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R056"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-069",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R057",
+      "B12-R015"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-070",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R058"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-071",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R059"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-072",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R060"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-073",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R061"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-074",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R062"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-075",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R063"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-076",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R064"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-077",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R065"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-078",
+    "module": "Decision",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R066"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-079",
+    "module": "Decision",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B01-R068"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-080",
+    "module": "Elicitation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R001"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-081",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R002"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-082",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R004"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-083",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R005"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-084",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R006"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-085",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-086",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-087",
+    "module": "Decision",
+    "status": "partially_implemented",
+    "rules": [
+      "ask-spatial_priority",
+      "ask-mood_priority",
+      "ask-composition_priority"
+    ],
+    "linked_source_branches": [
+      "B01-R067",
+      "B02-R012"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-088",
+    "module": "Decision",
+    "status": "advisory_only",
+    "rules": [
+      "opposite-goals"
+    ],
+    "linked_source_branches": [
+      "B02-R013"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-089",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R015"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-090",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "visual-detail-review"
+    ],
+    "linked_source_branches": [
+      "B02-R019",
+      "B02-R021"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-091",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R020"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-092",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R022"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-093",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R023"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-094",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R024"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-095",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R026"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-096",
+    "module": "Accessibility",
+    "status": "advisory_only",
+    "rules": [
+      "controls-visibility-review"
+    ],
+    "linked_source_branches": [
+      "B02-R028"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-097",
+    "module": "Accessibility",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R029"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-098",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R030"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-099",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R031"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-100",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B02-R032"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-101",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R001"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-102",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R002"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-103",
+    "module": "Composition",
+    "status": "partially_implemented",
+    "rules": [
+      "tone-objective-fit"
+    ],
+    "linked_source_branches": [
+      "B03-R003"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-104",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R004"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-105",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R005"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-106",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-107",
+    "module": "Palette retrieval",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-108",
+    "module": "Palette retrieval",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B03-R014"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-109",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R003"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-110",
+    "module": "Context",
+    "status": "partially_implemented",
+    "rules": [
+      "ask-retained_wall",
+      "ask-retained_ceiling",
+      "ask-retained_floor",
+      "ask-retained_accent"
+    ],
+    "linked_source_branches": [
+      "B01-R067",
+      "B04-R006"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-111",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R007"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-112",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-113",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-114",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R010"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-115",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R011"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-116",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-117",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R013"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-118",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R014"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-119",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R016"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-120",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B04-R018"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-121",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R001"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-122",
+    "module": "Composition",
+    "status": "partially_implemented",
+    "rules": [
+      "colour-relationship-fit"
+    ],
+    "linked_source_branches": [
+      "B05-R002",
+      "B05-R003",
+      "B05-R004"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-123",
+    "module": "Composition",
+    "status": "partially_implemented",
+    "rules": [
+      "colour-relationship-fit"
+    ],
+    "linked_source_branches": [
+      "B05-R002",
+      "B05-R003",
+      "B05-R004"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-124",
+    "module": "Composition",
+    "status": "partially_implemented",
+    "rules": [
+      "colour-relationship-fit"
+    ],
+    "linked_source_branches": [
+      "B05-R002",
+      "B05-R003",
+      "B05-R004"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-125",
+    "module": "Composition",
+    "status": "advisory_only",
+    "rules": [
+      "calm-complementary-allocation"
+    ],
+    "linked_source_branches": [
+      "B05-R005"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-126",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R007"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-127",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-128",
+    "module": "Elicitation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R018"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-129",
+    "module": "Palette retrieval",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R019"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-130",
+    "module": "Palette retrieval",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R020"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-131",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R022"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-132",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R024"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-133",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R025"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-134",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R026"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-135",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R027"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-136",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R028"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-137",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R029"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-138",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R030"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-139",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R031"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-140",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R032"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-141",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R033"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-142",
+    "module": "Composition",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R034"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-143",
+    "module": "Palette retrieval",
+    "status": "partially_implemented",
+    "rules": [
+      "mood-quiet",
+      "mood-earthy",
+      "mood-drama",
+      "mood-energy"
+    ],
+    "linked_source_branches": [
+      "B05-R035"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-144",
+    "module": "Function",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B05-R036"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-145",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R001"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-146",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R002"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-147",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R007"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-148",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-149",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-150",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "spatial-perimeter-lighting"
+    ],
+    "linked_source_branches": [
+      "B06-R010"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-151",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R011"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-152",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-153",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R016",
+      "B12-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-154",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R017"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-155",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "diffuse-wall-imperfections"
+    ],
+    "linked_source_branches": [
+      "B06-R018"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-156",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R019"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-157",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R020"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-158",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R023"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-159",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R027"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-160",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R028"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-161",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R029"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-162",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R034"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-163",
+    "module": "Lighting",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R035"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-164",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "fixed-task-lighting"
+    ],
+    "linked_source_branches": [
+      "B06-R036"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-165",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "flexible-task-lighting"
+    ],
+    "linked_source_branches": [
+      "B06-R037"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-166",
+    "module": "Lighting",
+    "status": "advisory_only",
+    "rules": [
+      "computer-lrv"
+    ],
+    "linked_source_branches": [
+      "B01-R047"
+    ],
+    "deferred_source_branches": [
+      "B06-R038"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-167",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B06-R039"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-168",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B07-R001"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-169",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "east-west-inquiry"
+    ],
+    "linked_source_branches": [
+      "B07-R002"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-170",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "exterior-obstruction-review"
+    ],
+    "linked_source_branches": [
+      "B07-R003"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-171",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "bright-exterior-reflection"
+    ],
+    "linked_source_branches": [
+      "B07-R004"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-172",
+    "module": "Context",
+    "status": "advisory_only",
+    "rules": [
+      "exterior-colour-cast"
+    ],
+    "linked_source_branches": [
+      "B07-R005"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-173",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "local-sun"
+    ],
+    "linked_source_branches": [
+      "B07-R007"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-174",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B07-R011"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-175",
+    "module": "Daylight",
+    "status": "partially_implemented",
+    "rules": [
+      "validated-daylight-factor"
+    ],
+    "linked_source_branches": [
+      "B07-R012"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-176",
+    "module": "Daylight",
+    "status": "partially_implemented",
+    "rules": [
+      "unvalidated-light-ratio"
+    ],
+    "linked_source_branches": [
+      "B07-R013"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-177",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "courtyard-light-path"
+    ],
+    "linked_source_branches": [
+      "B07-R014"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-178",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B07-R015"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-179",
+    "module": "Daylight",
+    "status": "advisory_only",
+    "rules": [
+      "furniture-daylight-path"
+    ],
+    "linked_source_branches": [
+      "B07-R018"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-180",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B07-R019"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-181",
+    "module": "Daylight",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B07-R024"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-182",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B08-R003"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-183",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B08-R004"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-184",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B08-R005"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-185",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B08-R006"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-186",
+    "module": "Validation",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B08-R008"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-187",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R004"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-188",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R007"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-189",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-190",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R010"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-191",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R011"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-192",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-193",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R013"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-194",
+    "module": "Context",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R016"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-195",
+    "module": "Colour science",
+    "status": "advisory_only",
+    "rules": [
+      "difference-not-harmony"
+    ],
+    "linked_source_branches": [
+      "B09-R018",
+      "B10-R003"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-196",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R021"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-197",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R022"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-198",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R024"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-199",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R025"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-200",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R026"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-201",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B09-R028"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-202",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B10-R006"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-203",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B10-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-204",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B10-R011"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-205",
+    "module": "Colour science",
+    "status": "advisory_only",
+    "rules": [
+      "screen-limit"
+    ],
+    "linked_source_branches": [
+      "B09-R001",
+      "B10-R014"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-206",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B10-R015"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-207",
+    "module": "Colour science",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B10-R018"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-208",
+    "module": "Regional style",
+    "status": "advisory_only",
+    "rules": [
+      "material-led-theme"
+    ],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R001"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-209",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R002"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-210",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R003"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-211",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R004"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-212",
+    "module": "Regional style",
+    "status": "advisory_only",
+    "rules": [
+      "courtyard-context"
+    ],
+    "linked_source_branches": [
+      "B11-R005"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-213",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R006"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-214",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R007"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-215",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R009"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-216",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R010"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-217",
+    "module": "Regional style",
+    "status": "advisory_only",
+    "rules": [
+      "expressive-theme"
+    ],
+    "linked_source_branches": [
+      "B11-R011"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-218",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R012"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-219",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R013"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-220",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R014"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-221",
+    "module": "Regional style",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B11-R015"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-222",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "uneven-substrate",
+      "low-contact-finish"
+    ],
+    "linked_source_branches": [
+      "B12-R001"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-223",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "moderate-cleaning"
+    ],
+    "linked_source_branches": [
+      "B12-R002"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-224",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B12-R003"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-225",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B12-R005"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-226",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "substrate-repair"
+    ],
+    "linked_source_branches": [
+      "B12-R006"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-227",
+    "module": "Materials",
+    "status": "partially_implemented",
+    "rules": [
+      "frequent-cleaning",
+      "ask-floor_wear_suitability",
+      "washable-wall-glare-tradeoff",
+      "floor-wear-check"
+    ],
+    "linked_source_branches": [
+      "B12-R004",
+      "B12-R010"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-228",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "wet-assembly"
+    ],
+    "linked_source_branches": [
+      "B12-R011"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-229",
+    "module": "Safety",
+    "status": "advisory_only",
+    "rules": [
+      "scope-referral"
+    ],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B12-R014"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-230",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "tile-wear"
+    ],
+    "linked_source_branches": [
+      "B12-R016"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-231",
+    "module": "Materials",
+    "status": "not_implemented",
+    "rules": [],
+    "linked_source_branches": [],
+    "deferred_source_branches": [
+      "B12-R017"
+    ],
+    "tests": [],
+    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-232",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "stone-maintenance"
+    ],
+    "linked_source_branches": [
+      "B12-R018"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-233",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "humid-timber"
+    ],
+    "linked_source_branches": [
+      "B12-R020"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-234",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "coating-yellowing"
+    ],
+    "linked_source_branches": [
+      "B12-R021"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-235",
+    "module": "Materials",
+    "status": "partially_implemented",
+    "rules": [
+      "sun-textile",
+      "ask-textile_lightfastness"
+    ],
+    "linked_source_branches": [
+      "B12-R022"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-236",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "wet-leather"
+    ],
+    "linked_source_branches": [
+      "B12-R023"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-237",
+    "module": "Decision",
+    "status": "advisory_only",
+    "rules": [
+      "budget-review"
+    ],
+    "linked_source_branches": [
+      "B12-R024"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-238",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "acoustic-independent"
+    ],
+    "linked_source_branches": [
+      "B12-R025"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-239",
+    "module": "Decision",
+    "status": "advisory_only",
+    "rules": [
+      "reuse-first"
+    ],
+    "linked_source_branches": [
+      "B12-R026"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  },
+  {
+    "id": "MR-240",
+    "module": "Materials",
+    "status": "advisory_only",
+    "rules": [
+      "bath-finish"
+    ],
+    "linked_source_branches": [
+      "B12-R027"
+    ],
+    "deferred_source_branches": [],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
+    "validation": "pending independent source-page and professional review"
+  }
+]

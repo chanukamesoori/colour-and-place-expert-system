@@ -1,0 +1,58 @@
+{
+  "version": "1.2",
+  "status": "implementation specification",
+  "fact_scopes": [
+    "consultation",
+    "room",
+    "zone",
+    "surface",
+    "lighting_scene",
+    "candidate",
+    "product",
+    "observation"
+  ],
+  "value_status": [
+    "known",
+    "unknown",
+    "skipped",
+    "assumed",
+    "not_applicable"
+  ],
+  "provenance": [
+    "user",
+    "measured",
+    "manufacturer",
+    "scan",
+    "photo",
+    "derived",
+    "assumption"
+  ],
+  "required_fact_fields": [
+    "consultation_id",
+    "scope",
+    "scope_id",
+    "key",
+    "value",
+    "status",
+    "provenance"
+  ],
+  "rules": [
+    "Known values only match ordinary predicates. Unknown/skipped may match explicit inquiry rules only.",
+    "Explicit false differs from unknown. Use finite CLIPS symbols, numeric slots and validated strings; never eval user input.",
+    "Assumed facts are permitted only for noncritical preferences with consent; preserve provenance and expose assumption.",
+    "One scope/key per single-valued property; multivalued facts explicitly represented.",
+    "Rebuild environment on every answer edit, with only latest inputs; no stale conclusions.",
+    "All criteria scoped by candidate, surface, scene and criterion; merge duplicate evidence."
+  ],
+  "additional_fields": {
+    "question_status": "unasked/asked/answered/skipped",
+    "requirement_priority": "hard_safety/hard_client/valuable/optional",
+    "candidate_status": "rejected/provisional/eligible",
+    "finish_moisture_suitability": "verified_suitable/unsuitable/unknown/not_applicable",
+    "boundary_visibility": "verified_suitable/unsuitable/unknown/not_applicable",
+    "palette_origin": "catalogue/adapted/generated",
+    "colour_family_exclusions": "explicit families and scope, user-confirmed, never inferred",
+    "sample_check_by_scene": "pending/accepted/rejected",
+    "functional_review": "verified_suitable/unsuitable/unknown/not_applicable"
+  }
+}

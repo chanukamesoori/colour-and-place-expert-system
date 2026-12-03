@@ -1,0 +1,3225 @@
+[
+  {
+    "id": "B01-R001",
+    "family": "MR-001",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R034",
+    "family": "MR-001",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R013",
+    "family": "MR-001",
+    "status": "executable_advisory",
+    "rules": [
+      "personal-exclusion"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R033",
+    "family": "MR-001",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R016",
+    "family": "MR-001",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R002",
+    "family": "MR-002",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R033",
+    "family": "MR-002",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R014",
+    "family": "MR-002",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R015",
+    "family": "MR-002",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R067",
+    "family": "MR-003",
+    "status": "partial_executable",
+    "rules": [
+      "ask-room_type",
+      "ask-activity",
+      "ask-spatial_goal",
+      "ask-daylight_level",
+      "ask-theme",
+      "ask-mood",
+      "ask-retained_material",
+      "ask-excluded_family",
+      "ask-glare",
+      "ask-critical_boundary",
+      "ask-occupancy_period",
+      "ask-local_safety_status",
+      "ask-spatial_priority",
+      "ask-mood_priority",
+      "ask-exclusion_scope",
+      "ask-moisture_exposure",
+      "ask-cleaning_frequency",
+      "ask-substrate_condition",
+      "ask-slip_suitability",
+      "ask-moisture_suitability",
+      "ask-boundary_visibility",
+      "ask-finish_washability",
+      "ask-window_orientation",
+      "ask-direct_sun",
+      "ask-shading",
+      "ask-cct_k",
+      "ask-cri_ra",
+      "ask-courtyard_visible",
+      "ask-acoustic_suitability",
+      "ask-retained_wall",
+      "ask-retained_ceiling",
+      "ask-retained_floor",
+      "ask-retained_accent",
+      "explicit-uncertainty",
+      "ask-colour_relationship",
+      "ask-daylight_obstruction",
+      "ask-window_arrangement",
+      "ask-exterior_reflection",
+      "ask-task_location"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R016",
+    "family": "MR-003",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R012",
+    "family": "MR-004",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R017",
+    "family": "MR-004",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R013",
+    "family": "MR-005",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R023",
+    "family": "MR-005",
+    "status": "executable_advisory",
+    "rules": [
+      "energetic-guidance"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R021",
+    "family": "MR-005",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R015",
+    "family": "MR-006",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R009",
+    "family": "MR-006",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R010",
+    "family": "MR-006",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R013",
+    "family": "MR-006",
+    "status": "executable_advisory",
+    "rules": [
+      "surface-proportions"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R014",
+    "family": "MR-007",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R021",
+    "family": "MR-007",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R010",
+    "family": "MR-007",
+    "status": "executable_advisory",
+    "rules": [
+      "dramatic-guidance"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B03-R006",
+    "family": "MR-008",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R008",
+    "family": "MR-008",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R021",
+    "family": "MR-009",
+    "status": "executable_advisory",
+    "rules": [
+      "shorter-room"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R022",
+    "family": "MR-009",
+    "status": "executable_advisory",
+    "rules": [
+      "deeper-room"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R026",
+    "family": "MR-009",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R027",
+    "family": "MR-009",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R012",
+    "family": "MR-009",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R028",
+    "family": "MR-010",
+    "status": "executable_advisory",
+    "rules": [
+      "rendering-independent"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R024",
+    "family": "MR-010",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R025",
+    "family": "MR-010",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R029",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R015",
+    "family": "MR-011",
+    "status": "executable_advisory",
+    "rules": [
+      "sample-context"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B04-R020",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R040",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R028",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R034",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R017",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R028",
+    "family": "MR-011",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R032",
+    "family": "MR-012",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R018",
+    "family": "MR-012",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R032",
+    "family": "MR-012",
+    "status": "executable_advisory",
+    "rules": [
+      "sun-shading"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R006",
+    "family": "MR-012",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R029",
+    "family": "MR-012",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R031",
+    "family": "MR-013",
+    "status": "executable_advisory",
+    "rules": [
+      "reflected-glare"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R025",
+    "family": "MR-013",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R021",
+    "family": "MR-013",
+    "status": "executable_advisory",
+    "rules": [
+      "reflected-glare"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R022",
+    "family": "MR-013",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R022",
+    "family": "MR-013",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R023",
+    "family": "MR-013",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R030",
+    "family": "MR-013",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R004",
+    "family": "MR-013",
+    "status": "executable_advisory",
+    "rules": [
+      "washable-wall-glare-tradeoff"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R034",
+    "family": "MR-014",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R014",
+    "family": "MR-014",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R021",
+    "family": "MR-014",
+    "status": "partial_executable",
+    "rules": [
+      "ask-visual_review",
+      "visual-detail-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R004",
+    "family": "MR-014",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R027",
+    "family": "MR-015",
+    "status": "executable_advisory",
+    "rules": [
+      "adaptation-transition-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R003",
+    "family": "MR-015",
+    "status": "executable_advisory",
+    "rules": [
+      "adaptation-transition-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B09-R014",
+    "family": "MR-015",
+    "status": "executable_advisory",
+    "rules": [
+      "adaptation-transition-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R016",
+    "family": "MR-016",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R019",
+    "family": "MR-016",
+    "status": "executable_advisory",
+    "rules": [
+      "boundary-first"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R006",
+    "family": "MR-016",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R013",
+    "family": "MR-016",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R035",
+    "family": "MR-017",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R037",
+    "family": "MR-017",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R003",
+    "family": "MR-017",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R007",
+    "family": "MR-017",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R007",
+    "family": "MR-017",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R008",
+    "family": "MR-017",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R019",
+    "family": "MR-017",
+    "status": "executable_advisory",
+    "rules": [
+      "retained-timber"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B03-R011",
+    "family": "MR-018",
+    "status": "executable_advisory",
+    "rules": [
+      "large-samples"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R020",
+    "family": "MR-018",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R015",
+    "family": "MR-018",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R001",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R002",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R004",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R005",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R011",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R031",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R005",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R006",
+    "family": "MR-019",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R015",
+    "family": "MR-020",
+    "status": "executable_advisory",
+    "rules": [
+      "fine-pattern"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B04-R017",
+    "family": "MR-020",
+    "status": "executable_advisory",
+    "rules": [
+      "distance-review"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B09-R008",
+    "family": "MR-020",
+    "status": "executable_advisory",
+    "rules": [
+      "fine-pattern"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R011",
+    "family": "MR-021",
+    "status": "partial_executable",
+    "rules": [
+      "essential-failure-support"
+    ],
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B03-R016",
+    "family": "MR-021",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R013",
+    "family": "MR-021",
+    "status": "partial_executable",
+    "rules": [
+      "safety-failure-support"
+    ],
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R010",
+    "family": "MR-022",
+    "status": "partial_executable",
+    "rules": [
+      "select-champion"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B08-R007",
+    "family": "MR-022",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R017",
+    "family": "MR-023",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R026",
+    "family": "MR-023",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R027",
+    "family": "MR-023",
+    "status": "executable_advisory",
+    "rules": [
+      "two-scenes"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R016",
+    "family": "MR-024",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R030",
+    "family": "MR-024",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R031",
+    "family": "MR-024",
+    "status": "executable_advisory",
+    "rules": [
+      "uneven-daylight"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R008",
+    "family": "MR-024",
+    "status": "executable_advisory",
+    "rules": [
+      "deep-room"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R009",
+    "family": "MR-024",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R010",
+    "family": "MR-024",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R033",
+    "family": "MR-025",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R025",
+    "family": "MR-025",
+    "status": "executable_advisory",
+    "rules": [
+      "tinted-glazing"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R014",
+    "family": "MR-026",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R016",
+    "family": "MR-026",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R008",
+    "family": "MR-026",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R003",
+    "family": "MR-026",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R008",
+    "family": "MR-026",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R015",
+    "family": "MR-027",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R017",
+    "family": "MR-027",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R026",
+    "family": "MR-028",
+    "status": "executable_advisory",
+    "rules": [
+      "metamerism-review"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B09-R020",
+    "family": "MR-028",
+    "status": "executable_advisory",
+    "rules": [
+      "metamerism-review"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B09-R002",
+    "family": "MR-029",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R001",
+    "family": "MR-029",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R002",
+    "family": "MR-029",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R005",
+    "family": "MR-029",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R017",
+    "family": "MR-030",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R023",
+    "family": "MR-030",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R003",
+    "family": "MR-030",
+    "status": "executable_advisory",
+    "rules": [
+      "difference-not-harmony"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B10-R004",
+    "family": "MR-030",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R001",
+    "family": "MR-031",
+    "status": "executable_advisory",
+    "rules": [
+      "screen-limit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B09-R019",
+    "family": "MR-031",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R027",
+    "family": "MR-031",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R013",
+    "family": "MR-031",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R016",
+    "family": "MR-031",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R007",
+    "family": "MR-031",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R001",
+    "family": "MR-032",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R010",
+    "family": "MR-032",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R012",
+    "family": "MR-032",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R006",
+    "family": "MR-033",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R032",
+    "family": "MR-033",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R046",
+    "family": "MR-034",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R051",
+    "family": "MR-034",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R007",
+    "family": "MR-034",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R005",
+    "family": "MR-034",
+    "status": "executable_advisory",
+    "rules": [
+      "task-focus"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R048",
+    "family": "MR-035",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R006",
+    "family": "MR-035",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R033",
+    "family": "MR-036",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R042",
+    "family": "MR-036",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R002",
+    "family": "MR-036",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R003",
+    "family": "MR-037",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R004",
+    "family": "MR-038",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R005",
+    "family": "MR-039",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R007",
+    "family": "MR-040",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R008",
+    "family": "MR-041",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R009",
+    "family": "MR-042",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R010",
+    "family": "MR-043",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R011",
+    "family": "MR-044",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R017",
+    "family": "MR-045",
+    "status": "partial_executable",
+    "rules": [
+      "ceiling-higher",
+      "ceiling-higher-fit"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R018",
+    "family": "MR-046",
+    "status": "partial_executable",
+    "rules": [
+      "ceiling-lower",
+      "ceiling-lower-fit"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R019",
+    "family": "MR-047",
+    "status": "executable_advisory",
+    "rules": [
+      "wider-room"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R020",
+    "family": "MR-048",
+    "status": "executable_advisory",
+    "rules": [
+      "narrower-room"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R023",
+    "family": "MR-049",
+    "status": "partial_executable",
+    "rules": [
+      "grounded-room",
+      "grounded-balance-fit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R024",
+    "family": "MR-050",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R025",
+    "family": "MR-051",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R030",
+    "family": "MR-052",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R036",
+    "family": "MR-053",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R038",
+    "family": "MR-054",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R012",
+    "family": "MR-054",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R039",
+    "family": "MR-055",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R040",
+    "family": "MR-056",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R041",
+    "family": "MR-057",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R043",
+    "family": "MR-058",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R044",
+    "family": "MR-059",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R045",
+    "family": "MR-060",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R047",
+    "family": "MR-061",
+    "status": "executable_advisory",
+    "rules": [
+      "computer-lrv"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R049",
+    "family": "MR-062",
+    "status": "executable_advisory",
+    "rules": [
+      "thermal-hot"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R050",
+    "family": "MR-063",
+    "status": "executable_advisory",
+    "rules": [
+      "thermal-cold"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B01-R052",
+    "family": "MR-064",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R053",
+    "family": "MR-065",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R054",
+    "family": "MR-066",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R055",
+    "family": "MR-067",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R056",
+    "family": "MR-068",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R057",
+    "family": "MR-069",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R015",
+    "family": "MR-069",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R058",
+    "family": "MR-070",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R059",
+    "family": "MR-071",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R060",
+    "family": "MR-072",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R061",
+    "family": "MR-073",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R062",
+    "family": "MR-074",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R063",
+    "family": "MR-075",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R064",
+    "family": "MR-076",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R065",
+    "family": "MR-077",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R066",
+    "family": "MR-078",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B01-R068",
+    "family": "MR-079",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R001",
+    "family": "MR-080",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R002",
+    "family": "MR-081",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R004",
+    "family": "MR-082",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R005",
+    "family": "MR-083",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R006",
+    "family": "MR-084",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R008",
+    "family": "MR-085",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R009",
+    "family": "MR-086",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R012",
+    "family": "MR-087",
+    "status": "partial_executable",
+    "rules": [
+      "ask-spatial_priority",
+      "ask-mood_priority",
+      "ask-composition_priority"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R013",
+    "family": "MR-088",
+    "status": "executable_advisory",
+    "rules": [
+      "opposite-goals"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R015",
+    "family": "MR-089",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R019",
+    "family": "MR-090",
+    "status": "executable_advisory",
+    "rules": [
+      "visual-detail-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R020",
+    "family": "MR-091",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R022",
+    "family": "MR-092",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R023",
+    "family": "MR-093",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R024",
+    "family": "MR-094",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R026",
+    "family": "MR-095",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R028",
+    "family": "MR-096",
+    "status": "executable_advisory",
+    "rules": [
+      "controls-visibility-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B02-R029",
+    "family": "MR-097",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R030",
+    "family": "MR-098",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R031",
+    "family": "MR-099",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B02-R032",
+    "family": "MR-100",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R001",
+    "family": "MR-101",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R002",
+    "family": "MR-102",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R003",
+    "family": "MR-103",
+    "status": "partial_executable",
+    "rules": [
+      "tone-objective-fit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B03-R004",
+    "family": "MR-104",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R005",
+    "family": "MR-105",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R008",
+    "family": "MR-106",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R012",
+    "family": "MR-107",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B03-R014",
+    "family": "MR-108",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R003",
+    "family": "MR-109",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R006",
+    "family": "MR-110",
+    "status": "partial_executable",
+    "rules": [
+      "ask-retained_wall",
+      "ask-retained_ceiling",
+      "ask-retained_floor",
+      "ask-retained_accent"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B04-R007",
+    "family": "MR-111",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R008",
+    "family": "MR-112",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R009",
+    "family": "MR-113",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R010",
+    "family": "MR-114",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R011",
+    "family": "MR-115",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R012",
+    "family": "MR-116",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R013",
+    "family": "MR-117",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R014",
+    "family": "MR-118",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R016",
+    "family": "MR-119",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B04-R018",
+    "family": "MR-120",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R001",
+    "family": "MR-121",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R002",
+    "family": "MR-122",
+    "status": "partial_executable",
+    "rules": [
+      "colour-relationship-fit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R003",
+    "family": "MR-123",
+    "status": "partial_executable",
+    "rules": [
+      "colour-relationship-fit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R004",
+    "family": "MR-124",
+    "status": "partial_executable",
+    "rules": [
+      "colour-relationship-fit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R005",
+    "family": "MR-125",
+    "status": "executable_advisory",
+    "rules": [
+      "calm-complementary-allocation"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R007",
+    "family": "MR-126",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R009",
+    "family": "MR-127",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R018",
+    "family": "MR-128",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R019",
+    "family": "MR-129",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R020",
+    "family": "MR-130",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R022",
+    "family": "MR-131",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R024",
+    "family": "MR-132",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R025",
+    "family": "MR-133",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R026",
+    "family": "MR-134",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R027",
+    "family": "MR-135",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R028",
+    "family": "MR-136",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R029",
+    "family": "MR-137",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R030",
+    "family": "MR-138",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R031",
+    "family": "MR-139",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R032",
+    "family": "MR-140",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R033",
+    "family": "MR-141",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R034",
+    "family": "MR-142",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B05-R035",
+    "family": "MR-143",
+    "status": "partial_executable",
+    "rules": [
+      "mood-quiet",
+      "mood-earthy",
+      "mood-drama",
+      "mood-energy"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B05-R036",
+    "family": "MR-144",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R001",
+    "family": "MR-145",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R002",
+    "family": "MR-146",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R007",
+    "family": "MR-147",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R008",
+    "family": "MR-148",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R009",
+    "family": "MR-149",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R010",
+    "family": "MR-150",
+    "status": "executable_advisory",
+    "rules": [
+      "spatial-perimeter-lighting"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R011",
+    "family": "MR-151",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R012",
+    "family": "MR-152",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R016",
+    "family": "MR-153",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R009",
+    "family": "MR-153",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R017",
+    "family": "MR-154",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R018",
+    "family": "MR-155",
+    "status": "executable_advisory",
+    "rules": [
+      "diffuse-wall-imperfections"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R019",
+    "family": "MR-156",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R020",
+    "family": "MR-157",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R023",
+    "family": "MR-158",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R027",
+    "family": "MR-159",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R028",
+    "family": "MR-160",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R029",
+    "family": "MR-161",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R034",
+    "family": "MR-162",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R035",
+    "family": "MR-163",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R036",
+    "family": "MR-164",
+    "status": "executable_advisory",
+    "rules": [
+      "fixed-task-lighting"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R037",
+    "family": "MR-165",
+    "status": "executable_advisory",
+    "rules": [
+      "flexible-task-lighting"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B06-R038",
+    "family": "MR-166",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B06-R039",
+    "family": "MR-167",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R001",
+    "family": "MR-168",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R002",
+    "family": "MR-169",
+    "status": "executable_advisory",
+    "rules": [
+      "east-west-inquiry"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R003",
+    "family": "MR-170",
+    "status": "executable_advisory",
+    "rules": [
+      "exterior-obstruction-review"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R004",
+    "family": "MR-171",
+    "status": "executable_advisory",
+    "rules": [
+      "bright-exterior-reflection"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R005",
+    "family": "MR-172",
+    "status": "executable_advisory",
+    "rules": [
+      "exterior-colour-cast"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R007",
+    "family": "MR-173",
+    "status": "executable_advisory",
+    "rules": [
+      "local-sun"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R011",
+    "family": "MR-174",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R012",
+    "family": "MR-175",
+    "status": "partial_executable",
+    "rules": [
+      "validated-daylight-factor"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R013",
+    "family": "MR-176",
+    "status": "partial_executable",
+    "rules": [
+      "unvalidated-light-ratio"
+    ],
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R014",
+    "family": "MR-177",
+    "status": "executable_advisory",
+    "rules": [
+      "courtyard-light-path"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R015",
+    "family": "MR-178",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R018",
+    "family": "MR-179",
+    "status": "executable_advisory",
+    "rules": [
+      "furniture-daylight-path"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B07-R019",
+    "family": "MR-180",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B07-R024",
+    "family": "MR-181",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R003",
+    "family": "MR-182",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R004",
+    "family": "MR-183",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R005",
+    "family": "MR-184",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R006",
+    "family": "MR-185",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B08-R008",
+    "family": "MR-186",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R004",
+    "family": "MR-187",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R007",
+    "family": "MR-188",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R009",
+    "family": "MR-189",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R010",
+    "family": "MR-190",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R011",
+    "family": "MR-191",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R012",
+    "family": "MR-192",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R013",
+    "family": "MR-193",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R016",
+    "family": "MR-194",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R018",
+    "family": "MR-195",
+    "status": "executable_advisory",
+    "rules": [
+      "difference-not-harmony"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B09-R021",
+    "family": "MR-196",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R022",
+    "family": "MR-197",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R024",
+    "family": "MR-198",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R025",
+    "family": "MR-199",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R026",
+    "family": "MR-200",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B09-R028",
+    "family": "MR-201",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R006",
+    "family": "MR-202",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R009",
+    "family": "MR-203",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R011",
+    "family": "MR-204",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R014",
+    "family": "MR-205",
+    "status": "executable_advisory",
+    "rules": [
+      "screen-limit"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B10-R015",
+    "family": "MR-206",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B10-R018",
+    "family": "MR-207",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R001",
+    "family": "MR-208",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R002",
+    "family": "MR-209",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R003",
+    "family": "MR-210",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R004",
+    "family": "MR-211",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R005",
+    "family": "MR-212",
+    "status": "executable_advisory",
+    "rules": [
+      "courtyard-context"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B11-R006",
+    "family": "MR-213",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R007",
+    "family": "MR-214",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R009",
+    "family": "MR-215",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R010",
+    "family": "MR-216",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R011",
+    "family": "MR-217",
+    "status": "executable_advisory",
+    "rules": [
+      "expressive-theme"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B11-R012",
+    "family": "MR-218",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R013",
+    "family": "MR-219",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R014",
+    "family": "MR-220",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B11-R015",
+    "family": "MR-221",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R001",
+    "family": "MR-222",
+    "status": "executable_advisory",
+    "rules": [
+      "low-contact-finish"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R002",
+    "family": "MR-223",
+    "status": "executable_advisory",
+    "rules": [
+      "moderate-cleaning"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R003",
+    "family": "MR-224",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R005",
+    "family": "MR-225",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R006",
+    "family": "MR-226",
+    "status": "executable_advisory",
+    "rules": [
+      "substrate-repair"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R010",
+    "family": "MR-227",
+    "status": "partial_executable",
+    "rules": [
+      "frequent-cleaning",
+      "ask-floor_wear_suitability",
+      "washable-wall-glare-tradeoff",
+      "floor-wear-check"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R011",
+    "family": "MR-228",
+    "status": "executable_advisory",
+    "rules": [
+      "wet-assembly"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R014",
+    "family": "MR-229",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R016",
+    "family": "MR-230",
+    "status": "executable_advisory",
+    "rules": [
+      "tile-wear"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R017",
+    "family": "MR-231",
+    "status": "deferred",
+    "rules": [],
+    "tests": [],
+    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+  },
+  {
+    "id": "B12-R018",
+    "family": "MR-232",
+    "status": "executable_advisory",
+    "rules": [
+      "stone-maintenance"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R020",
+    "family": "MR-233",
+    "status": "executable_advisory",
+    "rules": [
+      "humid-timber"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R021",
+    "family": "MR-234",
+    "status": "executable_advisory",
+    "rules": [
+      "coating-yellowing"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R022",
+    "family": "MR-235",
+    "status": "partial_executable",
+    "rules": [
+      "sun-textile",
+      "ask-textile_lightfastness"
+    ],
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R023",
+    "family": "MR-236",
+    "status": "executable_advisory",
+    "rules": [
+      "wet-leather"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R024",
+    "family": "MR-237",
+    "status": "executable_advisory",
+    "rules": [
+      "budget-review"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R025",
+    "family": "MR-238",
+    "status": "executable_advisory",
+    "rules": [
+      "acoustic-independent"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R026",
+    "family": "MR-239",
+    "status": "executable_advisory",
+    "rules": [
+      "reuse-first"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  },
+  {
+    "id": "B12-R027",
+    "family": "MR-240",
+    "status": "executable_advisory",
+    "rules": [
+      "bath-finish"
+    ],
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
+  }
+]

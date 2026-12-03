@@ -1,0 +1,23 @@
+{
+  "families": {
+    "advisory_only": 62,
+    "not_implemented": 160,
+    "partially_implemented": 18
+  },
+  "branches": {
+    "deferred": 260,
+    "executable_advisory": 67,
+    "partial_executable": 19
+  },
+  "productions": 182,
+  "rule_kinds": {
+    "elicitation": 46,
+    "control": 8,
+    "advisory": 74,
+    "domain": 2,
+    "evaluation": 45,
+    "evidence_projection": 7
+  },
+  "policies": 20,
+  "fully_implemented_families": 0
+}

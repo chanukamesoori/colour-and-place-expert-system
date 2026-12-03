@@ -1,0 +1,41 @@
+{
+  "version": "1.1",
+  "dedup_key": [
+    "candidate",
+    "surface",
+    "scene",
+    "key"
+  ],
+  "statuses": [
+    "satisfied",
+    "unsatisfied",
+    "unknown",
+    "not_applicable"
+  ],
+  "criteria": {
+    "sample-review": "Hard evidence gate for each candidate separately in day and evening; screen colour is not a sample review.",
+    "wet-slip": "Hard safety: verified wet-floor slip evidence; never inferred from sheen.",
+    "wet-assembly-check": "Hard safety: product, substrate and wet-use assembly suitability.",
+    "visibility-check": "Hard safety when a critical boundary exists; actual evidence required.",
+    "boundary-screen": "Hard unknown while presence of critical boundaries is unresolved.",
+    "washability-check": "Hard functional requirement for frequent wall cleaning.",
+    "acoustic-check": "Hard functional requirement if sound absorption is essential.",
+    "local-safety": "Hard gate for applicable mandatory finish requirements; no automatic compliance claim.",
+    "substrate-ready": "Hard unknown until degraded substrate repaired and verified.",
+    "professional-scope": "Hard unknown for uses outside the initial room scope.",
+    "wet-leather": "Reject known wet-area leather floor proposal under C14.",
+    "ceiling-direction": "Relative digital L* for higher/lower goal; explicit user priority determines hard_client/valuable/optional. Opposing goals are unresolved or infeasible.",
+    "light-base": "Valuable prototype light-base comparison when reported daylight is low; not physical reflectance.",
+    "mood-fit": "Explicit valuable/optional prototype digital mapping; unknown does not satisfy.",
+    "theme-fit": "Optional regional material-led or accent mapping; not a historic specification.",
+    "essential-exclusion": "Hard client exclusion per scoped surface. Ambiguous digital hue boundaries stay unknown.",
+    "grounded-balance": "Explicit grounded spatial goal: relative digital ceiling > wall > floor, with the stated spatial priority. No fixed surface recolouring.",
+    "wall-tone": "Explicit bright/dark/pale/deep wall goal; versioned digital cutoffs and boundary uncertainty, with known valuable/optional priority.",
+    "colour-relationship": "Explicit wall/accent hue-angle relationship; neutral or boundary hue comparisons unresolved; no guarantee of harmony.",
+    "visual-needs": "Policy C05: current reported functional visual difficulty requires actual review. Unknown is provisional, reported failure rejects the supplied specification.",
+    "floor-wear": "High-traffic floor performance: actual product wear/cleaning evidence, independent of digital palette. Unknown provisional; known failure rejects current specification."
+  },
+  "ranking": "Compare identical applicable scopes across the pool. CLIPS chooses eligible over provisional; then valuable and optional satisfied counts. Rejected candidates cannot compete. Stable candidate ID breaks ties; one result per parent and distinct surface colour schedule.",
+  "coverage": "100 * known applicable / all applicable; not probability or confidence",
+  "evidence": "Source support facts may be many-to-one; they never create extra criterion votes."
+}

@@ -1,0 +1,1035 @@
+[
+  {
+    "id": "room_type",
+    "group": "Functional requirements",
+    "label": "Which room are we designing?",
+    "type": "enum",
+    "options": [
+      "living_room",
+      "bedroom",
+      "dining_room",
+      "kitchen",
+      "bathroom",
+      "home_office",
+      "office",
+      "healthcare",
+      "public",
+      "other"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "activity",
+    "group": "Functional requirements",
+    "label": "What is the main activity?",
+    "type": "enum",
+    "options": [
+      "resting",
+      "socializing",
+      "dining",
+      "cooking",
+      "reading",
+      "computer_work",
+      "concentration",
+      "mixed"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "spatial_goal",
+    "group": "Room geometry",
+    "label": "How should the room feel spatially?",
+    "type": "enum",
+    "options": [
+      "none",
+      "higher",
+      "lower",
+      "higher_and_lower",
+      "wider",
+      "narrower",
+      "deeper",
+      "shorter",
+      "grounded"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "spatial_priority",
+    "group": "Room geometry",
+    "label": "How important is that spatial goal?",
+    "type": "enum",
+    "options": [
+      "valuable",
+      "optional",
+      "essential"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "daylight_level",
+    "group": "Lighting conditions",
+    "label": "How does daylight feel in this room?",
+    "type": "enum",
+    "options": [
+      "low",
+      "moderate",
+      "high"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "A reported impression, not a lux measurement."
+  },
+  {
+    "id": "theme",
+    "group": "Client preferences",
+    "label": "Which design direction do you prefer?",
+    "type": "enum",
+    "options": [
+      "minimalist",
+      "contemporary",
+      "tropical_natural",
+      "tropical_courtyard",
+      "tropical_expressive",
+      "rustic",
+      "luxury",
+      "other"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "mood",
+    "group": "Client preferences",
+    "label": "Which atmosphere would you like?",
+    "type": "enum",
+    "options": [
+      "serene",
+      "earthy",
+      "mellow",
+      "dramatic",
+      "energetic",
+      "none"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Prototype mappings are suggestions, not predictions of emotion. All 26 source profiles remain in the library."
+  },
+  {
+    "id": "mood_priority",
+    "group": "Client preferences",
+    "label": "How important is the atmosphere?",
+    "type": "enum",
+    "options": [
+      "valuable",
+      "optional"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "excluded_family",
+    "group": "Client preferences",
+    "label": "Is there a colour family you must avoid?",
+    "type": "enum",
+    "options": [
+      "none",
+      "red",
+      "orange",
+      "yellow",
+      "green",
+      "blue",
+      "purple",
+      "neutral"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Confirm your intended category using the swatches; digital hue boundaries are approximate."
+  },
+  {
+    "id": "exclusion_scope",
+    "group": "Client preferences",
+    "label": "Where does this essential exclusion apply?",
+    "type": "enum",
+    "options": [
+      "changeable",
+      "all"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "All includes retained finishes; a conflict will not silently recolour them."
+  },
+  {
+    "id": "retained_material",
+    "group": "Existing materials",
+    "label": "Which dominant material is staying?",
+    "type": "enum",
+    "options": [
+      "none",
+      "timber",
+      "terracotta",
+      "tile",
+      "stone",
+      "other"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "retained_wall",
+    "group": "Existing materials",
+    "label": "Digital sample of retained wall",
+    "type": "hex",
+    "options": [],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": "Leave unknown or skip if there is no confirmed retained colour. HEX is a preview reference only."
+  },
+  {
+    "id": "retained_ceiling",
+    "group": "Existing materials",
+    "label": "Digital sample of retained ceiling",
+    "type": "hex",
+    "options": [],
+    "scope": "surface",
+    "scope_id": "ceiling",
+    "help": "Leave unknown or skip if there is no confirmed retained colour. HEX is a preview reference only."
+  },
+  {
+    "id": "retained_floor",
+    "group": "Existing materials",
+    "label": "Digital sample of retained floor",
+    "type": "hex",
+    "options": [],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": "Leave unknown or skip if there is no confirmed retained colour. HEX is a preview reference only."
+  },
+  {
+    "id": "retained_accent",
+    "group": "Existing materials",
+    "label": "Digital sample of retained accent",
+    "type": "hex",
+    "options": [],
+    "scope": "surface",
+    "scope_id": "accent",
+    "help": "Leave unknown or skip if there is no confirmed retained colour. HEX is a preview reference only."
+  },
+  {
+    "id": "glare",
+    "group": "Lighting conditions",
+    "label": "Is glare a problem?",
+    "type": "enum",
+    "options": [
+      "none_reported",
+      "direct",
+      "reflected",
+      "both"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "critical_boundary",
+    "group": "Functional requirements",
+    "label": "Does a step, control or other boundary require a visibility check?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "boundary_visibility",
+    "group": "Functional requirements",
+    "label": "What does the actual boundary review show?",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "surface",
+    "scope_id": "boundary",
+    "help": "Verified suitability requires recorded measured/manufacturer evidence, not a screen contrast score."
+  },
+  {
+    "id": "moisture_exposure",
+    "group": "Existing materials",
+    "label": "What moisture exposure must the floor assembly withstand?",
+    "type": "enum",
+    "options": [
+      "dry",
+      "humid",
+      "splash",
+      "wet"
+    ],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": ""
+  },
+  {
+    "id": "slip_suitability",
+    "group": "Existing materials",
+    "label": "Wet-use slip performance",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": "Use actual product or measured evidence and supply its reference. Unknown cannot pass a mandatory check."
+  },
+  {
+    "id": "moisture_suitability",
+    "group": "Existing materials",
+    "label": "Floor assembly moisture suitability",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": "Use product/assembly documentation for the reported wet, splash or humid-timber exposure; no material-name shortcut."
+  },
+  {
+    "id": "finish_washability",
+    "group": "Existing materials",
+    "label": "Wall cleaning performance",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": "Use actual product or measured evidence and supply its reference. Unknown cannot pass a mandatory check."
+  },
+  {
+    "id": "local_safety_status",
+    "group": "Existing materials",
+    "label": "Applicable mandatory finish requirements",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Use actual product or measured evidence and supply its reference. Unknown cannot pass a mandatory check."
+  },
+  {
+    "id": "acoustic_suitability",
+    "group": "Existing materials",
+    "label": "Ceiling acoustic performance",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "surface",
+    "scope_id": "ceiling",
+    "help": "Use actual product or measured evidence and supply its reference. Unknown cannot pass a mandatory check."
+  },
+  {
+    "id": "substrate_condition",
+    "group": "Existing materials",
+    "label": "What condition is the wall substrate in?",
+    "type": "enum",
+    "options": [
+      "sound",
+      "uneven",
+      "degraded"
+    ],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": ""
+  },
+  {
+    "id": "cleaning_frequency",
+    "group": "Existing materials",
+    "label": "How often will walls be cleaned?",
+    "type": "enum",
+    "options": [
+      "low",
+      "moderate",
+      "frequent"
+    ],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": ""
+  },
+  {
+    "id": "window_orientation",
+    "group": "Lighting conditions",
+    "label": "Which way do the main windows face?",
+    "type": "enum",
+    "options": [
+      "N",
+      "NE",
+      "E",
+      "SE",
+      "S",
+      "SW",
+      "W",
+      "NW",
+      "multiple"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "direct_sun",
+    "group": "Lighting conditions",
+    "label": "Does direct sun enter during use?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "occupancy_period",
+    "group": "Lighting conditions",
+    "label": "When is this room mainly used?",
+    "type": "enum",
+    "options": [
+      "morning",
+      "afternoon",
+      "evening",
+      "day_and_evening"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "shading",
+    "group": "Lighting conditions",
+    "label": "What shading is present?",
+    "type": "enum",
+    "options": [
+      "none",
+      "fixed",
+      "adjustable"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "courtyard_visible",
+    "group": "Existing materials",
+    "label": "Is a courtyard visible from this room?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "sample_difference",
+    "group": "Lighting conditions",
+    "label": "Do actual material matches change between day and evening?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "gloss",
+    "group": "Existing materials",
+    "label": "What is the floor sheen?",
+    "type": "enum",
+    "options": [
+      "matte",
+      "satin",
+      "semi_gloss",
+      "glossy"
+    ],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": ""
+  },
+  {
+    "id": "pattern_scale",
+    "group": "Existing materials",
+    "label": "Are fine patterns present?",
+    "type": "enum",
+    "options": [
+      "none",
+      "fine",
+      "medium",
+      "large"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "budget",
+    "group": "Functional requirements",
+    "label": "Is the budget constrained?",
+    "type": "enum",
+    "options": [
+      "constrained",
+      "flexible"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "acoustic_requirement",
+    "group": "Functional requirements",
+    "label": "Is sound absorption essential?",
+    "type": "enum",
+    "options": [
+      "essential",
+      "desirable",
+      "none"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "thermal_concern",
+    "group": "Functional requirements",
+    "label": "Is thermal comfort a concern?",
+    "type": "enum",
+    "options": [
+      "hot",
+      "cold",
+      "none"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "glazing",
+    "group": "Lighting conditions",
+    "label": "What glazing is present?",
+    "type": "enum",
+    "options": [
+      "clear",
+      "tinted",
+      "coated"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "daylight_distribution",
+    "group": "Lighting conditions",
+    "label": "How evenly is daylight distributed?",
+    "type": "enum",
+    "options": [
+      "balanced",
+      "uneven"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "reuse_feasibility",
+    "group": "Existing materials",
+    "label": "Can retained finishes safely be reused?",
+    "type": "enum",
+    "options": [
+      "feasible",
+      "infeasible"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "traffic_level",
+    "group": "Existing materials",
+    "label": "What is the floor traffic level?",
+    "type": "enum",
+    "options": [
+      "low",
+      "moderate",
+      "high"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "floor_material",
+    "group": "Existing materials",
+    "label": "Which floor material is proposed?",
+    "type": "enum",
+    "options": [
+      "tile",
+      "stone",
+      "timber",
+      "leather",
+      "other"
+    ],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": ""
+  },
+  {
+    "id": "coating_colour_stability",
+    "group": "Existing materials",
+    "label": "What does the coating documentation say?",
+    "type": "enum",
+    "options": [
+      "stable_for_use",
+      "ambering_or_yellowing_risk"
+    ],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": ""
+  },
+  {
+    "id": "lightfastness_status",
+    "group": "Existing materials",
+    "label": "Is textile lightfastness documented?",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": ""
+  },
+  {
+    "id": "room_depth_m",
+    "group": "Measurements",
+    "label": "Room depth perpendicular to window (m)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0.01,
+    "max": 100
+  },
+  {
+    "id": "window_head_height_m",
+    "group": "Measurements",
+    "label": "Window head height (m)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0.01,
+    "max": 30
+  },
+  {
+    "id": "room_length_m",
+    "group": "Measurements",
+    "label": "Room length (m)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0.01,
+    "max": 100
+  },
+  {
+    "id": "room_width_m",
+    "group": "Measurements",
+    "label": "Room width (m)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0.01,
+    "max": 100
+  },
+  {
+    "id": "ceiling_height_m",
+    "group": "Measurements",
+    "label": "Ceiling height (m)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0.01,
+    "max": 30
+  },
+  {
+    "id": "cct_k",
+    "group": "Measurements",
+    "label": "Source CCT (K)",
+    "type": "number",
+    "options": [],
+    "scope": "lighting_scene",
+    "scope_id": "evening",
+    "help": "",
+    "min": 1,
+    "max": 50000
+  },
+  {
+    "id": "cri_ra",
+    "group": "Measurements",
+    "label": "Source CRI Ra",
+    "type": "number",
+    "options": [],
+    "scope": "lighting_scene",
+    "scope_id": "evening",
+    "help": "",
+    "min": -100,
+    "max": 100
+  },
+  {
+    "id": "measured_lrv",
+    "group": "Measurements",
+    "label": "Actual wall LRV (%)",
+    "type": "number",
+    "options": [],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": "",
+    "min": 0,
+    "max": 100
+  },
+  {
+    "id": "indoor_lux",
+    "group": "Measurements",
+    "label": "Indoor horizontal illuminance (lux)",
+    "type": "number",
+    "options": [],
+    "scope": "lighting_scene",
+    "scope_id": "day",
+    "help": "",
+    "min": 0,
+    "max": 200000
+  },
+  {
+    "id": "outdoor_lux",
+    "group": "Measurements",
+    "label": "Outdoor horizontal illuminance (lux)",
+    "type": "number",
+    "options": [],
+    "scope": "lighting_scene",
+    "scope_id": "day",
+    "help": "",
+    "min": 0.01,
+    "max": 200000
+  },
+  {
+    "id": "viewing_distance_m",
+    "group": "Measurements",
+    "label": "Viewing distance (m)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0.01,
+    "max": 100
+  },
+  {
+    "id": "life_cycle_cost",
+    "group": "Measurements",
+    "label": "Documented life-cycle cost (LKR)",
+    "type": "number",
+    "options": [],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "",
+    "min": 0,
+    "max": 10000000000.0
+  },
+  {
+    "id": "diffuse_sky",
+    "group": "Measurements",
+    "label": "Were readings under diffuse sky?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "lighting_scene",
+    "scope_id": "day",
+    "help": ""
+  },
+  {
+    "id": "simultaneous",
+    "group": "Measurements",
+    "label": "Were readings simultaneous?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "lighting_scene",
+    "scope_id": "day",
+    "help": ""
+  },
+  {
+    "id": "electric_off",
+    "group": "Measurements",
+    "label": "Were electric lights off?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "lighting_scene",
+    "scope_id": "day",
+    "help": ""
+  },
+  {
+    "id": "horizontal",
+    "group": "Measurements",
+    "label": "Were both readings horizontal and correctly positioned?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "lighting_scene",
+    "scope_id": "day",
+    "help": ""
+  },
+  {
+    "id": "window_arrangement",
+    "group": "Lighting conditions",
+    "label": "How are daylight openings arranged?",
+    "type": "enum",
+    "options": [
+      "single_sided",
+      "bilateral",
+      "skylight",
+      "courtyard",
+      "other"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "The depth-to-window-height screen applies only to a single-sided room."
+  },
+  {
+    "id": "shape",
+    "group": "Room geometry",
+    "label": "What is the room shape?",
+    "type": "enum",
+    "options": [
+      "rectangular",
+      "square",
+      "irregular",
+      "other"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Recorded in the brief. This prototype does not calculate a floor plan from shape."
+  },
+  {
+    "id": "preferred_family",
+    "group": "Client preferences",
+    "label": "Is there a colour family you would like to include?",
+    "type": "enum",
+    "options": [
+      "none",
+      "red",
+      "orange",
+      "yellow",
+      "green",
+      "blue",
+      "purple",
+      "neutral"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "An optional preference for the wall or accent. Essential exclusions and functional requirements still take precedence."
+  },
+  {
+    "id": "colour_relationship",
+    "group": "Client preferences",
+    "label": "How should the wall and accent colours relate?",
+    "type": "enum",
+    "options": [
+      "none",
+      "monochromatic",
+      "analogous",
+      "complementary",
+      "free"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Optional digital comparison only; neutral or boundary cases stay unresolved, and essential requirements take precedence."
+  },
+  {
+    "id": "tone_goal",
+    "group": "Client preferences",
+    "label": "What tone would you like for the main wall?",
+    "type": "enum",
+    "options": [
+      "none",
+      "bright",
+      "dark",
+      "pale",
+      "deep"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Digital lightness/chroma tendencies, not physical brightness or guaranteed atmosphere."
+  },
+  {
+    "id": "composition_priority",
+    "group": "Client preferences",
+    "label": "How important are these colour relationships and tones?",
+    "type": "enum",
+    "options": [
+      "valuable",
+      "optional"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "These are soft preferences; they cannot override essential safety or exclusions."
+  },
+  {
+    "id": "daylight_obstruction",
+    "group": "Lighting conditions",
+    "label": "Is furniture or an outside obstruction blocking daylight?",
+    "type": "enum",
+    "options": [
+      "none",
+      "furniture",
+      "exterior",
+      "both"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Report what you can observe; no daylight measurement is inferred."
+  },
+  {
+    "id": "exterior_reflection",
+    "group": "Lighting conditions",
+    "label": "What outside surface appears to reflect light into this room?",
+    "type": "enum",
+    "options": [
+      "none",
+      "bright_wall",
+      "coloured_surface",
+      "vegetation"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "An observation to guide sample checks, not a prediction of spectral colour shift."
+  },
+  {
+    "id": "task_location",
+    "group": "Lighting conditions",
+    "label": "Does detailed work happen in one fixed place or move around?",
+    "type": "enum",
+    "options": [
+      "fixed",
+      "changing"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Used for task-lighting guidance when reading or focused work is reported."
+  },
+  {
+    "id": "visual_difficulty",
+    "group": "Functional requirements",
+    "label": "What visual difficulty needs attention in this room?",
+    "type": "enum",
+    "options": [
+      "none",
+      "fine_detail",
+      "locating_controls",
+      "adapting"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Describe actual difficulties, not assumptions about age or disability."
+  },
+  {
+    "id": "visual_review",
+    "group": "Functional requirements",
+    "label": "What does the actual functional visibility review show?",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Record a qualified assessment of the reported difficulty under actual use and lighting; screen colours cannot establish suitability."
+  },
+  {
+    "id": "floor_wear_suitability",
+    "group": "Existing materials",
+    "label": "Is the proposed floor documented for the reported high traffic?",
+    "type": "enum",
+    "options": [
+      "verified_suitable",
+      "unsuitable"
+    ],
+    "scope": "surface",
+    "scope_id": "floor",
+    "help": "Product-specific wear and cleaning evidence; colour and sheen cannot establish performance."
+  },
+  {
+    "id": "wall_sheen",
+    "group": "Existing materials",
+    "label": "What sheen is proposed for the wall?",
+    "type": "enum",
+    "options": [
+      "matte",
+      "satin",
+      "semi_gloss",
+      "glossy"
+    ],
+    "scope": "surface",
+    "scope_id": "wall",
+    "help": "Wall finish is separate from floor sheen. Low sheen does not guarantee washability."
+  },
+  {
+    "id": "textiles_present",
+    "group": "Existing materials",
+    "label": "Are textiles or upholstered furnishings exposed to direct sun?",
+    "type": "enum",
+    "options": [
+      "yes",
+      "no"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Only confirmed sun-exposed textiles trigger a lightfastness inquiry."
+  }
+]

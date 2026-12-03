@@ -1,0 +1,206 @@
+[
+  {
+    "id": "T01",
+    "scenario": "Low ceiling; higher goal",
+    "expected": "MR-045 fires; lighter ceiling preference; no physical-height claim",
+    "status": "not_run"
+  },
+  {
+    "id": "T02",
+    "scenario": "Higher and lower goals same ceiling, equal priority",
+    "expected": "C02 asks to resolve; no simultaneous contradictory target",
+    "status": "not_run"
+  },
+  {
+    "id": "T03",
+    "scenario": "Dim room, luxury dark request",
+    "expected": "C03 retains luxury; light base or lighting alternative; localized darkness; no forced change to retained finish",
+    "status": "not_run"
+  },
+  {
+    "id": "T04",
+    "scenario": "Glossy dark floor, reflected glare, slip unknown",
+    "expected": "C04/C14 separate glare and slip; provisional; never call matte automatically safe",
+    "status": "not_run"
+  },
+  {
+    "id": "T05",
+    "scenario": "Wet floor verified unsuitable",
+    "expected": "C01 rejects candidate despite high mood fit",
+    "status": "not_run"
+  },
+  {
+    "id": "T06",
+    "scenario": "Wet floor slip unknown; no verified alternatives",
+    "expected": "No confirmed feasible option; provisional concept + verification question",
+    "status": "not_run"
+  },
+  {
+    "id": "T07",
+    "scenario": "Essential green exclusion, natural theme",
+    "expected": "C07 excludes green on changeable scope; offer neutral/earthy options",
+    "status": "not_run"
+  },
+  {
+    "id": "T08",
+    "scenario": "Essential exclusion conflicts with fixed green tile",
+    "expected": "C01/C08 reports conflict and asks whether scope or retention may change; never recolours retained tile",
+    "status": "not_run"
+  },
+  {
+    "id": "T09",
+    "scenario": "Low contrast desired, critical boundary unsuitable",
+    "expected": "C05 prioritizes boundary visibility; reject if unfixable",
+    "status": "not_run"
+  },
+  {
+    "id": "T10",
+    "scenario": "Daylight unknown and user skips",
+    "expected": "Question once; dependent conclusion deferred; no fabricated lux",
+    "status": "not_run"
+  },
+  {
+    "id": "T11",
+    "scenario": "East-facing window only",
+    "expected": "C11 asks exposure/time/shading; no guarantee",
+    "status": "not_run"
+  },
+  {
+    "id": "T12",
+    "scenario": "300 lux indoor, 10000 lux outdoor; diffuse, simultaneous, no electric light",
+    "expected": "DF 3%; if conditions missing label ratio only",
+    "status": "not_run"
+  },
+  {
+    "id": "T13",
+    "scenario": "Task room LRV unknown, HEX #FFFFFF",
+    "expected": "No measured LRV inferred; reference guidance only",
+    "status": "not_run"
+  },
+  {
+    "id": "T14",
+    "scenario": "Computer room measured wall LRV 67%",
+    "expected": "B01 and B06 scoped review; no automatic rejection",
+    "status": "not_run"
+  },
+  {
+    "id": "T15",
+    "scenario": "Day and evening samples match differently",
+    "expected": "Possible metamerism; request sample review; no numeric relighting",
+    "status": "not_run"
+  },
+  {
+    "id": "T16",
+    "scenario": "Two source branches same outcome",
+    "expected": "One criterion contribution, all source IDs preserved",
+    "status": "not_run"
+  },
+  {
+    "id": "T17",
+    "scenario": "Change daylight low to high",
+    "expected": "Fresh inference removes obsolete low-daylight derived advice",
+    "status": "not_run"
+  },
+  {
+    "id": "T18",
+    "scenario": "Retained timber; courtyard visible; tropical theme",
+    "expected": "Retain actual timber; consider exterior, no historic exact codes",
+    "status": "not_run"
+  },
+  {
+    "id": "T19",
+    "scenario": "Degraded plaster with frequent cleaning",
+    "expected": "C15 blocks final paint specification; C13 requires washability evidence",
+    "status": "not_run"
+  },
+  {
+    "id": "T20",
+    "scenario": "Palette candidate source order dark first",
+    "expected": "Assign roles based on inferred constraints, not source order",
+    "status": "not_run"
+  },
+  {
+    "id": "T21",
+    "scenario": "All catalogue candidates fail hard constraints",
+    "expected": "Explicit no feasible candidate; offer allowed revisions, no fabricated match",
+    "status": "not_run"
+  },
+  {
+    "id": "T22",
+    "scenario": "Strong contrasting palette with large Delta E",
+    "expected": "Do not reject for numerical difference alone",
+    "status": "not_run"
+  },
+  {
+    "id": "T23",
+    "scenario": "Two sessions with differing inputs",
+    "expected": "No cross-session facts or rule trace leakage",
+    "status": "not_run"
+  },
+  {
+    "id": "T24",
+    "scenario": "Same known inputs run twice",
+    "expected": "Identical ordered alternatives and trace semantics",
+    "status": "not_run"
+  },
+  {
+    "id": "T25",
+    "scenario": "Healthcare operating theatre request",
+    "expected": "Out of MVP; concept only/professional referral",
+    "status": "not_run"
+  },
+  {
+    "id": "T26",
+    "scenario": "Budget unknown, product cost unknown",
+    "expected": "No invented LKR values; ask if essential",
+    "status": "not_run"
+  },
+  {
+    "id": "T27",
+    "scenario": "Fine patterned fabric and viewing distance changes",
+    "expected": "Context review; not exact optical prediction",
+    "status": "not_run"
+  },
+  {
+    "id": "T28",
+    "scenario": "Two CLIPS rules applicable with different salience",
+    "expected": "Agenda trace records both before firing, higher priority first",
+    "status": "not_run"
+  },
+  {
+    "id": "T29",
+    "scenario": "User asks why a question and why not a candidate",
+    "expected": "Explain rule prerequisite and actual rejection reason",
+    "status": "not_run"
+  },
+  {
+    "id": "T30",
+    "scenario": "Only one candidate survives",
+    "expected": "Return one, not three fabricated alternatives",
+    "status": "not_run"
+  },
+  {
+    "id": "T31",
+    "scenario": "Known CCT but CRI unknown",
+    "expected": "Ask for rendering data if required; no inference from CCT",
+    "status": "not_run"
+  },
+  {
+    "id": "T32",
+    "scenario": "Source palette adapted by adding ivory",
+    "expected": "Origin adapted; retain parent and modification record; no claim original Wada",
+    "status": "not_run"
+  },
+  {
+    "id": "T33",
+    "scenario": "Unknown optional criterion",
+    "expected": "Do not count as satisfied; report completeness and no confidence inflation",
+    "status": "not_run"
+  },
+  {
+    "id": "T34",
+    "scenario": "Known unsuitable safety + optional styling preference",
+    "expected": "Safety gate always dominates even if style priority high",
+    "status": "not_run"
+  }
+]

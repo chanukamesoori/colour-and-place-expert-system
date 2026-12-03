@@ -1,0 +1,287 @@
+{
+  "ask-room_type": {},
+  "ask-activity": {
+    "room_type": "?room"
+  },
+  "ask-spatial_goal": {
+    "room_type": "?room"
+  },
+  "ask-daylight_level": {
+    "room_type": "?room"
+  },
+  "ask-theme": {
+    "room_type": "?room"
+  },
+  "ask-mood": {
+    "room_type": "?room"
+  },
+  "ask-retained_material": {
+    "room_type": "?room"
+  },
+  "ask-excluded_family": {
+    "room_type": "?room"
+  },
+  "ask-glare": {
+    "room_type": "?room"
+  },
+  "ask-critical_boundary": {
+    "room_type": "?room"
+  },
+  "ask-occupancy_period": {
+    "room_type": "?room"
+  },
+  "ask-local_safety_status": {
+    "room_type": "?room"
+  },
+  "ask-spatial_priority": {
+    "spatial_goal": "?v"
+  },
+  "ask-mood_priority": {
+    "mood": "?v"
+  },
+  "ask-exclusion_scope": {
+    "excluded_family": "?v"
+  },
+  "ask-moisture_exposure": {
+    "room_type": "?r"
+  },
+  "ask-cleaning_frequency": {
+    "room_type": "?r"
+  },
+  "ask-substrate_condition": {
+    "room_type": "?r"
+  },
+  "ask-slip_suitability": {},
+  "ask-moisture_suitability": {},
+  "ask-boundary_visibility": {
+    "critical_boundary": "yes"
+  },
+  "ask-finish_washability": {
+    "cleaning_frequency": "frequent"
+  },
+  "ask-window_orientation": {
+    "daylight_level": "?v"
+  },
+  "ask-direct_sun": {
+    "window_orientation": "E|W|NE|NW|SE|SW"
+  },
+  "ask-shading": {
+    "window_orientation": "E|W|NE|NW|SE|SW"
+  },
+  "ask-cct_k": {
+    "occupancy_period": "evening|day_and_evening"
+  },
+  "ask-cri_ra": {
+    "cct_k": "?c"
+  },
+  "ask-courtyard_visible": {
+    "theme": "tropical_courtyard|tropical_natural"
+  },
+  "ask-acoustic_suitability": {
+    "acoustic_requirement": "essential"
+  },
+  "ask-retained_wall": {
+    "retained_material": "?m"
+  },
+  "ask-retained_ceiling": {
+    "retained_material": "?m"
+  },
+  "ask-retained_floor": {
+    "retained_material": "?m"
+  },
+  "ask-retained_accent": {
+    "retained_material": "?m"
+  },
+  "ceiling-higher": {
+    "spatial_goal": "higher"
+  },
+  "ceiling-lower": {
+    "spatial_goal": "lower"
+  },
+  "opposite-goals": {
+    "spatial_goal": "higher_and_lower"
+  },
+  "wider-room": {
+    "spatial_goal": "wider"
+  },
+  "narrower-room": {
+    "spatial_goal": "narrower"
+  },
+  "deeper-room": {
+    "spatial_goal": "deeper"
+  },
+  "shorter-room": {
+    "spatial_goal": "shorter"
+  },
+  "grounded-room": {
+    "spatial_goal": "grounded"
+  },
+  "dim-light-review": {
+    "daylight_level": "low"
+  },
+  "dark-luxury": {
+    "daylight_level": "low",
+    "theme": "luxury"
+  },
+  "direct-glare": {
+    "glare": "direct"
+  },
+  "reflected-glare": {
+    "glare": "reflected"
+  },
+  "dark-gloss": {
+    "gloss": "glossy",
+    "glare": "reflected"
+  },
+  "rendering-independent": {
+    "cct_k": 3000
+  },
+  "metamerism-review": {
+    "sample_difference": "yes"
+  },
+  "two-scenes": {
+    "occupancy_period": "day_and_evening"
+  },
+  "east-west-inquiry": {
+    "window_orientation": "E"
+  },
+  "local-sun": {
+    "window_orientation": "N"
+  },
+  "sun-shading": {
+    "direct_sun": "yes"
+  },
+  "deep-room": {
+    "room_depth_m": 7,
+    "window_head_height_m": 2,
+    "window_arrangement": "single_sided"
+  },
+  "uneven-daylight": {
+    "daylight_distribution": "uneven"
+  },
+  "tinted-glazing": {
+    "glazing": "tinted"
+  },
+  "computer-lrv": {
+    "activity": "computer_work"
+  },
+  "task-focus": {
+    "activity": "concentration"
+  },
+  "boundary-first": {
+    "critical_boundary": "yes"
+  },
+  "personal-exclusion": {
+    "excluded_family": "green"
+  },
+  "serene-guidance": {
+    "mood": "serene"
+  },
+  "dramatic-guidance": {
+    "mood": "dramatic"
+  },
+  "energetic-guidance": {
+    "mood": "energetic"
+  },
+  "retained-timber": {
+    "retained_material": "timber"
+  },
+  "material-led-theme": {
+    "theme": "tropical_natural"
+  },
+  "courtyard-context": {
+    "courtyard_visible": "yes"
+  },
+  "expressive-theme": {
+    "theme": "tropical_expressive"
+  },
+  "fine-pattern": {
+    "pattern_scale": "fine"
+  },
+  "distance-review": {
+    "pattern_scale": "fine",
+    "viewing_distance_m": 3
+  },
+  "substrate-repair": {
+    "substrate_condition": "degraded"
+  },
+  "uneven-substrate": {
+    "substrate_condition": "uneven"
+  },
+  "frequent-cleaning": {
+    "cleaning_frequency": "frequent"
+  },
+  "low-contact-finish": {
+    "cleaning_frequency": "low"
+  },
+  "moderate-cleaning": {
+    "cleaning_frequency": "moderate"
+  },
+  "wet-assembly": {
+    "moisture_exposure": "wet"
+  },
+  "bath-finish": {
+    "room_type": "bathroom"
+  },
+  "wet-leather": {
+    "floor_material": "leather",
+    "moisture_exposure": "wet"
+  },
+  "humid-timber": {
+    "floor_material": "timber",
+    "moisture_exposure": "humid"
+  },
+  "stone-maintenance": {
+    "floor_material": "stone"
+  },
+  "tile-wear": {
+    "floor_material": "tile",
+    "traffic_level": "high"
+  },
+  "coating-yellowing": {
+    "coating_colour_stability": "ambering_or_yellowing_risk"
+  },
+  "sun-textile": {
+    "direct_sun": "yes",
+    "lightfastness_status": "unsuitable"
+  },
+  "budget-review": {
+    "budget": "constrained"
+  },
+  "reuse-first": {
+    "reuse_feasibility": "feasible"
+  },
+  "acoustic-independent": {
+    "acoustic_requirement": "essential"
+  },
+  "thermal-hot": {
+    "thermal_concern": "hot"
+  },
+  "thermal-cold": {
+    "thermal_concern": "cold"
+  },
+  "scope-referral": {
+    "room_type": "healthcare"
+  },
+  "screen-limit": {
+    "room_type": "living_room"
+  },
+  "sample-context": {
+    "room_type": "living_room"
+  },
+  "large-samples": {
+    "room_type": "living_room"
+  },
+  "surface-proportions": {
+    "room_type": "living_room"
+  },
+  "difference-not-harmony": {
+    "room_type": "living_room"
+  },
+  "explicit-uncertainty": {
+    "room_type": "living_room"
+  },
+  "ask-preferred_family": {
+    "room_type": "living_room"
+  }
+}

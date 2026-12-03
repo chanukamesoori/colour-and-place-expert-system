@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colour &amp; Place · __TITLE__</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f8f6ef;color:#283d32;font:14px system-ui,sans-serif}header{padding:20px 24px;border-bottom:1px solid #d9ddcf}h1{font:28px Georgia,serif;margin:0 0 8px}p{margin:5px 0;line-height:1.5}.toolbar{display:flex;flex-wrap:wrap;gap:10px;padding:14px 24px;background:#fff}label{display:grid;gap:4px;font-size:12px}select,input,button{font:inherit;padding:8px;border:1px solid #b6c3b5;border-radius:6px;background:#fff;color:#283d32;max-width:240px}button{cursor:pointer}button:hover{background:#e7eddf}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b27b4c}main{display:grid;grid-template-columns:minmax(0,1fr) 340px;min-height:560px}.canvas{position:relative;min-width:0}#graph{width:100%;height:600px;touch-action:none;background:radial-gradient(#d8ded2 1px,transparent 1px);background-size:20px 20px;cursor:grab}#graph:active{cursor:grabbing}aside{padding:18px;border-left:1px solid #d9ddcf;max-height:600px;overflow:auto;background:#fff}pre{white-space:pre-wrap;word-break:break-word;font:12px/1.5 ui-monospace,monospace}.legend{display:flex;gap:14px;flex-wrap:wrap;padding:12px 24px;font-size:12px}.badge{display:inline-block;width:12px;height:12px;margin-right:5px}.count{padding:8px 24px;font-size:12px}.node{cursor:pointer}.node:hover{filter:brightness(1.12)}.node text{pointer-events:none}.edge{stroke:#aab7aa;stroke-width:1.3;opacity:.5}.selected{stroke:#efb86c;stroke-width:4}.edge.hot{stroke:#b77739;stroke-width:2.5;opacity:1}#node-list{width:100%;max-width:100%;margin:10px 0}details{margin-top:12px}summary{cursor:pointer}#edge-list{font-size:12px;overflow-wrap:anywhere}#empty{position:absolute;top:40%;left:20%;background:white;padding:20px;display:none}@media(max-width:760px){main{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid #d9ddcf;max-height:360px}#graph{height:460px}.toolbar{padding:12px}select,input{max-width:180px}header{padding:16px}}
+aside{min-width:0}main{min-width:0}@media(max-width:760px){main{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<header><h1>__TITLE__</h1><p>Colour &amp; Place · an evidence-linked knowledge atlas</p><p>Structural edges show potential relationships, including absence and alternative conditions. Observed edges require native fact-version evidence. Seed rules belong to a separate environment.</p></header>
+<div class="toolbar">
+<label>Search all nodes<input id="search" placeholder="Rule, family, source or policy"></label>
+<label>Module<select id="module"><option value="">All modules</option></select></label>
+<label>Source book<select id="book"><option value="">All books</option></select></label>
+<label>Implementation status<select id="status"><option value="">All statuses</option></select></label>
+<label>View<select id="mode"><option value="focus">Selected neighborhood</option><option value="all">All filtered nodes</option></select></label>
+<label>Direction<select id="direction"><option value="both">Upstream + downstream</option><option value="up">Upstream</option><option value="down">Downstream</option></select></label>
+<label>Depth<select id="depth"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+<button id="reset">Reset</button><button id="fit">Fit graph</button><button id="zoom-in" aria-label="Zoom in">+</button><button id="zoom-out" aria-label="Zoom out">−</button><button id="download">Download visible SVG</button>
+</div>
+<div class="count" id="count" aria-live="polite"></div><div class="legend" id="legend"></div>
+<main><div class="canvas"><svg id="graph" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive knowledge network"><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10" fill="#82958a"/></marker></defs><g id="scene"></g></svg><p id="empty">No matching nodes. Clear filters or reset.</p></div>
+<aside><strong>Inspect a node</strong><p>Search and select here, or click a node. Drag the canvas to pan; scroll to zoom.</p><select id="node-list" aria-label="Choose node"></select><h2 id="selected-title"></h2><pre id="detail"></pre><details><summary>Visible edge evidence</summary><pre id="edge-list"></pre></details></aside></main>
+<script type="application/json" id="graph-data">__DATA__</script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('graph-data').textContent),$=id=>document.getElementById(id),NS='http://www.w3.org/2000/svg';
+const lookup=new Map(DATA.nodes.map(n=>[n.id,n])), defaultID=DATA.nodes.find(n=>n.label==='count-criterion')?.id||DATA.nodes.find(n=>n.type==='rule')?.id||DATA.nodes[0]?.id;
+let selected=defaultID,visible=[],shownEdges=[],positions=new Map(),scale=1,tx=0,ty=0,drag=null;
+function options(id,values){for(const value of [...new Set(values)].filter(Boolean).sort()){const option=document.createElement('option');option.value=value;option.textContent=value;$(id).append(option)}}
+options('module',DATA.nodes.map(n=>n.module));options('book',DATA.nodes.flatMap(n=>n.books||[]));options('status',DATA.nodes.map(n=>n.status));
+for(const [type,color] of Object.entries(DATA.colors)){const item=document.createElement('span'),badge=document.createElement('i');badge.className='badge';badge.style.background=color;badge.style.borderRadius=['input','fact'].includes(type)?'50%':'2px';if(['policy','rejection'].includes(type))badge.style.transform='rotate(45deg)';item.append(badge,document.createTextNode(type));$('legend').append(item)}
+function matches(n){const q=$('search').value.toLowerCase();return (!q||[n.id,n.label,n.detail?.source_file].join(' ').toLowerCase().includes(q))&&(!$('module').value||n.module===$('module').value)&&(!$('book').value||(n.books||[]).includes($('book').value))&&(!$('status').value||n.status===$('status').value)}
+function neighborhood(id){const found=new Set(id?[id]:[]);let frontier=[id];for(let i=0;i<Number($('depth').value);i++){const next=[];for(const edge of DATA.edges){let target=null;if($('direction').value!=='up'&&frontier.includes(edge.source))target=edge.target;if($('direction').value!=='down'&&frontier.includes(edge.target))target=edge.source;if(target&&!found.has(target)){found.add(target);next.push(target)}}frontier=next}return found}
+function el(tag,attributes){const e=document.createElementNS(NS,tag);for(const [k,v] of Object.entries(attributes||{}))e.setAttribute(k,v);return e}
+function transform(){$('scene').setAttribute('transform',`translate(${tx} ${ty}) scale(${scale})`)}
+function fit(){if(!visible.length)return;const xs=[...positions.values()].map(p=>p.x),ys=[...positions.values()].map(p=>p.y),w=Math.max(...xs)+300,h=Math.max(...ys)+65;scale=Math.min($('graph').clientWidth/w,$('graph').clientHeight/h,1.1)*.92;tx=20;ty=20;transform()}
+function inspect(){const n=lookup.get(selected);$('selected-title').textContent=n?.label||'No selection';$('detail').textContent=n?JSON.stringify(n.detail||n,null,2):''}
+function render(){const filtered=DATA.nodes.filter(matches);if(!filtered.some(n=>n.id===selected))selected=filtered[0]?.id;
+ const list=$('node-list');list.replaceChildren();for(const n of filtered){const o=document.createElement('option');o.value=n.id;o.textContent=n.label+' · '+n.type;list.append(o)}if(selected)list.value=selected;
+ const related=neighborhood(selected);visible=$('mode').value==='focus'?DATA.nodes.filter(n=>related.has(n.id)):filtered;
+ const ids=new Set(visible.map(n=>n.id));shownEdges=DATA.edges.filter(e=>ids.has(e.source)&&ids.has(e.target));
+ $('count').textContent=`${visible.length} / ${DATA.nodes.length} nodes · ${shownEdges.length} / ${DATA.edges.length} edges. ${$('mode').value==='focus'?'Filters choose the focus; neighbors retain their context.':'All filtered nodes displayed; use focus for readable detail.'}`;
+ $('empty').style.display=visible.length?'none':'block';const scene=$('scene');scene.replaceChildren();positions=new Map();
+ const types=[...new Set(visible.map(n=>n.type))];let widest=0;
+ types.forEach((type,col)=>{const group=visible.filter(n=>n.type===type).sort((a,b)=>a.label.localeCompare(b.label));group.forEach((n,i)=>positions.set(n.id,{x:col*340,y:i*66}));widest=Math.max(widest,group.length)});
+ if(types.length===1){visible.forEach((n,i)=>positions.set(n.id,{x:(i%4)*340,y:Math.floor(i/4)*78}))}
+ for(const edge of shownEdges){const a=positions.get(edge.source),b=positions.get(edge.target);let d;
+ if(edge.source===edge.target)d=`M${a.x+250} ${a.y} C${a.x+330} ${a.y-45} ${a.x+330} ${a.y+80} ${a.x+280} ${a.y+22}`;
+ else if(a.x===b.x){const down=b.y>a.y;d=`M${a.x+140} ${a.y+(down?44:0)} Q${a.x+190} ${(a.y+b.y)/2+22} ${b.x+140} ${b.y+(down?0:44)}`}
+ else {const right=b.x>a.x;d=`M${a.x+(right?280:0)} ${a.y+22} Q${(a.x+b.x)/2+140} ${(a.y+b.y)/2+22} ${b.x+(right?0:280)} ${b.y+22}`}
+ const path=el('path',{d,fill:'none',class:'edge'+(edge.source===selected||edge.target===selected?' hot':''),'marker-end':'url(#arrow)'});const title=el('title');title.textContent=edge.type+' · '+JSON.stringify(edge.evidence);path.append(title);scene.append(path)}
+ for(const n of visible){const p=positions.get(n.id),g=el('g',{transform:`translate(${p.x} ${p.y})`,class:'node','data-id':n.id,tabindex:'0',role:'button','aria-label':n.label});let shape;
+ if(['policy','rejection'].includes(n.type))shape=el('polygon',{points:'0,22 20,0 260,0 280,22 260,44 20,44'});else shape=el('rect',{width:280,height:44,rx:['input','fact'].includes(n.type)?22:6});
+ shape.setAttribute('fill',DATA.colors[n.type]||'#365846');if(n.id===selected)shape.setAttribute('class','selected');g.append(shape);const label=el('text',{x:14,y:28,fill:'white','font-size':15,'font-family':'system-ui'});label.textContent=n.label.length>30?n.label.slice(0,28)+'…':n.label;g.append(label);const title=el('title');title.textContent=n.label+'\n'+n.id;g.append(title);
+ const choose=()=>{selected=n.id;$('search').value='';$('module').value='';$('book').value='';$('status').value='';render()};g.onclick=e=>{e.stopPropagation();choose()};g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();choose()}};scene.append(g)}
+ $('edge-list').textContent=JSON.stringify(shownEdges,null,2);inspect();fit();window.graphState={visible:visible.map(n=>n.id),edges:shownEdges,selected};}
+for(const id of ['search','module','book','status','mode','direction','depth'])$(id).addEventListener(id==='search'?'input':'change',render);
+$('node-list').onchange=()=>{selected=$('node-list').value;render()};$('reset').onclick=()=>{for(const id of ['search','module','book','status'])$(id).value='';$('mode').value='focus';$('direction').value='both';$('depth').value='1';selected=defaultID;render()};$('fit').onclick=fit;
+function zoom(factor,cx=$('graph').clientWidth/2,cy=$('graph').clientHeight/2){const old=scale;scale=Math.max(.025,Math.min(6,scale*factor));tx=cx-(cx-tx)*scale/old;ty=cy-(cy-ty)*scale/old;transform()}
+$('zoom-in').onclick=()=>zoom(1.3);$('zoom-out').onclick=()=>zoom(1/1.3);
+$('graph').onwheel=e=>{e.preventDefault();const box=$('graph').getBoundingClientRect();zoom(e.deltaY<0?1.15:1/1.15,e.clientX-box.left,e.clientY-box.top)};
+$('graph').addEventListener('pointerdown',e=>{if(e.target.closest('.node'))return;drag={x:e.clientX,y:e.clientY,tx,ty};$('graph').setPointerCapture(e.pointerId)});
+$('graph').onpointermove=e=>{if(drag){tx=drag.tx+e.clientX-drag.x;ty=drag.ty+e.clientY-drag.y;transform()}};$('graph').onpointerup=()=>drag=null;
+$('download').onclick=()=>{const clone=$('graph').cloneNode(true);clone.setAttribute('width',$('graph').clientWidth);clone.setAttribute('height',$('graph').clientHeight);const style=el('style');style.textContent='.edge{stroke:#aab7aa;stroke-width:1.3;opacity:.5}.edge.hot{stroke:#b77739;stroke-width:2.5;opacity:1}.selected{stroke:#efb86c;stroke-width:4}';clone.prepend(style);const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(clone)],{type:'image/svg+xml'})),a=document.createElement('a');a.href=url;a.download='knowledge-network-view.svg';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+window.addEventListener('resize',fit);render();
+</script></body></html>

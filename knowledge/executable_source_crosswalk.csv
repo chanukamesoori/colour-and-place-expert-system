@@ -1,0 +1,141 @@
+rule,module,family,source_id,source_reference,kind,tests
+ask-room_type,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+ask-activity,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-spatial_goal,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-daylight_level,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-theme,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-mood,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-retained_material,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-excluded_family,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-glare,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-critical_boundary,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-occupancy_period,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-local_safety_status,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-spatial_priority,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-spatial_priority,elicitation,MR-087,B02-R012,220–221,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-mood_priority,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-mood_priority,elicitation,MR-087,B02-R012,220–221,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-exclusion_scope,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-moisture_exposure,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-cleaning_frequency,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-substrate_condition,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-slip_suitability,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+ask-moisture_suitability,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+ask-boundary_visibility,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-finish_washability,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-window_orientation,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-direct_sun,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-shading,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-cct_k,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-cri_ra,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-courtyard_visible,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-acoustic_suitability,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_rules.py::test_rule_witness
+ask-retained_wall,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_wall,elicitation,MR-110,B04-R006,9–10,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_ceiling,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_ceiling,elicitation,MR-110,B04-R006,9–10,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_floor,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_floor,elicitation,MR-110,B04-R006,9–10,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_accent,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ask-retained_accent,elicitation,MR-110,B04-R006,9–10,elicitation,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+ceiling-higher,geometry,MR-045,B01-R017,"68, 73",advisory,tests/test_rules.py::test_rule_witness
+ceiling-lower,geometry,MR-046,B01-R018,"67, 73",advisory,tests/test_rules.py::test_rule_witness
+opposite-goals,geometry,MR-088,B02-R013,220–221,advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+wider-room,geometry,MR-047,B01-R019,67–68,advisory,tests/test_rules.py::test_rule_witness
+narrower-room,geometry,MR-048,B01-R020,67–68,advisory,tests/test_rules.py::test_rule_witness
+deeper-room,geometry,MR-009,B01-R022,67–68,advisory,tests/test_rules.py::test_rule_witness
+shorter-room,geometry,MR-009,B01-R021,67–68,advisory,tests/test_rules.py::test_rule_witness
+grounded-room,geometry,MR-049,B01-R023,73,advisory,tests/test_rules.py::test_rule_witness
+reflected-glare,lighting,MR-013,B01-R031,46–47,advisory,tests/test_rules.py::test_rule_witness
+reflected-glare,lighting,MR-013,B06-R021,53,advisory,tests/test_rules.py::test_rule_witness
+rendering-independent,lighting,MR-010,B01-R028,43–44,advisory,tests/test_rules.py::test_rule_witness
+metamerism-review,lighting,MR-028,B06-R026,61,advisory,tests/test_rules.py::test_rule_witness
+metamerism-review,lighting,MR-028,B09-R020,304–305,advisory,tests/test_rules.py::test_rule_witness
+two-scenes,lighting,MR-023,B07-R027,p. 240; design adaptation,advisory,tests/test_rules.py::test_rule_witness
+east-west-inquiry,daylight,MR-169,B07-R002,"Sun path depends on location and time; pp. 78–80,100",advisory,tests/test_rules.py::test_rule_witness
+local-sun,daylight,MR-173,B07-R007,"Regional solar geometry matters; pp. 23–24,78–80; local adaptation",advisory,tests/test_rules.py::test_rule_witness
+sun-shading,daylight,MR-012,B06-R032,79–83,advisory,tests/test_rules.py::test_rule_witness
+deep-room,daylight,MR-024,B07-R008,"Preliminary heuristic, not compliance; pp. 105–106,188",advisory,tests/test_rules.py::test_rule_witness
+uneven-daylight,daylight,MR-024,B06-R031,74–78,advisory,tests/test_rules.py::test_rule_witness
+tinted-glazing,daylight,MR-025,B07-R025,"Table 6.2, p. 241",advisory,tests/test_rules.py::test_rule_witness
+computer-lrv,lighting,MR-061,B01-R047,105,advisory,tests/test_rules.py::test_rule_witness
+task-focus,composition,MR-034,B06-R005,22–23,advisory,tests/test_rules.py::test_rule_witness
+boundary-first,accessibility,MR-016,B04-R019,7–8; B02 accessibility,advisory,tests/test_rules.py::test_rule_witness
+personal-exclusion,mood_theme,MR-001,B05-R013,14–16,advisory,tests/test_rules.py::test_rule_witness
+dramatic-guidance,mood_theme,MR-007,B05-R010,11,advisory,tests/test_rules.py::test_rule_witness
+energetic-guidance,mood_theme,MR-005,B05-R023,20–22,advisory,tests/test_rules.py::test_rule_witness
+retained-timber,materials,MR-017,B12-R019,"Ch 7, PDF pp. 184–185; solid wood properties section",advisory,tests/test_rules.py::test_rule_witness
+courtyard-context,context,MR-212,B11-R005,"5–11, 13–15",advisory,tests/test_rules.py::test_rule_witness
+expressive-theme,mood_theme,MR-217,B11-R011,16,advisory,tests/test_rules.py::test_rule_witness
+fine-pattern,colour_context,MR-020,B04-R015,8,advisory,tests/test_rules.py::test_rule_witness
+fine-pattern,colour_context,MR-020,B09-R008,115,advisory,tests/test_rules.py::test_rule_witness
+distance-review,colour_context,MR-020,B04-R017,8,advisory,tests/test_rules.py::test_rule_witness
+substrate-repair,materials,MR-226,B12-R006,"Ch 11, PDF p. 297",advisory,tests/test_rules.py::test_rule_witness
+frequent-cleaning,materials,MR-227,B12-R010,"Ch 1, PDF pp. 15–16, 27–28",advisory,tests/test_rules.py::test_rule_witness
+low-contact-finish,materials,MR-222,B12-R001,"Ch 11, PDF p. 297, Table 11.1",advisory,tests/test_rules.py::test_rule_witness
+moderate-cleaning,materials,MR-223,B12-R002,"Ch 11, PDF p. 297, Table 11.1",advisory,tests/test_rules.py::test_rule_witness
+wet-assembly,materials,MR-228,B12-R011,"Ch 1, PDF p. 16",advisory,tests/test_rules.py::test_rule_witness
+bath-finish,materials,MR-240,B12-R027,"Ch 1, PDF p. 26; Ch 14, PDF p. 417",advisory,tests/test_rules.py::test_rule_witness
+wet-leather,materials,MR-236,B12-R023,"Ch 12, PDF pp. 358–360",advisory,tests/test_rules.py::test_rule_witness
+humid-timber,materials,MR-233,B12-R020,"Ch 7, PDF p. 184",advisory,tests/test_rules.py::test_rule_witness
+stone-maintenance,materials,MR-232,B12-R018,"Ch 13, PDF pp. 366–368",advisory,tests/test_rules.py::test_rule_witness
+tile-wear,materials,MR-230,B12-R016,"Ch 13, PDF p. 365, Table 13.2",advisory,tests/test_rules.py::test_rule_witness
+coating-yellowing,materials,MR-234,B12-R021,"Ch 11, PDF pp. 308–310",advisory,tests/test_rules.py::test_rule_witness
+sun-textile,materials,MR-235,B12-R022,"Ch 12, PDF pp. 335–336",advisory,tests/test_rules.py::test_rule_witness
+budget-review,materials,MR-237,B12-R024,"Ch 1, PDF pp. 30–31",advisory,tests/test_rules.py::test_rule_witness
+reuse-first,materials,MR-239,B12-R026,"Ch 2, PDF pp. 33–34, 37–38",advisory,tests/test_rules.py::test_rule_witness
+acoustic-independent,materials,MR-238,B12-R025,"Ch 15, PDF pp. 476–477",advisory,tests/test_rules.py::test_rule_witness
+thermal-hot,context,MR-062,B01-R049,107–108,advisory,tests/test_rules.py::test_rule_witness
+thermal-cold,context,MR-063,B01-R050,107–108,advisory,tests/test_rules.py::test_rule_witness
+screen-limit,validation,MR-031,B09-R001,"53–82, 139",advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+screen-limit,validation,MR-205,B10-R014,"8.2–8.5, 16.2",advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+sample-context,validation,MR-011,B03-R015,22–24; scan limitation,advisory,tests/test_rules.py::test_rule_witness
+large-samples,validation,MR-018,B03-R011,23–24,advisory,tests/test_rules.py::test_rule_witness
+surface-proportions,validation,MR-006,B03-R013,23–24,advisory,tests/test_rules.py::test_rule_witness
+difference-not-harmony,validation,MR-195,B09-R018,80–82; implementation distinction,advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+difference-not-harmony,validation,MR-030,B10-R003,2.17–2.19,advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+explicit-uncertainty,validation,MR-003,B01-R067,77–81,advisory,tests/test_rules.py::test_rule_witness
+validated-daylight-factor,daylight,MR-175,B07-R012,DF = 100 Ei/Eo; p. 148,domain,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+unvalidated-light-ratio,daylight,MR-176,B07-R013,"Measurement context; pp. 143,148; implementation safeguard",domain,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+mood-quiet,evaluation,MR-143,B05-R035,65–115,evaluation,tests/test_acceptance.py; tests/test_engine.py; tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_production_coverage.py
+mood-earthy,evaluation,MR-143,B05-R035,65–115,evaluation,tests/test_acceptance.py; tests/test_engine.py; tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_production_coverage.py
+mood-drama,evaluation,MR-143,B05-R035,65–115,evaluation,tests/test_acceptance.py; tests/test_engine.py; tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_production_coverage.py
+mood-energy,evaluation,MR-143,B05-R035,65–115,evaluation,tests/test_acceptance.py; tests/test_engine.py; tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_production_coverage.py
+select-champion,ranking,MR-022,B02-R010,215,control,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+ceiling-higher-fit,evaluation,MR-045,B01-R017,"68, 73",evaluation,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+ceiling-lower-fit,evaluation,MR-046,B01-R018,"67, 73",evaluation,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
+essential-failure-support,evaluation,MR-021,B02-R011,"215, 220–221",evaluation,tests/test_acceptance.py
+safety-failure-support,evaluation,MR-021,B12-R013,"Ch 1, PDF pp. 19–26; proposed hard gate",evaluation,tests/test_acceptance.py
+colour-relationship-fit,composition,MR-122,B05-R002,13,evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+colour-relationship-fit,composition,MR-123,B05-R003,13,evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+colour-relationship-fit,composition,MR-124,B05-R004,13,evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+tone-objective-fit,composition,MR-103,B03-R003,20–21,evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+calm-complementary-allocation,composition,MR-125,B05-R005,13,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+grounded-balance-fit,geometry,MR-049,B01-R023,73,evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-colour_relationship,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-composition_priority,elicitation,MR-087,B02-R012,220–221,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-daylight_obstruction,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-window_arrangement,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-exterior_reflection,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-task_location,elicitation,MR-003,B01-R067,77–81,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-visual_review,elicitation,MR-014,B02-R021,336–339,elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-floor_wear_suitability,elicitation,MR-227,B12-R010,"Ch 1, PDF pp. 15–16, 27–28",elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+ask-textile_lightfastness,elicitation,MR-235,B12-R022,"Ch 12, PDF pp. 335–336",elicitation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+furniture-daylight-path,daylight,MR-179,B07-R018,"pp. 128, section 5.1.4",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+exterior-obstruction-review,daylight,MR-170,B07-R003,Microclimate varies over site; pp. 90–93,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+bright-exterior-reflection,daylight,MR-171,B07-R004,"Obstruction can also reflect useful light; pp. 93,204",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+courtyard-light-path,daylight,MR-177,B07-R014,"Geometry and reflected paths govern performance; pp. 118–125,128",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+exterior-colour-cast,context,MR-172,B07-R005,Natural surfaces alter reflected spectrum; pp. 235–236,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+fixed-task-lighting,lighting,MR-164,B06-R036,214–215,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+flexible-task-lighting,lighting,MR-165,B06-R037,214–215,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+spatial-perimeter-lighting,lighting,MR-150,B06-R010,30–32,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+diffuse-wall-imperfections,lighting,MR-155,B06-R018,46,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+visual-detail-review,accessibility,MR-014,B02-R021,336–339,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+visual-detail-review,accessibility,MR-090,B02-R019,312–313,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+adaptation-transition-review,accessibility,MR-015,B02-R027,"339, 342",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+adaptation-transition-review,accessibility,MR-015,B06-R003,"12, 19–21",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+adaptation-transition-review,accessibility,MR-015,B09-R014,"134–135, 146–165",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+controls-visibility-review,accessibility,MR-096,B02-R028,342,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+washable-wall-glare-tradeoff,materials,MR-013,B12-R004,"Ch 11, PDF p. 297, Table 11.1; B06/B08 for glare context",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+washable-wall-glare-tradeoff,materials,MR-227,B12-R010,"Ch 1, PDF pp. 15–16, 27–28",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+floor-wear-check,evaluation,MR-227,B12-R010,"Ch 1, PDF pp. 15–16, 27–28",evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py

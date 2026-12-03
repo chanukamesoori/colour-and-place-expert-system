@@ -1,0 +1,347 @@
+﻿master_id,module,source_rule_id,condition,action,source_reference,validation
+MR-001,Elicitation,B01-R001,Client associations or preferences conflict with a generic hue association,Prioritize elicited preferences and review alternatives,"19–21, 28–29",pending
+MR-001,Elicitation,B02-R034,Client has different priorities than a generic aesthetic heuristic,Reassess alternatives with user requirements; do not override essential safety,"214–215, 220–221",pending
+MR-001,Elicitation,B05-R013,Client reports negative personal associations,Down-rank or exclude the associated colour according to client priority,14–16,pending
+MR-001,Elicitation,B07-R033,Colour preferences conflict with generic mood rules,prioritize verified individual/cultural needs subject to functional constraints,"pp. 243–244,423",pending
+MR-001,Elicitation,B11-R016,regional style requested but occupant preferences conflict,offer alternatives instead of imposing a fixed Bawa palette,"4–5, 12, 16",pending
+MR-002,Elicitation,B01-R002,Cultural symbolism matters,Ask users about locally meaningful or unacceptable colours,"21, 28",pending
+MR-002,Elicitation,B02-R033,Colour symbolism is proposed based on another culture,Verify meaning with the actual users before applying,438–440; 15,pending
+MR-002,Elicitation,B05-R014,Cultural meaning is important,Ask about local and individual colour associations before selecting,16,pending
+MR-002,Elicitation,B05-R015,Only demographic identity is known,Do not infer an individual's colour preferences from group membership,16,pending
+MR-003,Elicitation,B01-R067,Critical input unknown,Ask targeted follow-up before making dependent recommendation,77–81,pending
+MR-003,Elicitation,B05-R016,Desired message is unknown,Ask for the intended atmosphere before selecting dominant colours,62,pending
+MR-004,Composition,B01-R012,Dominant colour chosen,Choose harmonious contrasting secondary colour,72,pending
+MR-004,Composition,B05-R017,Dominant colour selected,Select supporting colours and accents to reinforce the intended mood,62,pending
+MR-005,Composition,B01-R013,Highly saturated accent proposed,Keep its area small,72,pending
+MR-005,Composition,B05-R023,Energetic red requested,Consider vivid red for selected accents rather than assuming suitability for all surfaces,20–22,pending
+MR-005,Composition,B07-R021,Saturated colour is essential to brief,consider restricted accent area or alternative allocation,"Adaptation of pp. 240,247–248; not a mandatory area ratio",pending
+MR-006,Composition,B01-R015,Same hues in different surface proportions,Reassess atmosphere rather than treating palettes as equivalent,72,pending
+MR-006,Composition,B03-R009,Palette is selected for an actual room,Determine visible colour areas independently of equal-area book swatches,23–24,pending
+MR-006,Composition,B03-R010,A palette is visually unbalanced at proposed areas,Adjust relative colour quantities and compare alternatives,23–24,pending
+MR-006,Composition,B03-R013,A catalogue entry is used for interior design,Assign surface roles using B01/B02 rules rather than source swatch order,23–24,pending
+MR-007,Composition,B01-R014,Important feature needs attention,Use distinct accent contrast,"72, 75",pending
+MR-007,Composition,B05-R021,One element needs emphasis,Consider reserving accent colour for the element; avoid excessive repetition,9,pending
+MR-007,Composition,B05-R010,Drama desired at a focal point,Consider larger relative lightness contrast locally,11,pending
+MR-008,Composition,B03-R006,Warm or cool appearance is requested,Assess the specific hue nuance rather than assuming a fixed temperature for the entire hue family,22,pending
+MR-008,Composition,B05-R008,Warm/cool character ambiguous,Inspect undertones rather than relying solely on hue family,12,pending
+MR-009,Geometry,B01-R021,End wall should appear closer,Consider warm bright advancing colour on end wall,67–68,pending
+MR-009,Geometry,B01-R022,End wall should appear farther away,Consider light cool receding colour,67–68,pending
+MR-009,Geometry,B01-R026,Wall intended to feel close or enclosing,Consider warm nuances,73,pending
+MR-009,Geometry,B01-R027,Wall intended to feel distant,Consider cool nuances,73,pending
+MR-009,Geometry,B05-R012,Advancing or receding effect requested,Consider warm/cool character and saturation together; verify in context,17,pending
+MR-010,Lighting,B01-R028,Artificial lighting selected,Record CCT and colour rendering separately,43–44,pending
+MR-010,Lighting,B06-R024,Two sources have equal CCT,Do not infer equal colour rendering; request CRI/SPD and samples,58–59,pending
+MR-010,Lighting,B06-R025,Two sources have equal CRI and CCT,Do not assume identical rendering; inspect critical colours,59,pending
+MR-011,Validation,B01-R029,Colour or material proposed,Test physical samples under intended illumination,43,pending
+MR-011,Validation,B03-R015,A candidate uses scanned RGB values,Mark values approximate and require actual material/paint sample verification,22–24; scan limitation,pending
+MR-011,Validation,B04-R020,A candidate passes harmony and context rules but lacks real material/context review,Label provisional; request actual adjacent samples under relevant lighting and viewing conditions (B01/B02),2–10; B01 lighting/material,pending
+MR-011,Validation,B06-R040,Final palette and lighting not physically checked,Mark provisional; require actual finishes and intended sources in mock-up,247,pending
+MR-011,Validation,B07-R028,Colour rendering critical,test material samples under intended illuminants,pp. 236–242,pending
+MR-011,Validation,B07-R034,Daylight/reflectance data incomplete or palette untested,report provisional result and request measurements or sample check,"pp. 148,188,240–242; implementation safeguard",pending
+MR-011,Validation,B10-R017,final palette is communicated through screen or print,disclose reproduction differences and request actual finish samples,"6.4–6.6, 10, 14–15",pending
+MR-011,Validation,B12-R028,Colour selection depends on a specific finish or coating,"Review the actual finished sample, not a bare substrate or generic screen colour.","Ch 11, PDF pp. 297–298, 308–310; proposed validation application",pending
+MR-012,Lighting,B01-R032,Daylight glare present,Consider adjustable shading,47,pending
+MR-012,Lighting,B02-R018,Daylight causes discomfort or task difficulty,"Investigate glare, excess brightness, heat gain and adjustable controls","311, 314",pending
+MR-012,Lighting,B06-R032,Direct sun creates glare or heat gain,Investigate shading while preserving useful daylight,79–83,pending
+MR-012,Lighting,B07-R006,Window faces east or west and receives low-angle sun,investigate suitable shading and glare before palette approval,Low-angle sunlight is difficult to shade; pp. 111–113,pending
+MR-012,Lighting,B07-R029,Blinds are usually closed while lights are on,investigate glare/solar gain and alternative shading strategies,"pp. 205, section 7.2",pending
+MR-013,Lighting,B01-R031,Reflected glare from shiny finish,Consider lower-gloss finish and revise light positioning,46–47,pending
+MR-013,Lighting,B02-R025,Glossy materials create reflected glare or confusing images,"Consider matte, brushed, frosted or non-reflective alternatives as appropriate","337, 342",pending
+MR-013,Lighting,B06-R021,Glossy task surface causes reflections,Consider low-gloss finish and reposition lighting,53,pending
+MR-013,Lighting,B06-R022,Glossy retained feature causes reflections,Review reflected field of view and shield/reposition bright sources,213–214,pending
+MR-013,Lighting,B07-R022,Dark glossy finish chosen to reduce glare,do not assume low diffuse reflectance eliminates specular glare,"Figure 6.4, p. 216",pending
+MR-013,Lighting,B07-R023,Bright glossy surface in task reflection path,consider matte surface and reposition task/light,pp. 410–413,pending
+MR-013,Lighting,B07-R030,Screen/task exhibits veiling reflections,change viewing geometry or shading and re-evaluate finishes,pp. 410–415,pending
+MR-013,Lighting,B12-R004,High-sheen wall proposed where glare or imperfections are a concern,Review a lower-sheen alternative and test its actual lighting appearance.,"Ch 11, PDF p. 297, Table 11.1; B06/B08 for glare context",pending
+MR-014,Accessibility,B01-R034,Older users need visual comfort,"Assess adequate illumination, glare and contrast","71, 132",pending
+MR-014,Accessibility,B02-R014,User is an older adult,Ask about actual functional abilities rather than inferring needs solely from age,"214, 216–219",pending
+MR-014,Accessibility,B02-R021,Occupant reports visual impairment or difficulty,Ask about functional problems and review actual lighting and surfaces; refer complex cases to qualified specialists,336–339,pending
+MR-014,Accessibility,B06-R004,Older occupants or reduced visual discrimination reported,"Assess task lighting, contrast and glare together",19–21,pending
+MR-015,Accessibility,B02-R027,User struggles with abrupt light-level changes,Assess more even distribution and task-specific lighting,"339, 342",pending
+MR-015,Accessibility,B06-R003,Brightness changes sharply between adjoining zones,Review adaptation and safe transitions,"12, 19–21",pending
+MR-015,Accessibility,B09-R014,Observer moves between differently lit zones,Allow adaptation before judging samples,"134–135, 146–165",pending
+MR-016,Accessibility,B01-R016,Insufficient spatial legibility,"Introduce controlled hue, saturation or brightness contrast","72, 75",pending
+MR-016,Accessibility,B04-R019,"Contextual blending or softer boundaries conflicts with required visibility of a step, door, control or other critical feature",Prioritize physical/functional visibility review (B02) and revise or reject decorative option,7–8; B02 accessibility,pending
+MR-016,Accessibility,B05-R006,Monotone palette obscures essential boundaries,Add suitable contrast in colour or texture; check visibility,13,pending
+MR-016,Accessibility,B06-R013,Navigation visibility is poor,Increase usable visibility before preserving a dim aesthetic,33,pending
+MR-017,Materials,B01-R035,Surface substrate or texture changes,Reassess same colour on the actual substrate and finish,"50, 55",pending
+MR-017,Materials,B01-R037,Material and palette contribute competing impressions,Assess material and colour as a combined visual and sensory system,"50, 55",pending
+MR-017,Materials,B02-R003,Theme has been selected,"Evaluate colour together with texture, form, scale, material and function",98–101,pending
+MR-017,Materials,B03-R007,Colourant will be applied to a different substrate,Request material-specific sample assessment,22–23,pending
+MR-017,Materials,B10-R007,two materials have different gloss or texture,compare total material appearance as well as colour difference,"2.15, 14.1",pending
+MR-017,Materials,B10-R008,finish is textured,assess lightness variations and texture in representative samples,2.15,pending
+MR-017,Materials,B12-R019,Wood is retained or proposed as a dominant material,"Evaluate actual grain, species, stain and natural colour variation.","Ch 7, PDF pp. 184–185; solid wood properties section",pending
+MR-018,Validation,B03-R011,Colour moves from a small swatch to a large surface,Test a larger sample before final acceptance,23–24,pending
+MR-018,Validation,B07-R020,Colour is selected from small swatch for large wall,require larger sample in intended location,"Area changes perceived strength; pp. 240,244–246",pending
+MR-018,Validation,B09-R015,Paint chip approved away from installation,Require larger in-context sample under planned light,"Introduction xxi, 134–139",pending
+MR-019,Context,B04-R001,Same nominal colour appears in different surrounds,Assess each context independently; retain identical nominal colour identifiers,9–10,pending
+MR-019,Context,B04-R002,Adjacent background changes,Re-evaluate foreground appearance and palette suitability,"2, 9–10",pending
+MR-019,Context,B04-R004,Foreground/background hues or lightness differ substantially,Flag possible contextual contrast and request paired sample comparison,"2, 9–10",pending
+MR-019,Context,B04-R005,A surface candidate is evaluated only as an isolated swatch,Request a view alongside its actual neighbouring finishes,9–10,pending
+MR-019,Context,B05-R011,Small swatch surrounded by a large colour mass,Evaluate with actual surrounding colours,12,pending
+MR-019,Context,B07-R031,Colour appearance varies strongly across visual field,assess adjacent colours and adaptation before matching,"pp. 225–226,244–248",pending
+MR-019,Context,B09-R005,Adjacent background changes,Re-evaluate perceived colour and contrast,113–114,pending
+MR-019,Context,B09-R006,Same colour is used on dark and light backgrounds,Flag potential simultaneous lightness contrast,113,pending
+MR-020,Context,B04-R015,Fine repeated patterns are present,"Evaluate overall perceived colour at intended viewing distances, not isolated motifs alone",8,pending
+MR-020,Context,B04-R017,Pattern scale or viewing distance changes,Repeat review for optical blending or visual differentiation,8,pending
+MR-020,Context,B09-R008,Fine repeated textile pattern is evaluated,Assess at intended viewing distance for spreading,115,pending
+MR-021,Decision,B02-R011,Candidate fails an essential requirement,Eliminate or revise the candidate; retain the reason,"215, 220–221",pending
+MR-021,Decision,B03-R016,A catalogue candidate conflicts with an essential functional or accessibility constraint,Revise colour allocation or reject the candidate; explain the conflict,18–24; B02 prioritization,pending
+MR-021,Decision,B12-R013,Candidate finish is known to fail applicable mandatory safety requirement,Exclude candidate from feasible recommendations; explain the unmet requirement.,"Ch 1, PDF pp. 19–26; proposed hard gate",pending
+MR-022,Decision,B02-R010,Design problem has multiple feasible solutions,Generate several alternatives before narrowing the set,215,pending
+MR-022,Decision,B08-R007,Several independent design choices are adjustable,"Generate alternatives using a morphological matrix of parameter variants, then filter incompatible combinations","11, The Morphological Box",pending
+MR-023,Lighting,B02-R017,Daylight and electric light both contribute,Assess integration of artificial lighting and daylight controls,312,pending
+MR-023,Lighting,B07-R026,Daylight supplemented by electric lighting,assess light distribution and colour compatibility,pp. 240–242,pending
+MR-023,Lighting,B07-R027,Same room used during day and after dark,consider separate adjustable scenes and test palette in both,p. 240; design adaptation,pending
+MR-024,Daylight,B02-R016,Single-sided daylight is poorly distributed and redesign is possible,Consider bilateral or multi-sided daylight strategies,312,pending
+MR-024,Daylight,B06-R030,Daylight depth inadequate with single-sided window,"Assess window-head height, depth, reflectance and supplemental lighting",74–75,pending
+MR-024,Daylight,B06-R031,Daylight distribution uneven,"Evaluate higher/bilateral openings, light shelves or supplementary light",74–78,pending
+MR-024,Daylight,B07-R008,Single-sided room depth exceeds 2 × window-head height,flag potential deep-zone daylight deficit,"Preliminary heuristic, not compliance; pp. 105–106,188",pending
+MR-024,Daylight,B07-R009,Deep-plan zone has limited sky access,assess internally reflected light and supplementary illumination,"IRC important away from windows; pp. 143–146,235",pending
+MR-024,Daylight,B07-R010,Daylight varies sharply between near and far zones,assess window arrangement and reflectance pathways,Uniformity improved through distributed openings and reflective finishes; p. 188,pending
+MR-025,Daylight,B06-R033,Tinted glazing present,Assess daylight appearance through actual glazing,83,pending
+MR-025,Daylight,B07-R025,Glazing is tinted or coated,test colour under actual transmitted daylight; request product data,"Table 6.2, p. 241",pending
+MR-026,Daylight,B06-R014,Large dark low-reflectance surfaces and dim appearance,Consider lighter finishes or revised lighting distribution,43–45,pending
+MR-026,Daylight,B07-R016,Existing dark side walls in cellular sidelit office,"consider higher-reflectance matte finishes, with glare check",Refurbishment reflection pathways; section 5.1.4,pending
+MR-026,Daylight,B11-R008,dark roof and shaded interior appear dim,investigate lighter wall finish and supplemental lighting,9–15,pending
+MR-026,Daylight,B09-R003,White wall appears dim,Assess illumination before changing nominal colour lightness,86–87,pending
+MR-026,Daylight,B12-R008,Light distribution is inadequate and walls are dark,Consider a lighter higher-reflectance wall finish; verify actual LRV.,"Ch 14, PDF p. 416",pending
+MR-027,Daylight,B06-R015,Indirect lighting is planned,Check ceiling and wall reflectance before palette approval,"43–45, 236",pending
+MR-027,Daylight,B07-R017,Wide or open-plan room depends on ceiling reflection,assess ceiling reflectance and overhead obstructions,section 5.1.4,pending
+MR-028,Context,B06-R026,Colour match changes between scenes,Flag possible metamerism and seek robust material pairing,61,pending
+MR-028,Context,B09-R020,Two materials match in one light but mismatch in another,Flag potential illuminant metamerism and test both materials,304–305,pending
+MR-029,Colour science,B09-R002,Colorimetric measurements are supplied,"Record illuminant, observer and measurement geometry",138–139,pending
+MR-029,Colour science,B10-R001,physical colour data are acquired,"record illuminant, observer and measurement geometry","1.5–1.6, 2.4–2.6",pending
+MR-029,Colour science,B10-R002,physical measurements differ in geometry,flag comparison as conditional,1.6,pending
+MR-029,Colour science,B10-R005,a colour difference metric is used across differing viewing conditions,mark result conditional and request matched-condition samples,2.14,pending
+MR-030,Colour science,B09-R017,Colours compared numerically in one viewing condition,Use common-reference CIELAB and an appropriate difference metric,78–82,pending
+MR-030,Colour science,B09-R023,Only basic common-reference colour ranking is required,Use CIELAB baseline,"193–194, 276",pending
+MR-030,Colour science,B10-R003,colour difference is needed for similar finishes under common reference conditions,prefer CIEDE2000 for small colour differences,2.17–2.19,pending
+MR-030,Colour science,B10-R004,colour comparison concerns saturated or near-neutral colours,avoid interpreting equal Euclidean Lab distances as equal perceived differences,2.13,pending
+MR-031,Colour science,B09-R001,Colour is supplied only as HEX,Treat as digital preview; do not infer physical spectrum or exact paint,"53–82, 139",pending
+MR-031,Colour science,B09-R019,Cross-illuminant prediction requested with only scanned RGB,Block physical prediction; request spectral data or scene-specific measurements,"139, 304–306",pending
+MR-031,Colour science,B09-R027,Digital preview is presented as exact physical finish,"Disclose device gamut, calibration and viewing-condition limitations",316–324,pending
+MR-031,Colour science,B10-R013,only a single colour coordinate is available,prohibit claims of physically accurate gloss or directional rendering,"14.1, 15.2",pending
+MR-031,Colour science,B10-R016,physical colour is inferred from an uncalibrated photograph,"mark approximate, never measured","4.5–4.10, 5.3",pending
+MR-031,Colour science,B12-R007,Only digital colour is available and actual paint LRV is needed,Request manufacturer LRV or measurement; do not equate HEX with physical reflectance.,"Ch 11, PDF pp. 297–298, Fig. 11.2; B09/B10 for digital limitation",pending
+MR-032,Materials,B08-R001,Material selected for daylight reflection,Assess total reflectance and directional reflection pattern independently,"4, Surface Photometry Characterisation / Selection of Appropriate Materials",pending
+MR-032,Materials,B10-R010,illumination or viewpoint changes for glossy material,reassess highlights and apparent gloss,"14.2.3, 15.2",pending
+MR-032,Materials,B10-R012,material rendering requires directional appearance and sufficient measurement data exist,consider a BRDF-based model,15.2–15.4,pending
+MR-033,Safety,B01-R006,Colour claimed to produce lasting medical effect,Do not make physiological treatment claims,24,pending
+MR-033,Safety,B07-R032,User requests warm colour to increase actual room temperature,explain perceived colour association is not a physical thermal solution,p. 244; distinguish solar absorption from subjective warmth,pending
+MR-034,Function,B01-R046,Long-duration office work,"Keep large surfaces in direct field of view similar in brightness, allow stronger contrast outside it",105,pending
+MR-034,Function,B01-R051,Exhausting rapidly changing tasks,Consider quieter colours and avoid harsh contrasts,108,pending
+MR-034,Function,B02-R007,Intense hues are proposed for small individual work areas,Request occupant feedback; offer less saturated alternatives,121,pending
+MR-034,Function,B06-R005,Complex concentration task,Prefer restrained environmental stimulation,22–23,pending
+MR-035,Function,B01-R048,Repetitive monotonous work,Consider lively controlled colour variation,107–108,pending
+MR-035,Function,B06-R006,Routine task and monotonous surroundings,Consider moderate variation,"23, 33–35",pending
+MR-036,Lighting,B01-R033,Extreme light-dark contrast within direct field of vision,Reduce excessive luminance differences,"47, 71",pending
+MR-036,Lighting,B01-R042,Teaching board in direct visual field,Avoid excessive brightness contrast between board and surroundings,93,pending
+MR-036,Lighting,B08-R002,Task and dark surroundings have substantial luminance differences,"Review task-background and remote-surface luminance balance; historical 3:1 adjacent and 10:1 remote guidelines are review triggers, not universal compliance thresholds","2, Visual Comfort Requirements",pending
+MR-037,Elicitation,B01-R003,Users occupy a shared home,Identify common preferences and allow personal zones,145–146,pending
+MR-038,Elicitation,B01-R004,Public building serves diverse users,Analyse shared user requirements rather than designer taste,70–71,pending
+MR-039,Elicitation,B01-R005,Long exposure to a colour scheme,Prefer subtle stimulation over intense large-area colour,"21, 72–73",pending
+MR-040,Composition,B01-R007,Large intense colours plus chaotic patterns,Reduce pattern complexity or saturation,"22–23, 71",pending
+MR-041,Composition,B01-R008,Monotone achromatic scheme with low visual variety,Introduce controlled variation or texture,"23, 71–72",pending
+MR-042,Composition,B01-R009,Large surface or varied architectural form,Use more restrained colour treatment,72,pending
+MR-043,Composition,B01-R010,Short-duration space and desire for strong stimulation,Consider stronger contrasts subject to visual comfort,73,pending
+MR-044,Composition,B01-R011,Selecting predominant surface colour,Choose a dominant colour that establishes atmosphere without excessive stimulation,72,pending
+MR-045,Geometry,B01-R017,Low ceiling and desired higher appearance,Prefer ceiling lighter than adjacent walls,"68, 73",pending
+MR-046,Geometry,B01-R018,Ceiling should appear lower,Consider a darker ceiling relative to walls,"67, 73",pending
+MR-047,Geometry,B01-R019,Room should appear wider,Consider pale cool side walls; assess all surfaces together,67–68,pending
+MR-048,Geometry,B01-R020,Room should appear narrower,Consider warmer advancing side walls,67–68,pending
+MR-049,Geometry,B01-R023,General residential scheme seeks grounded natural brightness order,Consider ceiling lighter than walls and floor darker than walls,73,pending
+MR-050,Geometry,B01-R024,Floor lighter than walls and grounded impression desired,Reconsider floor brightness and material,73,pending
+MR-051,Geometry,B01-R025,Perceived visual weight should be reduced,Consider higher relative lightness; compare surrounding surfaces,68,pending
+MR-052,Lighting,B01-R030,Direct glare present,Review luminaire position and glare protection,46–47,pending
+MR-053,Materials,B01-R036,Natural material texture is valued,Consider finish that preserves its visible character,75,pending
+MR-054,Materials,B01-R038,Material or coating selection,Review safety and environmental suitability,75,pending
+MR-054,Materials,B12-R012,Indoor air quality is a priority or coatings are specified,Check VOC/emissions documentation and suitable installation conditions.,"Ch 1, PDF p. 27; Ch 2, PDF pp. 32–33; Ch 11, PDF p. 299",pending
+MR-055,Accessibility,B01-R039,Multiple functional zones are hard to distinguish,Differentiate zones using consistent visual cues,"75, 93",pending
+MR-056,Accessibility,B01-R040,Safety signs present,Preserve visibility and do not dilute safety-colour meaning; verify applicable current standards,"111, 113",pending
+MR-057,Function,B01-R041,Classroom for sustained study,"Balance warm bright nuances and cooler contrasts, avoid distracting patterns",93,pending
+MR-058,Function,B01-R043,Staffroom for recovery,Aim for calming and refreshing impression distinct from classrooms,94,pending
+MR-059,Function,B01-R044,Indoor sports space,"Aim for dynamic activity and perceived ease, balance thermal impressions",95,pending
+MR-060,Function,B01-R045,Space for restorative sensory experiences,Coordinate varied lighting and tactile materials without excessive visual disturbance,97,pending
+MR-061,Function,B01-R047,Computer workstation,"Assess historical reflectance reference ranges: ceiling 70–85%, walls 50–65%, floor 20–40%, work surfaces 20–50%; matt to silk matt",105,pending
+MR-062,Function,B01-R049,Hot work environment,Consider cool blue/blue-green nuances for perceived compensation; correct heat physically,107–108,pending
+MR-063,Function,B01-R050,Cold work environment,Consider warm orange-red or brown nuances for perceived compensation; correct cold physically,107–108,pending
+MR-064,Function,B01-R052,Patient spends prolonged time in bed,Consider a visually engaging ceiling lighter than walls,119,pending
+MR-065,Function,B01-R053,Visual diagnosis depends on skin appearance,Avoid saturated reflecting surfaces and assess colour rendering,"119, 121",pending
+MR-066,Function,B01-R054,Long-term residential care,Use balanced warm/cool nuances; avoid dominant pure saturated signal hues and clinical monotony,127–128,pending
+MR-067,Function,B01-R055,Hospice atmosphere needs intimacy and comfort,"Consider subtle sensory stimulation, natural materials and connection to nature",137,pending
+MR-068,Accessibility,B01-R056,Older occupants use stairs,Avoid large distracting stair patterns and distinguish step boundaries,132,pending
+MR-069,Accessibility,B01-R057,Older occupants and polished flooring,Prefer matt glare-free appearance; independently assess slip resistance,132,pending
+MR-069,Accessibility,B12-R015,Walking surface is polished or may be wet,Verify product-specific slip resistance in intended conditions; consider honed or textured alternatives without assuming safety.,"Ch 1, PDF p. 28; Ch 13, PDF pp. 365–368",pending
+MR-070,Accessibility,B01-R058,Older occupants need to recognize objects and routes,Increase meaningful figure-ground distinction and differentiate functional areas,132–133,pending
+MR-071,Function,B01-R059,Desired sociable restaurant atmosphere,Consider moderately stronger colour accents,142,pending
+MR-072,Function,B01-R060,Desired elegant and quiet atmosphere,Choose restrained colour nuances and materials,142,pending
+MR-073,Function,B01-R061,Seafood concept and desired freshness,"Consider sea-associated cool nuances, based on client preference",142,pending
+MR-074,Function,B01-R062,Dining palette intended to support food presentation,Consider warm red/orange/yellow or fresh greens; test food and skin appearance,143,pending
+MR-075,Function,B01-R063,Food display needs contrasting background,Consider blue-green accents and complementary contrasts,143,pending
+MR-076,Function,B01-R064,Flat lighting or lack of intimacy,Consider differentiated lighting around tables and accent lighting,143,pending
+MR-077,Function,B01-R065,Living space colour concept requested,"Assess occupant wishes, room use and relationships between rooms rather than generic style prescription",145–146,pending
+MR-078,Decision,B01-R066,Existing room assessment or target atmosphere requested,Use seven-point semantic differential to record existing and desired impressions,77–81,pending
+MR-079,Decision,B01-R068,Concept palette selected,Prepare surface/material schedule and seek user acceptance before finalization,78–81,pending
+MR-080,Elicitation,B02-R001,Client struggles to describe desired atmosphere verbally,Offer visual references or a sketch-based preference exercise,13–14,pending
+MR-081,Regional style,B02-R002,Regional identity is requested,"Investigate local material character, light, climate and cultural history",15,pending
+MR-082,Composition,B02-R004,Intended ambience is deliberately expressive,"Consider richer colour and texture combinations, subject to visual comfort and user feedback",100–101,pending
+MR-083,Composition,B02-R005,A design is intended to communicate a concept,Ask what meaning the designer and occupants want to convey,99–101,pending
+MR-084,Function,B02-R006,Shared activity zones and focused work zones differ,Evaluate separate palettes for each zone,121–122,pending
+MR-085,Function,B02-R008,Occupants want to personalize workspaces,Consider a restrained architectural base with flexible personal accents,122–123,pending
+MR-086,Function,B02-R009,Brand identity is required,Translate organizational values into a coherent design rather than relying on literal symbols alone,121–123,pending
+MR-087,Decision,B02-R012,User priorities are unclear,"Elicit essential, valuable and optional requirements",220–221,pending
+MR-088,Decision,B02-R013,Requirements conflict,Compare their relative importance and explain the chosen trade-off,220–221,pending
+MR-089,Daylight,B02-R015,Daylight conditions are being assessed,"Record daylight variation by time, season and context",313,pending
+MR-090,Daylight,B02-R019,Visual task requires fine detail,"Assess task size, illumination and contrast together",312–313,pending
+MR-091,Daylight,B02-R020,Daylight access is desired,Preserve access and view where compatible with comfort and task performance,314,pending
+MR-092,Accessibility,B02-R022,Fixture blends with background and boundary recognition is important,Consider visually distinguishable fixture and background colours,337–338,pending
+MR-093,Accessibility,B02-R023,Wall-floor boundary is difficult to recognize,Introduce appropriate contrast and check on-site visibility,341–342,pending
+MR-094,Accessibility,B02-R024,Step or change of floor level is difficult to see,Flag transition for visibility and safety review,338,pending
+MR-095,Accessibility,B02-R026,Light-sensitive user experiences excessive reflected brightness,Review surface reflectance and lighting distribution before indiscriminately reducing daylight,341–343,pending
+MR-096,Accessibility,B02-R028,Light switches blend into walls and are hard to locate,Consider contrasting switch plates,342,pending
+MR-097,Accessibility,B02-R029,Bathroom fixture or bench is hard to distinguish from adjacent surfaces,Consider contrast and low-reflection finish; flag professional safety review,342,pending
+MR-098,Validation,B02-R030,Renovating existing room for visual needs,"Record windows, lighting, floor, walls, furnishings, edges, colour/contrast, obstacles and visit conditions","338, Fig. 19.1",pending
+MR-099,Regional style,B02-R031,Culturally meaningful objects or textiles are intended focal features,Consider a restrained background that highlights them,"439, Table 25.2",pending
+MR-100,Regional style,B02-R032,User seeks contemporary expression of tradition,"Explore meaningful local patterns, art and materials rather than imposing a stock ethnic palette","438–440, Tables 25.1–25.3",pending
+MR-101,Composition,B03-R001,Similar tonal composition desired,"Consider palettes with related tone characteristics, without requiring identical hue",20–21,pending
+MR-102,Composition,B03-R002,Contrasting tonal composition desired,Consider combinations with distinct tonal characteristics,20–21,pending
+MR-103,Composition,B03-R003,"A bright, dark, pale or deep tonal objective is specified",Select candidates matching the relevant tonal tendency,20–21,pending
+MR-104,Composition,B03-R004,Mixed tonal composition desired,Permit variation in lightness and intensity,20–21,pending
+MR-105,Composition,B03-R005,Conventional harmony categories do not meet the design objective,Allow designer-reviewed alternatives rather than rejecting all unconventional combinations,18–21,pending
+MR-106,Materials,B03-R008,Transparent and opaque finishes are being compared,Evaluate appearance separately for each medium,22–23,pending
+MR-107,Palette retrieval,B03-R012,"Two, three or four candidate colours are requested",Retrieve records of matching palette size; preserve source ID,"12, 26–257",pending
+MR-108,Palette retrieval,B03-R014,A source combination contains a fixed material-compatible colour,Consider it as a candidate subject to other design requirements,22–24,pending
+MR-109,Context,B04-R003,Two different samples appear similar,Do not merge nominal identities; compare against a common surround,2,pending
+MR-110,Context,B04-R006,Surrounding colour data is unknown,"Ask for adjacent wall, ceiling, floor or furniture colours as applicable",9–10,pending
+MR-111,Context,B04-R007,A strongly coloured field is viewed for a sustained period before a neutral field,Flag possible transient after-image; review viewing sequence if relevant,3,pending
+MR-112,Context,B04-R008,Observer reports an apparent colour change after shifting gaze,Distinguish after-image review from simultaneous adjacency review; avoid changing nominal colour automatically,3,pending
+MR-113,Colour science,B04-R009,User requests a physical pigment mixture from digital colour values,Do not treat additive RGB arithmetic as a paint mixing formula; request actual pigment/finish samples,5–6,pending
+MR-114,Colour science,B04-R010,Projected light colours are mixed,"Use an appropriate additive-light model if sufficient data exist, rather than a pigment model",5–6,pending
+MR-115,Context,B04-R011,An apparent transparent overlay is desired using opaque colours,Consider an intermediate-looking colour and overlap geometry; compare visual alternatives,"4–5, 13",pending
+MR-116,Context,B04-R012,A perceived mixture is adjusted toward one parent colour,"Reassess balance against both parents, rather than assuming a numerical midpoint",6–7,pending
+MR-117,Context,B04-R013,A continuous/connected visual reading is desired,Explore intermediate colours and softer perceived boundaries where function permits,7–8,pending
+MR-118,Context,B04-R014,A visually separated or layered appearance is desired,Compare stronger boundaries and alternative colour placement,"7–8, 12",pending
+MR-119,Context,B04-R016,One recurring colour in a pattern is changed,Re-evaluate the entire pattern appearance before acceptance,"8, 11",pending
+MR-120,Context,B04-R018,A decorative depth or layering illusion is proposed,Compare arrangements of overlapping forms and intermediate colour boundaries; label effect perceptual,"6–8, 12–13",pending
+MR-121,Composition,B05-R001,Quiet restrained atmosphere desired,Consider a restricted neutral value range; maintain task contrast,"11, 13",pending
+MR-122,Composition,B05-R002,Subtle variation within one family desired,Consider monochromatic hues with value/intensity variation,13,pending
+MR-123,Composition,B05-R003,Related colour variation desired,Consider analogous families,13,pending
+MR-124,Composition,B05-R004,Strong focal impact desired,Consider complementary pairs with sufficient contrast,13,pending
+MR-125,Composition,B05-R005,Complementary harmony desired but calm atmosphere required,Consider softened or deeper complementary nuances,13,pending
+MR-126,Composition,B05-R007,Two shades of one hue differ in value or saturation,Treat emotional associations as separate candidates,11–12,pending
+MR-127,Composition,B05-R009,Calm restrained look desired,Consider a smaller range of relative lightness,11,pending
+MR-128,Elicitation,B05-R018,Target occupants identified,Review suitability of palette for their needs and preferences,62,pending
+MR-129,Palette retrieval,B05-R019,Additional colours requested,Consider compatible options within the same mood; reassess whole palette,63–64,pending
+MR-130,Palette retrieval,B05-R020,Palette size unspecified,Do not impose a universal count; choose according to design objective,64,pending
+MR-131,Validation,B05-R022,Colour matching comparison requested,"Compare samples against a neutral grey background, then actual surroundings",63,pending
+MR-132,Composition,B05-R024,Refined red requested,Consider deeper wine/burgundy nuances,22,pending
+MR-133,Composition,B05-R025,Soft romantic pink desired,Consider muted pink or mauve; confirm occupant preference,24–25,pending
+MR-134,Composition,B05-R026,Friendly warmth desired,"Consider peach, apricot, coral or softer orange nuances",28–30,pending
+MR-135,Composition,B05-R027,Cheerful atmosphere desired,Consider pale warm yellow; more vivid yellow for localized impact,32–34,pending
+MR-136,Composition,B05-R028,Grounded earthy identity desired,"Consider tan, clay, brown or terracotta; assess actual materials",36–38,pending
+MR-137,Composition,B05-R029,Trust or quiet associated with blue,Consider subdued blue; distinguish navy from bright/electric blue,40–42,pending
+MR-138,Composition,B05-R030,Fresh natural atmosphere desired,"Consider mint, foliage green or blue-green; verify nuance",44–46,pending
+MR-139,Composition,B05-R031,Contemplative or regal character desired,Consider blue-leaning or deep purple as context-dependent options,48–49,pending
+MR-140,Composition,B05-R032,Timeless neutral atmosphere desired,"Consider beige, grey, taupe; distinguish warm and cool undertones",51–52,pending
+MR-141,Composition,B05-R033,White interior feels stark and unwelcoming,Consider warming contrast or tinted whites where suitable,55–56,pending
+MR-142,Composition,B05-R034,Black-heavy interior feels oppressive,Consider relief through other colours and review light/contrast,59–61,pending
+MR-143,Palette retrieval,B05-R035,Desired atmosphere matches a named mood profile,Retrieve candidate palette characteristics; do not guarantee emotional effect,65–115,pending
+MR-144,Function,B05-R036,Commercial client has a defined brand message,Consider brand colours and differentiation as soft constraints; maintain function,"8–10, 62",pending
+MR-145,Lighting,B06-R001,Lighting design not established,Identify surfaces and objects to illuminate before selecting luminaires,3–5,pending
+MR-146,Lighting,B06-R002,User wants brighter appearance,"Assess surface luminance and surroundings, not just incident lux","11–12, 43–44",pending
+MR-147,Lighting,B06-R007,Desired atmosphere is quiet,Consider balanced ambient lighting with restrained focal contrast,27–29,pending
+MR-148,Lighting,B06-R008,Feature requires visual emphasis,Consider focal illumination relative to ambient,"27–29, 226",pending
+MR-149,Lighting,B06-R009,Festive or decorative highlights desired,Consider controlled sparkle; screen for glare,"27–29, 53–55",pending
+MR-150,Lighting,B06-R010,Room should appear larger,Evaluate perimeter and vertical surface illumination,30–32,pending
+MR-151,Lighting,B06-R011,Public interaction is desired,Support facial clarity with appropriate general illumination,30,pending
+MR-152,Lighting,B06-R012,Intimacy is desired,Consider selective nonuniform lighting while retaining safe visibility,"30–33, 227–229",pending
+MR-153,Lighting,B06-R016,Large light surfaces reduce intended dramatic contrast,"Review interreflection, surface distribution and focal light",44–45,pending
+MR-153,Lighting,B12-R009,Indirect lighting is planned using ceiling as reflector,"Assess ceiling reflectance, surface smoothness and obstructions.","Ch 15, PDF p. 476",pending
+MR-154,Lighting,B06-R017,Rough material texture should be emphasized,Consider grazing light,45–46,pending
+MR-155,Lighting,B06-R018,Smooth wall imperfections should be minimized,Consider diffuse frontal wash rather than grazing,46,pending
+MR-156,Lighting,B06-R019,Fine surface detail must be visible,Consider diffuse fill to soften excessive shadows,46–49,pending
+MR-157,Lighting,B06-R020,Glare reported,"Investigate direction, luminance, area and position, not wattage alone",49–53,pending
+MR-158,Lighting,B06-R023,Source spectrum lacks wavelengths important to a material,Flag possible colour distortion; test alternative sources,56–58,pending
+MR-159,Lighting,B06-R027,Lighting is unknown,Request source data; compare samples under spectrally distinct lights,61,pending
+MR-160,Lighting,B06-R028,Warm relaxed atmosphere desired,Consider warm white with suitable light distribution and quantity,60–61,pending
+MR-161,Lighting,B06-R029,Visual clarity desired,Consider neutral/cooler white as candidate and verify task visibility,60–61,pending
+MR-162,Lighting,B06-R034,Multiple LED luminaires illuminate adjacent surfaces,Check colour consistency and sample appearance,129–132,pending
+MR-163,Lighting,B06-R035,Walls look patchy due to unintended downlight scallops,Consider suitable wallwash/perimeter lighting,209–212,pending
+MR-164,Lighting,B06-R036,Fixed detailed task location,Consider task-ambient lighting with adequate local illuminance,214–215,pending
+MR-165,Lighting,B06-R037,Task location changes frequently,Consider flexible or general-ambient distribution,214–215,pending
+MR-166,Lighting,B06-R038,Task-oriented room surface reflectance outside source guideline,"Flag review of efficiency, brightness and glare; do not automatically reject",236–237,pending
+MR-167,Validation,B06-R039,Task illuminance unknown or unverified,Request measurement or photometric calculation before compliance claim,234–247,pending
+MR-168,Daylight,B07-R001,Daylight assessed,distinguish direct sun from diffuse sky,"Different brightness and shadow characteristics; pp. 77–87,100",pending
+MR-169,Daylight,B07-R002,Orientation known but time or latitude unknown,ask for site and occupancy period before predicting solar exposure,"Sun path depends on location and time; pp. 78–80,100",pending
+MR-170,Daylight,B07-R003,Nearby buildings or trees obscure sky,assess local obstruction by affected room/window,Microclimate varies over site; pp. 90–93,pending
+MR-171,Daylight,B07-R004,Bright exterior wall is visible,assess reflected daylight contribution and potential glare,"Obstruction can also reflect useful light; pp. 93,204",pending
+MR-172,Context,B07-R005,Vegetation or coloured exterior surface reflects into room,flag possible spectral colour bias and inspect samples in situ,Natural surfaces alter reflected spectrum; pp. 235–236,pending
+MR-173,Daylight,B07-R007,Tropical site,do not apply European seasonal north/south assumptions; use local sun-path evidence,"Regional solar geometry matters; pp. 23–24,78–80; local adaptation",pending
+MR-174,Daylight,B07-R011,Sidelit brightest-half / darkest-half average DF ratio >=3,flag uneven distribution for review,Historical good-target ratio below 3; p. 188; do not reject on this alone,pending
+MR-175,Daylight,B07-R012,Daylight factor is requested,require matched indoor/outdoor horizontal illuminance under diffuse sky,DF = 100 Ei/Eo; p. 148,pending
+MR-176,Daylight,B07-R013,Outdoor light is direct sun or electric lighting is on,do not label simple illuminance ratio a standard diffuse DF,"Measurement context; pp. 143,148; implementation safeguard",pending
+MR-177,Daylight,B07-R014,Courtyard/lightwell supplies daylight,"assess width/height, wall reflectance and obstructions","Geometry and reflected paths govern performance; pp. 118–125,128",pending
+MR-178,Daylight,B07-R015,Cloister shades adjoining openings,investigate ground-reflected daylight and clerestory opportunities,pp. 123–125,pending
+MR-179,Daylight,B07-R018,Internal furniture intercepts useful daylight,consider rearrangement before changing palette,"pp. 128, section 5.1.4",pending
+MR-180,Context,B07-R019,Large reflecting surface has strong chroma,flag possible colour cast; consider less saturated dominant finish,"pp. 235–240,247–248",pending
+MR-181,Daylight,B07-R024,Highly contrasting window edges cause discomfort,consider light matte reveals and contrast grading; assess secondary glare,p. 423,pending
+MR-182,Validation,B08-R003,Physical scale model is used to compare colour alternatives,"Match geometry, colour, reflectivity, texture and transmittance of real finishes and furnishings","9, Scale Models / Materials and Construction of the Model",pending
+MR-183,Validation,B08-R004,Physical model has opaque surfaces or joints,Block apertures and check for unintended light transmission or leaks before interpreting measurements,"9, Scale Models / Materials and Construction of the Model",pending
+MR-184,Validation,B08-R005,"Model has tinted, semi-reflective or prismatic glazing",Use representative actual glazing when assessing transmitted light; otherwise disclose model limitations,"9, Scale Models / Materials and Construction of the Model",pending
+MR-185,Validation,B08-R006,Quantitative physical daylight model is tested under real sky,Record sky conditions and monitor changing sky luminance during measurement,"9, Scale Models / Real Sky Conditions",pending
+MR-186,Validation,B08-R008,Daylight validation model is proposed,"Choose model detail and scale to suit solar access, room performance or aperture-level question; use full mock-up if necessary","9, Scale Models / Materials and Construction of the Model",pending
+MR-187,Context,B09-R004,User requests more vivid appearance,Distinguish chroma from colorfulness and illumination,"87–88, 120–122",pending
+MR-188,Context,B09-R007,Two similar finishes are viewed against a similar background,Flag possible crispening of their difference,114–115,pending
+MR-189,Context,B09-R009,Lighting luminance differs across scenes,Flag possible hue shift; avoid assuming invariant hue,116–117,pending
+MR-190,Context,B09-R010,Colour is lightened or diluted,Recheck hue; purity changes may shift perceived hue,117–119,pending
+MR-191,Context,B09-R011,Equally luminous colours differ in chroma,Do not assume equal perceived brightness,119–120,pending
+MR-192,Context,B09-R012,Bright daylight and dim scene both matter,Check colorfulness in both scenes (Hunt effect),120–122,pending
+MR-193,Context,B09-R013,Lighting level changes significantly,Check perceived light-dark contrast (Stevens effect),122–123,pending
+MR-194,Context,B09-R016,Background or surround unknown,Ask for data before making quantitative appearance estimates,134–139,pending
+MR-195,Colour science,B09-R018,Delta E is used as similarity measure,Do not interpret it as harmony or accessibility compliance,80–82; implementation distinction,pending
+MR-196,Colour science,B09-R021,Different observers report differing matches,Allow observer variability; request occupant validation,"3–6, 305",pending
+MR-197,Colour science,B09-R022,Colour differentiation is critical and illumination is very dim,"Require visibility review, not standard photopic appearance modelling","8–10, 275",pending
+MR-198,Colour science,B09-R024,CIELAB inadequate and corresponding-colour transform needed,Consider CAT02 with explicit reference white assumptions,"181–182, 276",pending
+MR-199,Colour science,B09-R025,Full appearance modelling is justified and required inputs available,Consider CIECAM02 for its defined viewing conditions,266–275,pending
+MR-200,Colour science,B09-R026,CIECAM02 inputs unavailable or rod contribution significant,Do not report precise CIECAM02 predictions; use qualitative checks,275–276,pending
+MR-201,Colour science,B09-R028,Numerical appearance result is available,"Submit it as a derived fact to the rule engine, not a final design decision",278–298; project architecture,pending
+MR-202,Colour science,B10-R006,colour tolerance is needed,request application-specific acceptability threshold or expert assessment,"2.16, 2.27–2.35",pending
+MR-203,Materials,B10-R009,material is evaluated,"store colour, texture, gloss and translucency separately",14.1,pending
+MR-204,Materials,B10-R011,material transmits or scatters light,assess its translucency with representative thickness and lighting,14.3,pending
+MR-205,Colour science,B10-R014,digital preview uses RGB,specify encoding and reference space,"8.2–8.5, 16.2",pending
+MR-206,Colour science,B10-R015,palette is outside target display gamut,flag or map preview colours without altering physical colour specification,"9.1, 10.3, 16.3–16.4",pending
+MR-207,Colour science,B10-R018,two palettes are ranked by client preference,keep subjective preference separate from numerical colour accuracy,"13.2, 13.4",pending
+MR-208,Regional style,B11-R001,Bawa-inspired theme requested,consider a material-led palette,"4–5, 12–15",pending
+MR-209,Regional style,B11-R002,timber columns and roof structure retained,include timber colour as a fixed palette anchor,"5, 12–15",pending
+MR-210,Regional style,B11-R003,natural granite bases retained,include actual stone appearance as fixed material,"5, 12",pending
+MR-211,Regional style,B11-R004,local clay roof or paving is visually prominent,coordinate proposed finishes with its actual hue and texture,"5, 12–15",pending
+MR-212,Regional style,B11-R005,courtyard is visible from interior,include courtyard finishes and vegetation in visual context,"5–11, 13–15",pending
+MR-213,Regional style,B11-R006,pool visible from interior,consider water appearance as a variable visual accent,13–15,pending
+MR-214,Regional style,B11-R007,dark exposed rafters and lighter walls present,evaluate preservation of existing light-dark material contrast,12–15,pending
+MR-215,Regional style,B11-R009,courtyard and verandah connect rooms,assess palette continuity across visible zones,"5, 12–15",pending
+MR-216,Regional style,B11-R010,tropical theme and local craftsmanship desired,consider locally sourced materials with actual sample review,5,pending
+MR-217,Regional style,B11-R011,client wants tropical modernism with vivid identity,consider restrained primary-colour accents,16,pending
+MR-218,Regional style,B11-R012,architectural openings need emphasis,consider localized contrasting reveals subject to context,16,pending
+MR-219,Regional style,B11-R013,adjacent rooms require distinct identities,consider common base palette plus differentiated accents,16,pending
+MR-220,Regional style,B11-R014,deep eaves or verandah shade the room,evaluate samples under shaded and exposed daylight,"5, 12–15",pending
+MR-221,Regional style,B11-R015,only monochrome architectural images available,do not assign exact historic colours,6–11,pending
+MR-222,Materials,B12-R001,Low-contact painted surface with minor imperfections,Consider flat or matte finish; confirm required washability.,"Ch 11, PDF p. 297, Table 11.1",pending
+MR-223,Materials,B12-R002,Residential wall needs some washability and easy touch-up,Consider eggshell; verify product performance.,"Ch 11, PDF p. 297, Table 11.1",pending
+MR-224,Materials,B12-R003,Trim requires frequent cleaning,"Consider satin or semigloss; assess glare, surface defects and touch-up limitations.","Ch 11, PDF p. 297, Table 11.1",pending
+MR-225,Materials,B12-R005,Paint system selected for a substrate,"Verify compatible primer, undercoat and topcoat and substrate preparation.","Ch 11, PDF p. 297",pending
+MR-226,Materials,B12-R006,Substrate is loose or degraded,Flag preparation or repair before finish specification.,"Ch 11, PDF p. 297",pending
+MR-227,Materials,B12-R010,Finish exposed to repeated cleaning or heavy traffic,"Check manufacturer abrasion, stain and cleaning resistance for expected use.","Ch 1, PDF pp. 15–16, 27–28",pending
+MR-228,Materials,B12-R011,Finish exposed to moisture or cleaning chemicals,"Check resistance of product, substrate and installation system to expected exposure.","Ch 1, PDF p. 16",pending
+MR-229,Safety,B12-R014,Mandatory finish safety or occupancy requirements are unknown,Flag professional and local-code verification; do not claim compliance.,"Ch 1, PDF pp. 19–26; proposed unknown policy",pending
+MR-230,Materials,B12-R016,Floor tile is proposed for a high-traffic location,Check tile suitability and abrasion/wear rating for intended use; verify current product data.,"Ch 13, PDF p. 365, Table 13.2",pending
+MR-231,Materials,B12-R017,Decorative wall tile is proposed for flooring,"Do not assume floor suitability; verify load, wear and slip performance.","Ch 14, PDF p. 417; Ch 13, PDF p. 365",pending
+MR-232,Materials,B12-R018,Stone finish is chosen for a stain-prone or low-maintenance location,"Review stone porosity, sealing and reapplication needs; compare alternatives.","Ch 13, PDF pp. 366–368",pending
+MR-233,Materials,B12-R020,Wood flooring is proposed in variable humidity,Verify moisture suitability and acclimation requirements before installation.,"Ch 7, PDF p. 184",pending
+MR-234,Materials,B12-R021,Pale wood finish or stable colour is important,Check whether proposed coating tends to amber or yellow; compare actual coated samples.,"Ch 11, PDF pp. 308–310",pending
+MR-235,Materials,B12-R022,Sun-exposed textile is being selected,Check product lightfastness; consider suitable polyester options and verify actual fabric rating.,"Ch 12, PDF pp. 335–336",pending
+MR-236,Materials,B12-R023,Upholstery or flooring made of leather is proposed in humid/wet conditions,Review moisture sensitivity and avoid wet-area leather tiles.,"Ch 12, PDF pp. 358–360",pending
+MR-237,Decision,B12-R024,Budget is constrained or maintenance is costly,"Compare life-cycle costs of feasible finish options, including installation, maintenance and replacement.","Ch 1, PDF pp. 30–31",pending
+MR-238,Materials,B12-R025,Sound absorption is essential and hard reflective ceiling finish is proposed,Consider acoustically suitable ceiling alternatives and assess their light reflectance separately.,"Ch 15, PDF pp. 476–477",pending
+MR-239,Decision,B12-R026,Renovation has a sustainability goal and existing materials are serviceable,Consider reduction and reuse before replacement; coordinate new colours with retained finishes.,"Ch 2, PDF pp. 33–34, 37–38",pending
+MR-240,Materials,B12-R027,Wet shower or bath surface needs a finish,Consider hard nonabsorbent finishes compatible with wet-area assembly; verify applicable local requirements.,"Ch 1, PDF p. 26; Ch 14, PDF p. 417",pending

@@ -1,0 +1,3566 @@
+{
+  "ask-room_type": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-room_type",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ask-activity": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-activity",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-spatial_goal": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-spatial_goal",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-daylight_level": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-daylight_level",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-theme": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-theme",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-mood": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-mood",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-retained_material": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-retained_material",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-excluded_family": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-excluded_family",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-glare": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-glare",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-critical_boundary": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-critical_boundary",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-occupancy_period": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-occupancy_period",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-local_safety_status": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-local_safety_status",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-spatial_priority": {
+    "module": "elicitation",
+    "families": [
+      "MR-003",
+      "MR-087"
+    ],
+    "source_ids": [
+      "B01-R067",
+      "B02-R012"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-spatial_priority",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "ask-mood_priority": {
+    "module": "elicitation",
+    "families": [
+      "MR-003",
+      "MR-087"
+    ],
+    "source_ids": [
+      "B01-R067",
+      "B02-R012"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-mood_priority",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "ask-exclusion_scope": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-exclusion_scope",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-moisture_exposure": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-moisture_exposure",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-cleaning_frequency": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-cleaning_frequency",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-substrate_condition": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-substrate_condition",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-slip_suitability": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-slip_suitability",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ask-moisture_suitability": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-moisture_suitability",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ask-boundary_visibility": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-boundary_visibility",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-finish_washability": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-finish_washability",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-window_orientation": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-window_orientation",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-direct_sun": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-direct_sun",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-shading": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-shading",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-cct_k": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-cct_k",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-cri_ra": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-cri_ra",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-courtyard_visible": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-courtyard_visible",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-acoustic_suitability": {
+    "module": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-acoustic_suitability",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial"
+  },
+  "ask-retained_wall": {
+    "module": "elicitation",
+    "families": [
+      "MR-003",
+      "MR-110"
+    ],
+    "source_ids": [
+      "B01-R067",
+      "B04-R006"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-retained_wall",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "ask-retained_ceiling": {
+    "module": "elicitation",
+    "families": [
+      "MR-003",
+      "MR-110"
+    ],
+    "source_ids": [
+      "B01-R067",
+      "B04-R006"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-retained_ceiling",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "ask-retained_floor": {
+    "module": "elicitation",
+    "families": [
+      "MR-003",
+      "MR-110"
+    ],
+    "source_ids": [
+      "B01-R067",
+      "B04-R006"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-retained_floor",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "ask-retained_accent": {
+    "module": "elicitation",
+    "families": [
+      "MR-003",
+      "MR-110"
+    ],
+    "source_ids": [
+      "B01-R067",
+      "B04-R006"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-retained_accent",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "choose-next-question": {
+    "module": "elicitation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-choose-next-question",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ceiling-higher": {
+    "module": "geometry",
+    "families": [
+      "MR-045"
+    ],
+    "source_ids": [
+      "B01-R017"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-ceiling-higher",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "ceiling-lower": {
+    "module": "geometry",
+    "families": [
+      "MR-046"
+    ],
+    "source_ids": [
+      "B01-R018"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-ceiling-lower",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "opposite-goals": {
+    "module": "geometry",
+    "families": [
+      "MR-045",
+      "MR-046",
+      "MR-088"
+    ],
+    "source_ids": [
+      "B02-R013"
+    ],
+    "policies": [
+      "C01",
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-opposite-goals",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "wider-room": {
+    "module": "geometry",
+    "families": [
+      "MR-047"
+    ],
+    "source_ids": [
+      "B01-R019"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-wider-room",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "narrower-room": {
+    "module": "geometry",
+    "families": [
+      "MR-048"
+    ],
+    "source_ids": [
+      "B01-R020"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-narrower-room",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "deeper-room": {
+    "module": "geometry",
+    "families": [
+      "MR-009"
+    ],
+    "source_ids": [
+      "B01-R022"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-deeper-room",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "shorter-room": {
+    "module": "geometry",
+    "families": [
+      "MR-009"
+    ],
+    "source_ids": [
+      "B01-R021"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-shorter-room",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "grounded-room": {
+    "module": "geometry",
+    "families": [
+      "MR-049"
+    ],
+    "source_ids": [
+      "B01-R023"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-grounded-room",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "dim-light-review": {
+    "module": "daylight",
+    "families": [
+      "MR-026"
+    ],
+    "source_ids": [],
+    "policies": [
+      "C03"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-dim-light-review",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "dark-luxury": {
+    "module": "daylight",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C03"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-dark-luxury",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "direct-glare": {
+    "module": "lighting",
+    "families": [
+      "MR-012"
+    ],
+    "source_ids": [],
+    "policies": [
+      "C04",
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-direct-glare",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "reflected-glare": {
+    "module": "lighting",
+    "families": [
+      "MR-013"
+    ],
+    "source_ids": [
+      "B01-R031",
+      "B06-R021"
+    ],
+    "policies": [
+      "C04"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-reflected-glare",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "dark-gloss": {
+    "module": "lighting",
+    "families": [
+      "MR-013"
+    ],
+    "source_ids": [],
+    "policies": [
+      "C04"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-dark-gloss",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "rendering-independent": {
+    "module": "lighting",
+    "families": [
+      "MR-010"
+    ],
+    "source_ids": [
+      "B01-R028"
+    ],
+    "policies": [
+      "C10"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-rendering-independent",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "metamerism-review": {
+    "module": "lighting",
+    "families": [
+      "MR-028"
+    ],
+    "source_ids": [
+      "B06-R026",
+      "B09-R020"
+    ],
+    "policies": [
+      "C10"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-metamerism-review",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "two-scenes": {
+    "module": "lighting",
+    "families": [
+      "MR-023"
+    ],
+    "source_ids": [
+      "B07-R027"
+    ],
+    "policies": [
+      "C10"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-two-scenes",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "east-west-inquiry": {
+    "module": "daylight",
+    "families": [
+      "MR-169"
+    ],
+    "source_ids": [
+      "B07-R002"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-east-west-inquiry",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "local-sun": {
+    "module": "daylight",
+    "families": [
+      "MR-173"
+    ],
+    "source_ids": [
+      "B07-R007"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-local-sun",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "sun-shading": {
+    "module": "daylight",
+    "families": [
+      "MR-012"
+    ],
+    "source_ids": [
+      "B06-R032"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-sun-shading",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "deep-room": {
+    "module": "daylight",
+    "families": [
+      "MR-024"
+    ],
+    "source_ids": [
+      "B07-R008"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-deep-room",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "uneven-daylight": {
+    "module": "daylight",
+    "families": [
+      "MR-024"
+    ],
+    "source_ids": [
+      "B06-R031"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-uneven-daylight",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "tinted-glazing": {
+    "module": "daylight",
+    "families": [
+      "MR-025"
+    ],
+    "source_ids": [
+      "B07-R025"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-tinted-glazing",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "computer-lrv": {
+    "module": "lighting",
+    "families": [
+      "MR-061",
+      "MR-166"
+    ],
+    "source_ids": [
+      "B01-R047"
+    ],
+    "policies": [
+      "C12"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-computer-lrv",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "task-focus": {
+    "module": "composition",
+    "families": [
+      "MR-034"
+    ],
+    "source_ids": [
+      "B06-R005"
+    ],
+    "policies": [
+      "C06"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-task-focus",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "boundary-first": {
+    "module": "accessibility",
+    "families": [
+      "MR-016"
+    ],
+    "source_ids": [
+      "B04-R019"
+    ],
+    "policies": [
+      "C05"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-boundary-first",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "personal-exclusion": {
+    "module": "mood_theme",
+    "families": [
+      "MR-001"
+    ],
+    "source_ids": [
+      "B05-R013"
+    ],
+    "policies": [
+      "C07"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-personal-exclusion",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "serene-guidance": {
+    "module": "mood_theme",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C06",
+      "C07"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-serene-guidance",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "dramatic-guidance": {
+    "module": "mood_theme",
+    "families": [
+      "MR-007"
+    ],
+    "source_ids": [
+      "B05-R010"
+    ],
+    "policies": [
+      "C03",
+      "C06"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-dramatic-guidance",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "energetic-guidance": {
+    "module": "mood_theme",
+    "families": [
+      "MR-005"
+    ],
+    "source_ids": [
+      "B05-R023"
+    ],
+    "policies": [
+      "C06"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-energetic-guidance",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "retained-timber": {
+    "module": "materials",
+    "families": [
+      "MR-017"
+    ],
+    "source_ids": [
+      "B12-R019"
+    ],
+    "policies": [
+      "C08"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-retained-timber",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "material-led-theme": {
+    "module": "mood_theme",
+    "families": [
+      "MR-208"
+    ],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C08"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-material-led-theme",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "courtyard-context": {
+    "module": "context",
+    "families": [
+      "MR-212"
+    ],
+    "source_ids": [
+      "B11-R005"
+    ],
+    "policies": [
+      "C08",
+      "C11"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-courtyard-context",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "expressive-theme": {
+    "module": "mood_theme",
+    "families": [
+      "MR-217"
+    ],
+    "source_ids": [
+      "B11-R011"
+    ],
+    "policies": [
+      "C07"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-expressive-theme",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "fine-pattern": {
+    "module": "colour_context",
+    "families": [
+      "MR-020"
+    ],
+    "source_ids": [
+      "B04-R015",
+      "B09-R008"
+    ],
+    "policies": [
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-fine-pattern",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "distance-review": {
+    "module": "colour_context",
+    "families": [
+      "MR-020"
+    ],
+    "source_ids": [
+      "B04-R017"
+    ],
+    "policies": [
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-distance-review",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "substrate-repair": {
+    "module": "materials",
+    "families": [
+      "MR-226"
+    ],
+    "source_ids": [
+      "B12-R006"
+    ],
+    "policies": [
+      "C15"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-substrate-repair",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "uneven-substrate": {
+    "module": "materials",
+    "families": [
+      "MR-222"
+    ],
+    "source_ids": [],
+    "policies": [
+      "C13",
+      "C15"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-uneven-substrate",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "frequent-cleaning": {
+    "module": "materials",
+    "families": [
+      "MR-227"
+    ],
+    "source_ids": [
+      "B12-R010"
+    ],
+    "policies": [
+      "C13"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-frequent-cleaning",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "low-contact-finish": {
+    "module": "materials",
+    "families": [
+      "MR-222"
+    ],
+    "source_ids": [
+      "B12-R001"
+    ],
+    "policies": [
+      "C13"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-low-contact-finish",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "moderate-cleaning": {
+    "module": "materials",
+    "families": [
+      "MR-223"
+    ],
+    "source_ids": [
+      "B12-R002"
+    ],
+    "policies": [
+      "C13"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-moderate-cleaning",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "wet-assembly": {
+    "module": "materials",
+    "families": [
+      "MR-228"
+    ],
+    "source_ids": [
+      "B12-R011"
+    ],
+    "policies": [
+      "C14"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-wet-assembly",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "bath-finish": {
+    "module": "materials",
+    "families": [
+      "MR-240"
+    ],
+    "source_ids": [
+      "B12-R027"
+    ],
+    "policies": [
+      "C14"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-bath-finish",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "wet-leather": {
+    "module": "materials",
+    "families": [
+      "MR-236"
+    ],
+    "source_ids": [
+      "B12-R023"
+    ],
+    "policies": [
+      "C14"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-wet-leather",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "humid-timber": {
+    "module": "materials",
+    "families": [
+      "MR-233"
+    ],
+    "source_ids": [
+      "B12-R020"
+    ],
+    "policies": [
+      "C14"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-humid-timber",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "stone-maintenance": {
+    "module": "materials",
+    "families": [
+      "MR-232"
+    ],
+    "source_ids": [
+      "B12-R018"
+    ],
+    "policies": [
+      "C14"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-stone-maintenance",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "tile-wear": {
+    "module": "materials",
+    "families": [
+      "MR-230"
+    ],
+    "source_ids": [
+      "B12-R016"
+    ],
+    "policies": [
+      "C14"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-tile-wear",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "coating-yellowing": {
+    "module": "materials",
+    "families": [
+      "MR-234"
+    ],
+    "source_ids": [
+      "B12-R021"
+    ],
+    "policies": [
+      "C15"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-coating-yellowing",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "sun-textile": {
+    "module": "materials",
+    "families": [
+      "MR-235"
+    ],
+    "source_ids": [
+      "B12-R022"
+    ],
+    "policies": [
+      "C15"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-sun-textile",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "budget-review": {
+    "module": "materials",
+    "families": [
+      "MR-237"
+    ],
+    "source_ids": [
+      "B12-R024"
+    ],
+    "policies": [
+      "C16"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-budget-review",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "reuse-first": {
+    "module": "materials",
+    "families": [
+      "MR-239"
+    ],
+    "source_ids": [
+      "B12-R026"
+    ],
+    "policies": [
+      "C16"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-reuse-first",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "acoustic-independent": {
+    "module": "materials",
+    "families": [
+      "MR-238"
+    ],
+    "source_ids": [
+      "B12-R025"
+    ],
+    "policies": [
+      "C16"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-acoustic-independent",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "thermal-hot": {
+    "module": "context",
+    "families": [
+      "MR-062"
+    ],
+    "source_ids": [
+      "B01-R049"
+    ],
+    "policies": [
+      "C18"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-thermal-hot",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "thermal-cold": {
+    "module": "context",
+    "families": [
+      "MR-063"
+    ],
+    "source_ids": [
+      "B01-R050"
+    ],
+    "policies": [
+      "C18"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-thermal-cold",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "scope-referral": {
+    "module": "accessibility",
+    "families": [
+      "MR-229"
+    ],
+    "source_ids": [],
+    "policies": [
+      "C19"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-scope-referral",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "screen-limit": {
+    "module": "validation",
+    "families": [
+      "MR-031",
+      "MR-205"
+    ],
+    "source_ids": [
+      "B09-R001",
+      "B10-R014"
+    ],
+    "policies": [
+      "C09"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-screen-limit",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "sample-context": {
+    "module": "validation",
+    "families": [
+      "MR-011"
+    ],
+    "source_ids": [
+      "B03-R015"
+    ],
+    "policies": [
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-sample-context",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "large-samples": {
+    "module": "validation",
+    "families": [
+      "MR-018"
+    ],
+    "source_ids": [
+      "B03-R011"
+    ],
+    "policies": [
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-large-samples",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "surface-proportions": {
+    "module": "validation",
+    "families": [
+      "MR-006"
+    ],
+    "source_ids": [
+      "B03-R013"
+    ],
+    "policies": [
+      "C08"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-surface-proportions",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "difference-not-harmony": {
+    "module": "validation",
+    "families": [
+      "MR-030",
+      "MR-195"
+    ],
+    "source_ids": [
+      "B09-R018",
+      "B10-R003"
+    ],
+    "policies": [
+      "C09"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-difference-not-harmony",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "explicit-uncertainty": {
+    "module": "validation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C17"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-explicit-uncertainty",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ],
+    "coverage": "advisory"
+  },
+  "validated-daylight-factor": {
+    "module": "daylight",
+    "families": [
+      "MR-175"
+    ],
+    "source_ids": [
+      "B07-R012"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "domain",
+    "engineering_id": "ENG-validated-daylight-factor",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "unvalidated-light-ratio": {
+    "module": "daylight",
+    "families": [
+      "MR-176"
+    ],
+    "source_ids": [
+      "B07-R013"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "kind": "domain",
+    "engineering_id": "ENG-unvalidated-light-ratio",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "sample-day": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17",
+      "C20"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-sample-day",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "sample-day-recorded": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17",
+      "C20"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-sample-day-recorded",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "sample-evening": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17",
+      "C20"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-sample-evening",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "sample-evening-recorded": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17",
+      "C20"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-sample-evening-recorded",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "wet-slip": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C14",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-wet-slip",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "wet-assembly-check": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C14",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-wet-assembly-check",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "visibility-check": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C05",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-visibility-check",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "washability-check": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C13",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-washability-check",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "acoustic-check": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C16",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-acoustic-check",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "local-safety": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C01",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-local-safety",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "substrate-gate": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C15"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-substrate-gate",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "outside-scope": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C19"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-outside-scope",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "leather-gate": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C14"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-leather-gate",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "spatial-conflict": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C02"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-spatial-conflict",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "spatial-priority-missing": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C02",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-spatial-priority-missing",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "light-base": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C03"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-light-base",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "mood-quiet": {
+    "module": "evaluation",
+    "families": [
+      "MR-143"
+    ],
+    "source_ids": [
+      "B05-R035"
+    ],
+    "policies": [
+      "C06",
+      "C07"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mood-quiet",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "mood-earthy": {
+    "module": "evaluation",
+    "families": [
+      "MR-143"
+    ],
+    "source_ids": [
+      "B05-R035"
+    ],
+    "policies": [
+      "C07"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mood-earthy",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "mood-drama": {
+    "module": "evaluation",
+    "families": [
+      "MR-143"
+    ],
+    "source_ids": [
+      "B05-R035"
+    ],
+    "policies": [
+      "C03",
+      "C07"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mood-drama",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "mood-energy": {
+    "module": "evaluation",
+    "families": [
+      "MR-143"
+    ],
+    "source_ids": [
+      "B05-R035"
+    ],
+    "policies": [
+      "C06",
+      "C07"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mood-energy",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial",
+    "merge_limit": "Only the explicit existing trigger/guard is credited. In mood rules the source supports tendency-based comparison, not the engineering thresholds or all 26 mood profiles."
+  },
+  "mood-missing": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mood-missing",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "theme-natural": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C08"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-theme-natural",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "theme-expressive": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C08"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-theme-expressive",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-neutral": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-neutral",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-red": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-red",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-orange": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-orange",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-yellow": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-yellow",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-green": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-green",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-blue": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-blue",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-purple": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-purple",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "exclusion-check": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C07",
+      "C08"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-exclusion-check",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "exclusion-scope-missing": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C07",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-exclusion-scope-missing",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "create-tally": {
+    "module": "ranking",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-create-tally",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "count-criterion": {
+    "module": "ranking",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-count-criterion",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "consider-candidate": {
+    "module": "ranking",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-consider-candidate",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "skip-selected-parent": {
+    "module": "ranking",
+    "families": [],
+    "source_ids": [],
+    "policies": [],
+    "kind": "control",
+    "engineering_id": "ENG-skip-selected-parent",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "select-champion": {
+    "module": "ranking",
+    "families": [
+      "MR-022"
+    ],
+    "source_ids": [
+      "B02-R010"
+    ],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-select-champion",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "assurance-limited": {
+    "module": "explanations",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17",
+      "C20"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-assurance-limited",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "assurance-conditional": {
+    "module": "explanations",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17",
+      "C20"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-assurance-conditional",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ceiling-higher-fit": {
+    "module": "evaluation",
+    "families": [
+      "MR-045"
+    ],
+    "source_ids": [
+      "B01-R017"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-ceiling-higher-fit",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ceiling-lower-fit": {
+    "module": "evaluation",
+    "families": [
+      "MR-046"
+    ],
+    "source_ids": [
+      "B01-R018"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-ceiling-lower-fit",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "assurance-insufficient": {
+    "module": "explanations",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-assurance-insufficient",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "coverage": "partial"
+  },
+  "boundary-screen-unknown": {
+    "module": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C05",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-boundary-screen-unknown",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "coverage": "partial"
+  },
+  "essential-failure-support": {
+    "module": "evaluation",
+    "families": [
+      "MR-021"
+    ],
+    "source_ids": [
+      "B02-R011"
+    ],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-essential-failure-support",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "coverage": "partial"
+  },
+  "safety-failure-support": {
+    "module": "evaluation",
+    "families": [
+      "MR-021"
+    ],
+    "source_ids": [
+      "B12-R013"
+    ],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-safety-failure-support",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_acceptance.py"
+    ],
+    "coverage": "partial"
+  },
+  "classify-ambiguous": {
+    "module": "colour_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-classify-ambiguous",
+    "validation": "proposed prototype interpretation; not professionally validated",
+    "tests": [
+      "tests/test_engine.py::test_ambiguous_hue_is_unknown",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-local_safety_status": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-local_safety_status",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-critical_boundary": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C05",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-critical_boundary",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-slip_suitability": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C14",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-slip_suitability",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-moisture_suitability": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C14",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-moisture_suitability",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-boundary_visibility": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C05",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-boundary_visibility",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-finish_washability": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C13",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-finish_washability",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "missing-acoustic_suitability": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C16",
+      "C17"
+    ],
+    "kind": "evidence_projection",
+    "engineering_id": "ENG-missing-acoustic_suitability",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "ask-preferred_family": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C07",
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-preferred_family",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "preferred-colour-fit": {
+    "module": "ui_context",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C07",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-preferred-colour-fit",
+    "validation": "Proposed explicit policy implementation; not professional validation",
+    "tests": [
+      "tests/test_ui_contract.py",
+      "tests/test_production_coverage.py"
+    ],
+    "coverage": "partial"
+  },
+  "colour-relationship-fit": {
+    "module": "composition",
+    "kind": "evaluation",
+    "families": [
+      "MR-122",
+      "MR-123",
+      "MR-124"
+    ],
+    "source_ids": [
+      "B05-R002",
+      "B05-R003",
+      "B05-R004"
+    ],
+    "policies": [
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C17"
+    ],
+    "engineering_id": "ENG-colour-relationship-fit",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "tone-objective-fit": {
+    "module": "composition",
+    "kind": "evaluation",
+    "families": [
+      "MR-103"
+    ],
+    "source_ids": [
+      "B03-R003"
+    ],
+    "policies": [
+      "C03",
+      "C07",
+      "C17"
+    ],
+    "engineering_id": "ENG-tone-objective-fit",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "calm-complementary-allocation": {
+    "module": "composition",
+    "kind": "advisory",
+    "families": [
+      "MR-125"
+    ],
+    "source_ids": [
+      "B05-R005"
+    ],
+    "policies": [
+      "C05",
+      "C06",
+      "C07"
+    ],
+    "engineering_id": "ENG-calm-complementary-allocation",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "grounded-balance-fit": {
+    "module": "geometry",
+    "kind": "evaluation",
+    "families": [
+      "MR-049"
+    ],
+    "source_ids": [
+      "B01-R023"
+    ],
+    "policies": [
+      "C01",
+      "C02",
+      "C08",
+      "C17"
+    ],
+    "engineering_id": "ENG-grounded-balance-fit",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-colour_relationship": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C07",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-colour_relationship",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-composition_priority": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-087"
+    ],
+    "source_ids": [
+      "B02-R012"
+    ],
+    "policies": [
+      "C01",
+      "C07",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-composition_priority",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-daylight_obstruction": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C11",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-daylight_obstruction",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-window_arrangement": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C11",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-window_arrangement",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-exterior_reflection": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C11",
+      "C17",
+      "C20"
+    ],
+    "engineering_id": "ENG-ask-exterior_reflection",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-task_location": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-003"
+    ],
+    "source_ids": [
+      "B01-R067"
+    ],
+    "policies": [
+      "C03",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-task_location",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-visual_difficulty": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C05",
+      "C07",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-visual_difficulty",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-visual_review": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-014"
+    ],
+    "source_ids": [
+      "B02-R021"
+    ],
+    "policies": [
+      "C05",
+      "C17",
+      "C19"
+    ],
+    "engineering_id": "ENG-ask-visual_review",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-floor_wear_suitability": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-227"
+    ],
+    "source_ids": [
+      "B12-R010"
+    ],
+    "policies": [
+      "C01",
+      "C14",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-floor_wear_suitability",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "ask-textile_lightfastness": {
+    "module": "elicitation",
+    "kind": "elicitation",
+    "families": [
+      "MR-235"
+    ],
+    "source_ids": [
+      "B12-R022"
+    ],
+    "policies": [
+      "C15",
+      "C17"
+    ],
+    "engineering_id": "ENG-ask-textile_lightfastness",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "furniture-daylight-path": {
+    "module": "daylight",
+    "kind": "advisory",
+    "families": [
+      "MR-179"
+    ],
+    "source_ids": [
+      "B07-R018"
+    ],
+    "policies": [
+      "C03",
+      "C08",
+      "C11"
+    ],
+    "engineering_id": "ENG-furniture-daylight-path",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "exterior-obstruction-review": {
+    "module": "daylight",
+    "kind": "advisory",
+    "families": [
+      "MR-170"
+    ],
+    "source_ids": [
+      "B07-R003"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "engineering_id": "ENG-exterior-obstruction-review",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "bright-exterior-reflection": {
+    "module": "daylight",
+    "kind": "advisory",
+    "families": [
+      "MR-171"
+    ],
+    "source_ids": [
+      "B07-R004"
+    ],
+    "policies": [
+      "C04",
+      "C11"
+    ],
+    "engineering_id": "ENG-bright-exterior-reflection",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "courtyard-light-path": {
+    "module": "daylight",
+    "kind": "advisory",
+    "families": [
+      "MR-177"
+    ],
+    "source_ids": [
+      "B07-R014"
+    ],
+    "policies": [
+      "C11"
+    ],
+    "engineering_id": "ENG-courtyard-light-path",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "exterior-colour-cast": {
+    "module": "context",
+    "kind": "advisory",
+    "families": [
+      "MR-172"
+    ],
+    "source_ids": [
+      "B07-R005"
+    ],
+    "policies": [
+      "C11",
+      "C20"
+    ],
+    "engineering_id": "ENG-exterior-colour-cast",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "fixed-task-lighting": {
+    "module": "lighting",
+    "kind": "advisory",
+    "families": [
+      "MR-164"
+    ],
+    "source_ids": [
+      "B06-R036"
+    ],
+    "policies": [
+      "C03",
+      "C04"
+    ],
+    "engineering_id": "ENG-fixed-task-lighting",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "flexible-task-lighting": {
+    "module": "lighting",
+    "kind": "advisory",
+    "families": [
+      "MR-165"
+    ],
+    "source_ids": [
+      "B06-R037"
+    ],
+    "policies": [
+      "C03",
+      "C04"
+    ],
+    "engineering_id": "ENG-flexible-task-lighting",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "spatial-perimeter-lighting": {
+    "module": "lighting",
+    "kind": "advisory",
+    "families": [
+      "MR-150"
+    ],
+    "source_ids": [
+      "B06-R010"
+    ],
+    "policies": [
+      "C03",
+      "C04"
+    ],
+    "engineering_id": "ENG-spatial-perimeter-lighting",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "diffuse-wall-imperfections": {
+    "module": "lighting",
+    "kind": "advisory",
+    "families": [
+      "MR-155"
+    ],
+    "source_ids": [
+      "B06-R018"
+    ],
+    "policies": [
+      "C04",
+      "C15",
+      "C20"
+    ],
+    "engineering_id": "ENG-diffuse-wall-imperfections",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "visual-detail-review": {
+    "module": "accessibility",
+    "kind": "advisory",
+    "families": [
+      "MR-014",
+      "MR-090"
+    ],
+    "source_ids": [
+      "B02-R021",
+      "B02-R019"
+    ],
+    "policies": [
+      "C05",
+      "C19"
+    ],
+    "engineering_id": "ENG-visual-detail-review",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "adaptation-transition-review": {
+    "module": "accessibility",
+    "kind": "advisory",
+    "families": [
+      "MR-015"
+    ],
+    "source_ids": [
+      "B02-R027",
+      "B06-R003",
+      "B09-R014"
+    ],
+    "policies": [
+      "C05",
+      "C20"
+    ],
+    "engineering_id": "ENG-adaptation-transition-review",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "controls-visibility-review": {
+    "module": "accessibility",
+    "kind": "advisory",
+    "families": [
+      "MR-096"
+    ],
+    "source_ids": [
+      "B02-R028"
+    ],
+    "policies": [
+      "C05"
+    ],
+    "engineering_id": "ENG-controls-visibility-review",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "washable-wall-glare-tradeoff": {
+    "module": "materials",
+    "kind": "advisory",
+    "families": [
+      "MR-013",
+      "MR-227"
+    ],
+    "source_ids": [
+      "B12-R004",
+      "B12-R010"
+    ],
+    "policies": [
+      "C04",
+      "C13"
+    ],
+    "engineering_id": "ENG-washable-wall-glare-tradeoff",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "visual-needs-check": {
+    "module": "evaluation",
+    "kind": "evaluation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C05",
+      "C17",
+      "C19"
+    ],
+    "engineering_id": "ENG-visual-needs-check",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "floor-wear-check": {
+    "module": "evaluation",
+    "kind": "evaluation",
+    "families": [
+      "MR-227"
+    ],
+    "source_ids": [
+      "B12-R010"
+    ],
+    "policies": [
+      "C01",
+      "C14",
+      "C16",
+      "C17"
+    ],
+    "engineering_id": "ENG-floor-wear-check",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "missing-visual_review": {
+    "module": "ui_context",
+    "kind": "elicitation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C05",
+      "C17"
+    ],
+    "engineering_id": "ENG-missing-visual_review",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "missing-floor_wear_suitability": {
+    "module": "ui_context",
+    "kind": "elicitation",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C14",
+      "C17"
+    ],
+    "engineering_id": "ENG-missing-floor_wear_suitability",
+    "coverage": "partial",
+    "validation": "Authored scoped prototype interpretation; independent source-page and professional validation pending.",
+    "tests": [
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py"
+    ],
+    "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  }
+}

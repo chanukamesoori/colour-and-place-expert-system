@@ -1,0 +1,588 @@
+[
+  {
+    "id": "C01",
+    "rules": [
+      "opposite-goals",
+      "wet-slip",
+      "wet-assembly-check",
+      "visibility-check",
+      "washability-check",
+      "acoustic-check",
+      "local-safety",
+      "spatial-conflict",
+      "exclusion-check",
+      "exclusion-scope-missing",
+      "create-tally",
+      "count-criterion",
+      "consider-candidate",
+      "select-champion",
+      "boundary-screen-unknown",
+      "essential-failure-support",
+      "safety-failure-support",
+      "missing-local_safety_status",
+      "preferred-colour-fit",
+      "grounded-balance-fit",
+      "ask-composition_priority",
+      "ask-floor_wear_suitability",
+      "visual-needs-check",
+      "floor-wear-check"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C02",
+    "rules": [
+      "ceiling-higher",
+      "ceiling-lower",
+      "opposite-goals",
+      "wider-room",
+      "narrower-room",
+      "deeper-room",
+      "shorter-room",
+      "grounded-room",
+      "spatial-conflict",
+      "spatial-priority-missing",
+      "ceiling-higher-fit",
+      "ceiling-lower-fit",
+      "grounded-balance-fit"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C03",
+    "rules": [
+      "dim-light-review",
+      "dark-luxury",
+      "dramatic-guidance",
+      "light-base",
+      "mood-drama",
+      "tone-objective-fit",
+      "ask-task_location",
+      "furniture-daylight-path",
+      "fixed-task-lighting",
+      "flexible-task-lighting",
+      "spatial-perimeter-lighting"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C04",
+    "rules": [
+      "direct-glare",
+      "reflected-glare",
+      "dark-gloss",
+      "bright-exterior-reflection",
+      "fixed-task-lighting",
+      "flexible-task-lighting",
+      "spatial-perimeter-lighting",
+      "diffuse-wall-imperfections",
+      "washable-wall-glare-tradeoff"
+    ],
+    "mode": "executable_inquiry_or_advisory",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C05",
+    "rules": [
+      "boundary-first",
+      "visibility-check",
+      "boundary-screen-unknown",
+      "missing-critical_boundary",
+      "missing-boundary_visibility",
+      "calm-complementary-allocation",
+      "ask-visual_difficulty",
+      "ask-visual_review",
+      "visual-detail-review",
+      "adaptation-transition-review",
+      "controls-visibility-review",
+      "visual-needs-check",
+      "missing-visual_review"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C06",
+    "rules": [
+      "task-focus",
+      "serene-guidance",
+      "dramatic-guidance",
+      "energetic-guidance",
+      "mood-quiet",
+      "mood-energy",
+      "colour-relationship-fit",
+      "calm-complementary-allocation"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C07",
+    "rules": [
+      "personal-exclusion",
+      "serene-guidance",
+      "material-led-theme",
+      "expressive-theme",
+      "mood-quiet",
+      "mood-earthy",
+      "mood-drama",
+      "mood-energy",
+      "theme-natural",
+      "theme-expressive",
+      "classify-neutral",
+      "classify-red",
+      "classify-orange",
+      "classify-yellow",
+      "classify-green",
+      "classify-blue",
+      "classify-purple",
+      "exclusion-check",
+      "exclusion-scope-missing",
+      "classify-ambiguous",
+      "ask-preferred_family",
+      "preferred-colour-fit",
+      "colour-relationship-fit",
+      "tone-objective-fit",
+      "calm-complementary-allocation",
+      "ask-colour_relationship",
+      "ask-composition_priority",
+      "ask-visual_difficulty"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_engine.py::test_ambiguous_hue_is_unknown",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C08",
+    "rules": [
+      "retained-timber",
+      "material-led-theme",
+      "courtyard-context",
+      "surface-proportions",
+      "theme-natural",
+      "theme-expressive",
+      "exclusion-check",
+      "colour-relationship-fit",
+      "grounded-balance-fit",
+      "furniture-daylight-path"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C09",
+    "rules": [
+      "screen-limit",
+      "difference-not-harmony",
+      "classify-neutral",
+      "classify-red",
+      "classify-orange",
+      "classify-yellow",
+      "classify-green",
+      "classify-blue",
+      "classify-purple",
+      "classify-ambiguous",
+      "colour-relationship-fit"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_engine.py::test_ambiguous_hue_is_unknown",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C10",
+    "rules": [
+      "rendering-independent",
+      "metamerism-review",
+      "two-scenes"
+    ],
+    "mode": "executable_inquiry_or_advisory",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C11",
+    "rules": [
+      "direct-glare",
+      "east-west-inquiry",
+      "local-sun",
+      "sun-shading",
+      "deep-room",
+      "uneven-daylight",
+      "tinted-glazing",
+      "courtyard-context",
+      "validated-daylight-factor",
+      "unvalidated-light-ratio",
+      "ask-daylight_obstruction",
+      "ask-window_arrangement",
+      "ask-exterior_reflection",
+      "furniture-daylight-path",
+      "exterior-obstruction-review",
+      "bright-exterior-reflection",
+      "courtyard-light-path",
+      "exterior-colour-cast"
+    ],
+    "mode": "executable_inquiry_or_advisory",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C12",
+    "rules": [
+      "computer-lrv"
+    ],
+    "mode": "executable_inquiry_or_advisory",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C13",
+    "rules": [
+      "uneven-substrate",
+      "frequent-cleaning",
+      "low-contact-finish",
+      "moderate-cleaning",
+      "washability-check",
+      "missing-finish_washability",
+      "washable-wall-glare-tradeoff"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C14",
+    "rules": [
+      "wet-assembly",
+      "bath-finish",
+      "wet-leather",
+      "humid-timber",
+      "stone-maintenance",
+      "tile-wear",
+      "wet-slip",
+      "wet-assembly-check",
+      "leather-gate",
+      "missing-slip_suitability",
+      "missing-moisture_suitability",
+      "ask-floor_wear_suitability",
+      "floor-wear-check",
+      "missing-floor_wear_suitability"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C15",
+    "rules": [
+      "substrate-repair",
+      "uneven-substrate",
+      "coating-yellowing",
+      "sun-textile",
+      "substrate-gate",
+      "ask-textile_lightfastness",
+      "diffuse-wall-imperfections"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C16",
+    "rules": [
+      "budget-review",
+      "reuse-first",
+      "acoustic-independent",
+      "acoustic-check",
+      "missing-acoustic_suitability",
+      "floor-wear-check"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C17",
+    "rules": [
+      "ask-room_type",
+      "ask-activity",
+      "ask-spatial_goal",
+      "ask-daylight_level",
+      "ask-theme",
+      "ask-mood",
+      "ask-retained_material",
+      "ask-excluded_family",
+      "ask-glare",
+      "ask-critical_boundary",
+      "ask-occupancy_period",
+      "ask-local_safety_status",
+      "ask-spatial_priority",
+      "ask-mood_priority",
+      "ask-exclusion_scope",
+      "ask-moisture_exposure",
+      "ask-cleaning_frequency",
+      "ask-substrate_condition",
+      "ask-slip_suitability",
+      "ask-moisture_suitability",
+      "ask-boundary_visibility",
+      "ask-finish_washability",
+      "ask-window_orientation",
+      "ask-direct_sun",
+      "ask-shading",
+      "ask-cct_k",
+      "ask-cri_ra",
+      "ask-courtyard_visible",
+      "ask-acoustic_suitability",
+      "ask-retained_wall",
+      "ask-retained_ceiling",
+      "ask-retained_floor",
+      "ask-retained_accent",
+      "choose-next-question",
+      "explicit-uncertainty",
+      "sample-day",
+      "sample-day-recorded",
+      "sample-evening",
+      "sample-evening-recorded",
+      "wet-slip",
+      "wet-assembly-check",
+      "visibility-check",
+      "washability-check",
+      "acoustic-check",
+      "local-safety",
+      "spatial-priority-missing",
+      "mood-missing",
+      "exclusion-scope-missing",
+      "create-tally",
+      "count-criterion",
+      "consider-candidate",
+      "select-champion",
+      "assurance-limited",
+      "assurance-conditional",
+      "assurance-insufficient",
+      "boundary-screen-unknown",
+      "essential-failure-support",
+      "safety-failure-support",
+      "missing-local_safety_status",
+      "missing-critical_boundary",
+      "missing-slip_suitability",
+      "missing-moisture_suitability",
+      "missing-boundary_visibility",
+      "missing-finish_washability",
+      "missing-acoustic_suitability",
+      "ask-preferred_family",
+      "preferred-colour-fit",
+      "colour-relationship-fit",
+      "tone-objective-fit",
+      "grounded-balance-fit",
+      "ask-colour_relationship",
+      "ask-composition_priority",
+      "ask-daylight_obstruction",
+      "ask-window_arrangement",
+      "ask-exterior_reflection",
+      "ask-task_location",
+      "ask-visual_difficulty",
+      "ask-visual_review",
+      "ask-floor_wear_suitability",
+      "ask-textile_lightfastness",
+      "visual-needs-check",
+      "floor-wear-check",
+      "missing-visual_review",
+      "missing-floor_wear_suitability"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_ui_contract.py"
+    ]
+  },
+  {
+    "id": "C18",
+    "rules": [
+      "thermal-hot",
+      "thermal-cold"
+    ],
+    "mode": "executable_inquiry_or_advisory",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C19",
+    "rules": [
+      "scope-referral",
+      "outside-scope",
+      "ask-visual_review",
+      "visual-detail-review",
+      "visual-needs-check"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  },
+  {
+    "id": "C20",
+    "rules": [
+      "fine-pattern",
+      "distance-review",
+      "sample-context",
+      "large-samples",
+      "sample-day",
+      "sample-day-recorded",
+      "sample-evening",
+      "sample-evening-recorded",
+      "assurance-limited",
+      "assurance-conditional",
+      "ask-exterior_reflection",
+      "exterior-colour-cast",
+      "diffuse-wall-imperfections",
+      "adaptation-transition-review"
+    ],
+    "mode": "executable_guard_or_evaluation",
+    "status": "scoped prototype implementation; not all source-family branches",
+    "tests": [
+      "tests/test_acceptance.py",
+      "tests/test_engine.py",
+      "tests/test_knowledge_completion.py",
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness"
+    ]
+  }
+]

@@ -1,0 +1,740 @@
+[
+  {
+    "module": "Consultation",
+    "id": "room_type",
+    "type": "enum",
+    "allowed_or_unit": "living_room, bedroom, kitchen, dining_room, bathroom, office, classroom, restaurant, other",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "activity",
+    "type": "list",
+    "allowed_or_unit": "reading, resting, cooking, computer_work, dining, socializing, other",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "occupancy_duration",
+    "type": "enum",
+    "allowed_or_unit": "short, intermittent, prolonged, unknown",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "occupant_needs",
+    "type": "list",
+    "allowed_or_unit": "self-reported visual, accessibility and functional needs; none_reported or unknown",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "preferred_colours",
+    "type": "list",
+    "allowed_or_unit": "colour references",
+    "required": "optional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "excluded_colours",
+    "type": "list",
+    "allowed_or_unit": "colour references",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "priority",
+    "type": "enum per requirement",
+    "allowed_or_unit": "essential, valuable, optional",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "theme",
+    "type": "enum",
+    "allowed_or_unit": "minimalist, contemporary, tropical_natural, tropical_courtyard, tropical_expressive, rustic, luxury, other, unknown",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "desired_moods",
+    "type": "list",
+    "allowed_or_unit": "B05 mood IDs or custom descriptors",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "atmosphere_axes",
+    "type": "map",
+    "allowed_or_unit": "-3 to +3 per named bipolar axis; existing and target separate",
+    "required": "optional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Consultation",
+    "id": "budget",
+    "type": "number/enum",
+    "allowed_or_unit": "LKR or low, medium, high; qualitative scope only",
+    "required": "optional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "No sourced price database."
+  },
+  {
+    "module": "Consultation",
+    "id": "changeable_surfaces",
+    "type": "list",
+    "allowed_or_unit": "surface IDs",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "room_length_m",
+    "type": "number",
+    "allowed_or_unit": "m, >0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "room_width_m",
+    "type": "number",
+    "allowed_or_unit": "m, >0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "ceiling_height_m",
+    "type": "number",
+    "allowed_or_unit": "m, >0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "shape",
+    "type": "enum",
+    "allowed_or_unit": "rectangular, square, irregular, other, unknown",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "spatial_goal",
+    "type": "list",
+    "allowed_or_unit": "wider, narrower, higher, lower, deeper, shorter, grounded, none",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "surface_role",
+    "type": "enum",
+    "allowed_or_unit": "side_wall, end_wall, ceiling, floor, furniture, trim, accent, other",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "surface_area_m2",
+    "type": "number",
+    "allowed_or_unit": "m², >0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Geometry",
+    "id": "adjacent_surface_ids",
+    "type": "list",
+    "allowed_or_unit": "surface IDs",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "daylight_level",
+    "type": "enum",
+    "allowed_or_unit": "low, moderate, high, unknown; self-report or measured",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "window_orientation",
+    "type": "enum",
+    "allowed_or_unit": "N, NE, E, SE, S, SW, W, NW, multiple, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "window_arrangement",
+    "type": "enum",
+    "allowed_or_unit": "single_sided, bilateral, skylight, courtyard, other, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "window_head_height_m",
+    "type": "number",
+    "allowed_or_unit": "m, >0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "room_depth_m",
+    "type": "number",
+    "allowed_or_unit": "m, >0; perpendicular to window",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "latitude_deg",
+    "type": "number",
+    "allowed_or_unit": "degrees, -90 to 90",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "occupancy_periods",
+    "type": "list",
+    "allowed_or_unit": "morning, afternoon, evening, night",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "shading",
+    "type": "enum",
+    "allowed_or_unit": "none, fixed, adjustable, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "direct_sun",
+    "type": "enum",
+    "allowed_or_unit": "yes, no, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "external_obstruction",
+    "type": "enum",
+    "allowed_or_unit": "none, partial, substantial, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "external_reflector",
+    "type": "list",
+    "allowed_or_unit": "vegetation, wall, ground, water, other",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "glazing",
+    "type": "enum",
+    "allowed_or_unit": "clear, tinted, coated, other, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "indoor_lux",
+    "type": "number",
+    "allowed_or_unit": "lux, >=0; record scene and measurement context",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "outdoor_lux",
+    "type": "number",
+    "allowed_or_unit": "lux, >0; simultaneous unobstructed diffuse sky",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Daylight",
+    "id": "daylight_distribution",
+    "type": "enum",
+    "allowed_or_unit": "balanced, uneven, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "lighting_scene",
+    "type": "enum",
+    "allowed_or_unit": "day, evening, task, other",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "cct_k",
+    "type": "number",
+    "allowed_or_unit": "K, positive; source-specific",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "cri_ra",
+    "type": "number",
+    "allowed_or_unit": "Ra, <=100; measured or manufacturer reported",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "spd",
+    "type": "array",
+    "allowed_or_unit": "wavelength and relative/absolute power pairs",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "task_lux",
+    "type": "number",
+    "allowed_or_unit": "lux, >=0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "surface_luminance_cd_m2",
+    "type": "number",
+    "allowed_or_unit": "cd/m², >=0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "glare",
+    "type": "enum",
+    "allowed_or_unit": "none_reported, direct, reflected, both, unknown",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Lighting",
+    "id": "distribution",
+    "type": "enum",
+    "allowed_or_unit": "ambient, focal, direct, indirect, diffuse, mixed, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "fixed_material",
+    "type": "object",
+    "allowed_or_unit": "material ID, retained boolean, surface ID, actual sample reference",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "colour_hex",
+    "type": "string",
+    "allowed_or_unit": "#RRGGBB; digital representation only",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "physical_lab",
+    "type": "object",
+    "allowed_or_unit": "L*, a*, b*, reference white, observer, geometry, provenance",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "measured_lrv",
+    "type": "number",
+    "allowed_or_unit": "0–100%; reported measurement and provenance",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "gloss",
+    "type": "enum",
+    "allowed_or_unit": "matte, satin, semi_gloss, glossy, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "texture",
+    "type": "enum",
+    "allowed_or_unit": "smooth, fine, rough, patterned, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "translucency",
+    "type": "enum",
+    "allowed_or_unit": "opaque, translucent, transparent, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "spectral_reflectance",
+    "type": "array",
+    "allowed_or_unit": "wavelength nm, reflectance fraction, measurement geometry",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Materials",
+    "id": "pattern_scale",
+    "type": "enum",
+    "allowed_or_unit": "fine, medium, large, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Context",
+    "id": "viewing_distance_m",
+    "type": "number",
+    "allowed_or_unit": "m, >0",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Context",
+    "id": "critical_boundary",
+    "type": "boolean",
+    "allowed_or_unit": "true, false, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Context",
+    "id": "colour_match_required",
+    "type": "boolean",
+    "allowed_or_unit": "true, false, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Validation",
+    "id": "measurement_provenance",
+    "type": "enum",
+    "allowed_or_unit": "self_report, photograph, scan, manufacturer, instrument, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Validation",
+    "id": "sample_review",
+    "type": "enum",
+    "allowed_or_unit": "pending, accepted, rejected, unknown",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Validation",
+    "id": "expert_review",
+    "type": "enum",
+    "allowed_or_unit": "pending, accepted, rejected",
+    "required": "core",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Validation",
+    "id": "acceptance_tolerance",
+    "type": "object",
+    "allowed_or_unit": "application-specific metric and threshold; never invented",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": ""
+  },
+  {
+    "module": "Regional style",
+    "id": "courtyard_visible",
+    "type": "boolean",
+    "allowed_or_unit": "true, false, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "pool_visible",
+    "type": "boolean",
+    "allowed_or_unit": "true, false, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "verandah_shading",
+    "type": "enum",
+    "allowed_or_unit": "none, partial, substantial, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "exposed_roof_structure",
+    "type": "boolean",
+    "allowed_or_unit": "true, false, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "local_craft_priority",
+    "type": "enum",
+    "allowed_or_unit": "essential, valuable, optional, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "indoor_outdoor_continuity",
+    "type": "enum",
+    "allowed_or_unit": "desired, not desired, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "accent_identity",
+    "type": "string",
+    "allowed_or_unit": "desired localized identity or unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Regional style",
+    "id": "source_evidence_type",
+    "type": "enum",
+    "allowed_or_unit": "text, monochrome photograph, colour photograph, measured, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask if rule depends on value; otherwise leave unknown",
+    "note": "B11 precedent-derived field"
+  },
+  {
+    "module": "Materials",
+    "id": "substrate",
+    "type": "enum",
+    "allowed_or_unit": "plaster, gypsum_board, wood, masonry, concrete, metal, other, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "substrate_condition",
+    "type": "enum",
+    "allowed_or_unit": "sound, uneven, degraded, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "traffic_level",
+    "type": "enum",
+    "allowed_or_unit": "low, moderate, high, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "moisture_exposure",
+    "type": "enum",
+    "allowed_or_unit": "dry, humid, splash, wet, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "cleaning_frequency",
+    "type": "enum",
+    "allowed_or_unit": "low, moderate, frequent, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "finish_washability",
+    "type": "enum",
+    "allowed_or_unit": "verified_suitable, unsuitable, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "finish_wear_suitability",
+    "type": "enum",
+    "allowed_or_unit": "verified_suitable, unsuitable, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "slip_suitability",
+    "type": "enum",
+    "allowed_or_unit": "verified_suitable, unsuitable, unknown, not_applicable",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "finish_emissions_status",
+    "type": "enum",
+    "allowed_or_unit": "documented, concern, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "local_safety_status",
+    "type": "enum",
+    "allowed_or_unit": "verified_suitable, unsuitable, unknown, not_applicable",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "lightfastness_status",
+    "type": "enum",
+    "allowed_or_unit": "verified_suitable, unsuitable, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "coating_colour_stability",
+    "type": "enum",
+    "allowed_or_unit": "stable_for_use, ambering_or_yellowing_risk, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "acoustic_requirement",
+    "type": "enum",
+    "allowed_or_unit": "essential, desirable, none, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "life_cycle_cost",
+    "type": "number",
+    "allowed_or_unit": "LKR; documented estimate, unknown if missing",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  },
+  {
+    "module": "Materials",
+    "id": "reuse_feasibility",
+    "type": "enum",
+    "allowed_or_unit": "feasible, infeasible, unknown",
+    "required": "conditional",
+    "unknown_policy": "ask when relevant; do not assume suitability",
+    "note": "B12 proposed field; assess per surface/product where appropriate"
+  }
+]

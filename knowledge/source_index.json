@@ -1,0 +1,62 @@
+{
+  "B01": {
+    "file": "Interior_Colour_ES_B01_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# Interior Colour Selection Expert System — Source B01\n## Source and status\nGerhard Meerwein, Bettina Rodeck and Frank H. Mahnke, *Color – Communication in Architectural Space*, Birkhäuser, 2007, first English edition, ISBN 978-3-7643-7596-6. Uploaded PDF: 152 pages. Page references below are printed book pages (matching PDF page positions in the cited sections).\nThis is a working knowledge-acquisition record, not an expert-validated or exhaustive transcription. All rules are paraphrased and operationalized; conditional formulations and priorities are proposed implementation decisions. Historical recommendations are not current compliance standards. Do not assign invented certainty probabilities.\n## Core facts and variables"
+  },
+  "B02": {
+    "file": "Interior_Colour_ES_B02_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# Interior Colour Selection Expert System — Source B02\n\n## Source and scope\nJo Ann Asher Thompson and Nancy H. Blossom (eds.), *The Handbook of Interior Design*, Wiley Blackwell, 2015. ISBN 978-1-4443-3628-3. Uploaded PDF: 579 pages. References below use printed pages (PDF page = printed page + 18 for these chapters). Targeted extraction of relevant chapters, not exhaustive reading of all 579 pages. All rule formulations are proposed operationalizations; no rule has been professionally validated. Case-study observations are not universal rules or current standards.\n"
+  },
+  "B03": {
+    "file": "Interior_Colour_ES_B03_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# Interior Colour Selection Expert System — Source B03\n\n## Source and scope\nSanzo Wada, *A Dictionary of Color Combinations*, Seigensha, Japanese edition of the collection originally published in 1933–1934. Uploaded PDF: 356 pages. The introductory text, table of contents, sample layouts and index were inspected visually; all 228 palette-bearing pages were sampled programmatically. Printed page = PDF page minus 2 in the relevant sections. The Japanese text is paraphrased from visible pages; scan text is noisy. This is a historical colour reference, not an interior safety or technical lighting manual.\n"
+  },
+  "B04": {
+    "file": "Interior_Colour_ES_B04_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# Interior Colour Selection Expert System — Source B04\n\n## Source and scope\nJosef Albers, *Interaction of Color*, Revised and Expanded Edition. Uploaded document: 13 image-only PDF pages, including cover. This is an excerpt, not the complete book. PDF page references below use the one-based PDF page index, not original printed pagination. Chapters IV, VI, XV and XVII are represented by plates; chapters VII–XIII are represented by selected text and illustrations. All available pages were inspected visually. No outside source is used. Albers's exercises support qualitative perceptual reasoning; they do not give calibrated appearance predictions or interior safety thresholds.\n"
+  },
+  "B05": {
+    "file": "Interior_Colour_ES_B05_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# B05 — Pantone Guide to Communicating with Color\nLeatrice Eiseman (2000), Grafix Press. Uploaded PDF: 115 pages.\nStatus: source-derived design heuristics and proposed architectural adaptations, pending expert validation.\nReferences below are **1-indexed PDF pages**, not printed pages. The PDF does not include the later trends/conversion chapters listed in its contents.\n"
+  },
+  "B06": {
+    "file": "Interior_Colour_ES_B06_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# Interior Colour Selection Expert System — B06\n\nSource: Gary Gordon, *Interior Lighting for Designers*, fifth edition, Wiley, copyright 2014, ISBN 978-0-470-11422-3. Uploaded PDF 370 pages. Printed main-text page n corresponds to PDF page n+18. Targeted extraction of relevant design chapters, not a complete chapter-by-chapter summary. All rules below are paraphrased engineering candidates, not verbatim prescriptions, current standards or expert-validated rules. No external research used.\n\n## Knowledge model and facts"
+  },
+  "B07": {
+    "file": "Interior_Colour_ES_B07_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# B07 — Daylight Design of Buildings: Interior Colour Selection ES\n\nSource: Nick Baker and Koen Steemers, *Daylight Design of Buildings*, first published 2002, Earthscan edition 2013. 567 PDF pages. References below use PDF page numbers (one-based), not printed pagination. Targeted extraction of Chapters 1–7 and 10, especially Chapter 6. All rules are candidate implementation paraphrases, pending expert validation; no rule weights or probability claims are inferred. European case studies and historical numerical guidelines are not Sri Lankan standards.\n\n## Variables and fact schema"
+  },
+  "B09": {
+    "file": "Interior_Colour_ES_B09_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# B09 — Color Appearance Models: Interior Colour Selection Expert System\n\nSource: Mark D. Fairchild, *Color Appearance Models*, 2nd ed., Wiley, 2005. 409 PDF pages. References below use printed pages (PDF page = printed page + 24 for numbered main text). Targeted extraction; no professional validation. Rules are proposed architectural/software operationalizations of the cited science, not verbatim rules or architectural prescriptions from the author.\n\n## Knowledge and representation"
+  },
+  "B10": {
+    "file": "Interior_Colour_ES_B10_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# B10 — Fundamentals and Applications of Colour Engineering\n\nPhil Green (ed.), Wiley, 2024. Targeted extraction from the supplied 756-page PDF. Section references use the book's numbered sections. All rules are candidate implementation rules, not verbatim prescriptions or professionally validated thresholds.\n\n## Candidate production rules (18)"
+  },
+  "B11": {
+    "file": "Interior_Colour_ES_B11_Knowledge_Base.md",
+    "status": "candidate extraction; not independently revalidated",
+    "intro": "# B11 — Geoffrey Bawa: The Complete Works\n\nDavid Robson, Thames & Hudson. Supplied PDF is a 16-page scanned excerpt. References below use PDF page numbers, with known printed pages noted. All rules are candidate precedent-based design heuristics, not prescriptions written by Bawa or validated claims about Sri Lankan architecture generally.\n\n## Source evidence"
+  },
+  "B08": {
+    "file": "_OceanofPDF.com_Daylighting_in_Architecture_-_Nick_V_Baker.pdf",
+    "status": "targeted additional extraction, 8 candidate rules; chapter references, not exhaustive",
+    "intro": "Daylighting in Architecture: A European Reference Book; chapters 2, 4, 9 and 11."
+  },
+  "B12": {
+    "file": "Interior_Colour_ES_B12_Knowledge_Base.md",
+    "status": "targeted candidate extraction; pending expert review",
+    "intro": "# Interior Colour Selection Expert System — B12\n\nCorky Binggeli, *Materials for Interior Environments*, second edition, Wiley, 2014. PDF 637 pages. Targeted extraction; page references are PDF pages. Candidate rules are paraphrased and operationalized, not professionally validated. US code examples are not assumed applicable to Sri Lanka. Product-specific data are required.\n"
+  }
+}

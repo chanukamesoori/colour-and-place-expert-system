@@ -1,0 +1,10 @@
+{
+  "sources": 12,
+  "source_records": 346,
+  "families": 240,
+  "policies": 20,
+  "families_explicitly_mapped": 223,
+  "palette_count": 348,
+  "acceptance_cases": 34,
+  "validation": "JSON read, unique source IDs, coverage, references and palette count checked; no CLIPS execution or expert verification"
+}

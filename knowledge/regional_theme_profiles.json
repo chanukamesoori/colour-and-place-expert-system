@@ -1,0 +1,43 @@
+[
+  {
+    "id": "B11-T01",
+    "name": "Tropical modernism — material-led",
+    "colors": {
+      "plaster": "#E8E3D6",
+      "clay": "#A45F43",
+      "timber": "#604A34",
+      "granite": "#85837C",
+      "vegetation": "#637B4C"
+    },
+    "source": "B11 theme facts",
+    "status": "illustrative precedent interpretation; not measured or universal"
+  },
+  {
+    "id": "B11-T02",
+    "name": "Tropical modernism — courtyard",
+    "colors": {
+      "wall": "#E8DFCB",
+      "timber": "#61472B",
+      "paving": "#A29478",
+      "water": "#256E79",
+      "foliage": "#637B43"
+    },
+    "source": "B11 theme facts",
+    "status": "illustrative precedent interpretation; not measured or universal"
+  },
+  {
+    "id": "B11-T03",
+    "name": "Tropical modernism — expressive",
+    "colors": {
+      "plaster": "#F0ECE1",
+      "timber": "#62523F"
+    },
+    "alternative_accents": [
+      "#A83E32",
+      "#CCA632",
+      "#3E6395"
+    ],
+    "source": "B11 theme facts",
+    "status": "illustrative precedent interpretation; not measured or universal"
+  }
+]

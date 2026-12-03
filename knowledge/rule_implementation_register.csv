@@ -1,0 +1,347 @@
+family,source_id,module,conflict_policy_ids,status
+MR-001,B01-R001,Elicitation,C01;C07,formalization_pending
+MR-001,B02-R034,Elicitation,C01;C07,formalization_pending
+MR-001,B05-R013,Elicitation,C01;C07,formalization_pending
+MR-001,B07-R033,Elicitation,C01;C07,formalization_pending
+MR-001,B11-R016,Elicitation,C01;C07,formalization_pending
+MR-002,B01-R002,Elicitation,C07,formalization_pending
+MR-002,B02-R033,Elicitation,C07,formalization_pending
+MR-002,B05-R014,Elicitation,C07,formalization_pending
+MR-002,B05-R015,Elicitation,C07,formalization_pending
+MR-003,B01-R067,Elicitation,C17,formalization_pending
+MR-003,B05-R016,Elicitation,C17,formalization_pending
+MR-004,B01-R012,Composition,C08,formalization_pending
+MR-004,B05-R017,Composition,C08,formalization_pending
+MR-005,B01-R013,Composition,C06,formalization_pending
+MR-005,B05-R023,Composition,C06,formalization_pending
+MR-005,B07-R021,Composition,C06,formalization_pending
+MR-006,B01-R015,Composition,C08,formalization_pending
+MR-006,B03-R009,Composition,C08,formalization_pending
+MR-006,B03-R010,Composition,C08,formalization_pending
+MR-006,B03-R013,Composition,C08,formalization_pending
+MR-007,B01-R014,Composition,C06,formalization_pending
+MR-007,B05-R021,Composition,C06,formalization_pending
+MR-007,B05-R010,Composition,C06,formalization_pending
+MR-008,B03-R006,Composition,C07,formalization_pending
+MR-008,B05-R008,Composition,C07,formalization_pending
+MR-009,B01-R021,Geometry,C02,formalization_pending
+MR-009,B01-R022,Geometry,C02,formalization_pending
+MR-009,B01-R026,Geometry,C02,formalization_pending
+MR-009,B01-R027,Geometry,C02,formalization_pending
+MR-009,B05-R012,Geometry,C02,formalization_pending
+MR-010,B01-R028,Lighting,C10,formalization_pending
+MR-010,B06-R024,Lighting,C10,formalization_pending
+MR-010,B06-R025,Lighting,C10,formalization_pending
+MR-011,B01-R029,Validation,C17;C20,formalization_pending
+MR-011,B03-R015,Validation,C17;C20,formalization_pending
+MR-011,B04-R020,Validation,C17;C20,formalization_pending
+MR-011,B06-R040,Validation,C17;C20,formalization_pending
+MR-011,B07-R028,Validation,C17;C20,formalization_pending
+MR-011,B07-R034,Validation,C17;C20,formalization_pending
+MR-011,B10-R017,Validation,C17;C20,formalization_pending
+MR-011,B12-R028,Validation,C17;C20,formalization_pending
+MR-012,B01-R032,Lighting,C04;C11,formalization_pending
+MR-012,B02-R018,Lighting,C04;C11,formalization_pending
+MR-012,B06-R032,Lighting,C04;C11,formalization_pending
+MR-012,B07-R006,Lighting,C04;C11,formalization_pending
+MR-012,B07-R029,Lighting,C04;C11,formalization_pending
+MR-013,B01-R031,Lighting,C04;C13,formalization_pending
+MR-013,B02-R025,Lighting,C04;C13,formalization_pending
+MR-013,B06-R021,Lighting,C04;C13,formalization_pending
+MR-013,B06-R022,Lighting,C04;C13,formalization_pending
+MR-013,B07-R022,Lighting,C04;C13,formalization_pending
+MR-013,B07-R023,Lighting,C04;C13,formalization_pending
+MR-013,B07-R030,Lighting,C04;C13,formalization_pending
+MR-013,B12-R004,Lighting,C04;C13,formalization_pending
+MR-014,B01-R034,Accessibility,C01;C17,formalization_pending
+MR-014,B02-R014,Accessibility,C01;C17,formalization_pending
+MR-014,B02-R021,Accessibility,C01;C17,formalization_pending
+MR-014,B06-R004,Accessibility,C01;C17,formalization_pending
+MR-015,B02-R027,Accessibility,C01;C17,formalization_pending
+MR-015,B06-R003,Accessibility,C01;C17,formalization_pending
+MR-015,B09-R014,Accessibility,C01;C17,formalization_pending
+MR-016,B01-R016,Accessibility,C05,formalization_pending
+MR-016,B04-R019,Accessibility,C05,formalization_pending
+MR-016,B05-R006,Accessibility,C05,formalization_pending
+MR-016,B06-R013,Accessibility,C05,formalization_pending
+MR-017,B01-R035,Materials,C08;C15,formalization_pending
+MR-017,B01-R037,Materials,C08;C15,formalization_pending
+MR-017,B02-R003,Materials,C08;C15,formalization_pending
+MR-017,B03-R007,Materials,C08;C15,formalization_pending
+MR-017,B10-R007,Materials,C08;C15,formalization_pending
+MR-017,B10-R008,Materials,C08;C15,formalization_pending
+MR-017,B12-R019,Materials,C08;C15,formalization_pending
+MR-018,B03-R011,Validation,C17;C20,formalization_pending
+MR-018,B07-R020,Validation,C17;C20,formalization_pending
+MR-018,B09-R015,Validation,C17;C20,formalization_pending
+MR-019,B04-R001,Context,C17;C20,formalization_pending
+MR-019,B04-R002,Context,C17;C20,formalization_pending
+MR-019,B04-R004,Context,C17;C20,formalization_pending
+MR-019,B04-R005,Context,C17;C20,formalization_pending
+MR-019,B05-R011,Context,C17;C20,formalization_pending
+MR-019,B07-R031,Context,C17;C20,formalization_pending
+MR-019,B09-R005,Context,C17;C20,formalization_pending
+MR-019,B09-R006,Context,C17;C20,formalization_pending
+MR-020,B04-R015,Context,C17;C20,formalization_pending
+MR-020,B04-R017,Context,C17;C20,formalization_pending
+MR-020,B09-R008,Context,C17;C20,formalization_pending
+MR-021,B02-R011,Decision,C01;C17,formalization_pending
+MR-021,B03-R016,Decision,C01;C17,formalization_pending
+MR-021,B12-R013,Decision,C01;C17,formalization_pending
+MR-022,B02-R010,Decision,C17,formalization_pending
+MR-022,B08-R007,Decision,C17,formalization_pending
+MR-023,B02-R017,Lighting,C10,formalization_pending
+MR-023,B07-R026,Lighting,C10,formalization_pending
+MR-023,B07-R027,Lighting,C10,formalization_pending
+MR-024,B02-R016,Daylight,C11,formalization_pending
+MR-024,B06-R030,Daylight,C11,formalization_pending
+MR-024,B06-R031,Daylight,C11,formalization_pending
+MR-024,B07-R008,Daylight,C11,formalization_pending
+MR-024,B07-R009,Daylight,C11,formalization_pending
+MR-024,B07-R010,Daylight,C11,formalization_pending
+MR-025,B06-R033,Daylight,C11,formalization_pending
+MR-025,B07-R025,Daylight,C11,formalization_pending
+MR-026,B06-R014,Daylight,C03;C12,formalization_pending
+MR-026,B07-R016,Daylight,C03;C12,formalization_pending
+MR-026,B11-R008,Daylight,C03;C12,formalization_pending
+MR-026,B09-R003,Daylight,C03;C12,formalization_pending
+MR-026,B12-R008,Daylight,C03;C12,formalization_pending
+MR-027,B06-R015,Daylight,C03;C12,formalization_pending
+MR-027,B07-R017,Daylight,C03;C12,formalization_pending
+MR-028,B06-R026,Context,C10,formalization_pending
+MR-028,B09-R020,Context,C10,formalization_pending
+MR-029,B09-R002,Colour science,C09;C17,formalization_pending
+MR-029,B10-R001,Colour science,C09;C17,formalization_pending
+MR-029,B10-R002,Colour science,C09;C17,formalization_pending
+MR-029,B10-R005,Colour science,C09;C17,formalization_pending
+MR-030,B09-R017,Colour science,C09;C17,formalization_pending
+MR-030,B09-R023,Colour science,C09;C17,formalization_pending
+MR-030,B10-R003,Colour science,C09;C17,formalization_pending
+MR-030,B10-R004,Colour science,C09;C17,formalization_pending
+MR-031,B09-R001,Colour science,C09;C20,formalization_pending
+MR-031,B09-R019,Colour science,C09;C20,formalization_pending
+MR-031,B09-R027,Colour science,C09;C20,formalization_pending
+MR-031,B10-R013,Colour science,C09;C20,formalization_pending
+MR-031,B10-R016,Colour science,C09;C20,formalization_pending
+MR-031,B12-R007,Colour science,C09;C20,formalization_pending
+MR-032,B08-R001,Materials,C04;C20,formalization_pending
+MR-032,B10-R010,Materials,C04;C20,formalization_pending
+MR-032,B10-R012,Materials,C04;C20,formalization_pending
+MR-033,B01-R006,Safety,C18,formalization_pending
+MR-033,B07-R032,Safety,C18,formalization_pending
+MR-034,B01-R046,Function,C06,formalization_pending
+MR-034,B01-R051,Function,C06,formalization_pending
+MR-034,B02-R007,Function,C06,formalization_pending
+MR-034,B06-R005,Function,C06,formalization_pending
+MR-035,B01-R048,Function,C06,formalization_pending
+MR-035,B06-R006,Function,C06,formalization_pending
+MR-036,B01-R033,Lighting,C01;C17,formalization_pending
+MR-036,B01-R042,Lighting,C01;C17,formalization_pending
+MR-036,B08-R002,Lighting,C01;C17,formalization_pending
+MR-037,B01-R003,Elicitation,C07,formalization_pending
+MR-038,B01-R004,Elicitation,C07,formalization_pending
+MR-039,B01-R005,Elicitation,C06,formalization_pending
+MR-040,B01-R007,Composition,C06,formalization_pending
+MR-041,B01-R008,Composition,C06,formalization_pending
+MR-042,B01-R009,Composition,C06,formalization_pending
+MR-043,B01-R010,Composition,C03;C06,formalization_pending
+MR-044,B01-R011,Composition,C03,formalization_pending
+MR-045,B01-R017,Geometry,C02,formalization_pending
+MR-046,B01-R018,Geometry,C02,formalization_pending
+MR-047,B01-R019,Geometry,C02,formalization_pending
+MR-048,B01-R020,Geometry,C02,formalization_pending
+MR-049,B01-R023,Geometry,C02,formalization_pending
+MR-050,B01-R024,Geometry,C02,formalization_pending
+MR-051,B01-R025,Geometry,C02,formalization_pending
+MR-052,B01-R030,Lighting,C04,formalization_pending
+MR-053,B01-R036,Materials,C08;C15,formalization_pending
+MR-054,B01-R038,Materials,C01;C16,formalization_pending
+MR-054,B12-R012,Materials,C01;C16,formalization_pending
+MR-055,B01-R039,Accessibility,C05,formalization_pending
+MR-056,B01-R040,Accessibility,C01;C05,formalization_pending
+MR-057,B01-R041,Function,C06,formalization_pending
+MR-058,B01-R043,Function,C06,formalization_pending
+MR-059,B01-R044,Function,C06;C18,formalization_pending
+MR-060,B01-R045,Function,C06,formalization_pending
+MR-061,B01-R047,Function,C12,formalization_pending
+MR-062,B01-R049,Function,C18,formalization_pending
+MR-063,B01-R050,Function,C18,formalization_pending
+MR-064,B01-R052,Function,C03;C19,formalization_pending
+MR-065,B01-R053,Function,C19,formalization_pending
+MR-066,B01-R054,Function,C06;C19,formalization_pending
+MR-067,B01-R055,Function,C19,formalization_pending
+MR-068,B01-R056,Accessibility,C05;C19,formalization_pending
+MR-069,B01-R057,Accessibility,C04;C14,formalization_pending
+MR-069,B12-R015,Accessibility,C04;C14,formalization_pending
+MR-070,B01-R058,Accessibility,C05;C19,formalization_pending
+MR-071,B01-R059,Function,C06,formalization_pending
+MR-072,B01-R060,Function,C03;C06,formalization_pending
+MR-073,B01-R061,Function,C01;C17,formalization_pending
+MR-074,B01-R062,Function,C06,formalization_pending
+MR-075,B01-R063,Function,C06,formalization_pending
+MR-076,B01-R064,Function,C01;C17,formalization_pending
+MR-077,B01-R065,Function,C07,formalization_pending
+MR-078,B01-R066,Decision,C07;C17,formalization_pending
+MR-079,B01-R068,Decision,C17,formalization_pending
+MR-080,B02-R001,Elicitation,C07,formalization_pending
+MR-081,B02-R002,Regional style,C07,formalization_pending
+MR-082,B02-R004,Composition,C06,formalization_pending
+MR-083,B02-R005,Composition,C07,formalization_pending
+MR-084,B02-R006,Function,C06,formalization_pending
+MR-085,B02-R008,Function,C06,formalization_pending
+MR-086,B02-R009,Function,C06,formalization_pending
+MR-087,B02-R012,Decision,C01;C17,formalization_pending
+MR-088,B02-R013,Decision,C01;C17,formalization_pending
+MR-089,B02-R015,Daylight,C11,formalization_pending
+MR-090,B02-R019,Daylight,C01;C17,formalization_pending
+MR-091,B02-R020,Daylight,C11,formalization_pending
+MR-092,B02-R022,Accessibility,C05,formalization_pending
+MR-093,B02-R023,Accessibility,C05,formalization_pending
+MR-094,B02-R024,Accessibility,C05,formalization_pending
+MR-095,B02-R026,Accessibility,C04,formalization_pending
+MR-096,B02-R028,Accessibility,C05,formalization_pending
+MR-097,B02-R029,Accessibility,C05;C14;C19,formalization_pending
+MR-098,B02-R030,Validation,C17,formalization_pending
+MR-099,B02-R031,Regional style,C07,formalization_pending
+MR-100,B02-R032,Regional style,C07,formalization_pending
+MR-101,B03-R001,Composition,C01;C17,formalization_pending
+MR-102,B03-R002,Composition,C01;C17,formalization_pending
+MR-103,B03-R003,Composition,C01;C17,formalization_pending
+MR-104,B03-R004,Composition,C01;C17,formalization_pending
+MR-105,B03-R005,Composition,C01;C17,formalization_pending
+MR-106,B03-R008,Materials,C08;C20,formalization_pending
+MR-107,B03-R012,Palette retrieval,C08,formalization_pending
+MR-108,B03-R014,Palette retrieval,C08,formalization_pending
+MR-109,B04-R003,Context,C09,formalization_pending
+MR-110,B04-R006,Context,C17,formalization_pending
+MR-111,B04-R007,Context,C20,formalization_pending
+MR-112,B04-R008,Context,C20,formalization_pending
+MR-113,B04-R009,Colour science,C09,formalization_pending
+MR-114,B04-R010,Colour science,C09,formalization_pending
+MR-115,B04-R011,Context,C05;C20,formalization_pending
+MR-116,B04-R012,Context,C20,formalization_pending
+MR-117,B04-R013,Context,C05;C20,formalization_pending
+MR-118,B04-R014,Context,C05;C20,formalization_pending
+MR-119,B04-R016,Context,C20,formalization_pending
+MR-120,B04-R018,Context,C20,formalization_pending
+MR-121,B05-R001,Composition,C05,formalization_pending
+MR-122,B05-R002,Composition,C05,formalization_pending
+MR-123,B05-R003,Composition,C01;C17,formalization_pending
+MR-124,B05-R004,Composition,C06,formalization_pending
+MR-125,B05-R005,Composition,C05;C06,formalization_pending
+MR-126,B05-R007,Composition,C06;C07,formalization_pending
+MR-127,B05-R009,Composition,C03;C05;C06,formalization_pending
+MR-128,B05-R018,Elicitation,C07,formalization_pending
+MR-129,B05-R019,Palette retrieval,C08,formalization_pending
+MR-130,B05-R020,Palette retrieval,C08,formalization_pending
+MR-131,B05-R022,Validation,C09;C17,formalization_pending
+MR-132,B05-R024,Composition,C07,formalization_pending
+MR-133,B05-R025,Composition,C07,formalization_pending
+MR-134,B05-R026,Composition,C07,formalization_pending
+MR-135,B05-R027,Composition,C07,formalization_pending
+MR-136,B05-R028,Composition,C07,formalization_pending
+MR-137,B05-R029,Composition,C07,formalization_pending
+MR-138,B05-R030,Composition,C07,formalization_pending
+MR-139,B05-R031,Composition,C07,formalization_pending
+MR-140,B05-R032,Composition,C07,formalization_pending
+MR-141,B05-R033,Composition,C07,formalization_pending
+MR-142,B05-R034,Composition,C03,formalization_pending
+MR-143,B05-R035,Palette retrieval,C07,formalization_pending
+MR-144,B05-R036,Function,C06,formalization_pending
+MR-145,B06-R001,Lighting,C10,formalization_pending
+MR-146,B06-R002,Lighting,C03,formalization_pending
+MR-147,B06-R007,Lighting,C03,formalization_pending
+MR-148,B06-R008,Lighting,C01;C17,formalization_pending
+MR-149,B06-R009,Lighting,C03,formalization_pending
+MR-150,B06-R010,Lighting,C03,formalization_pending
+MR-151,B06-R011,Lighting,C01;C17,formalization_pending
+MR-152,B06-R012,Lighting,C03,formalization_pending
+MR-153,B06-R016,Lighting,C03,formalization_pending
+MR-153,B12-R009,Lighting,C03,formalization_pending
+MR-154,B06-R017,Lighting,C20,formalization_pending
+MR-155,B06-R018,Lighting,C20,formalization_pending
+MR-156,B06-R019,Lighting,C20,formalization_pending
+MR-157,B06-R020,Lighting,C04,formalization_pending
+MR-158,B06-R023,Lighting,C10,formalization_pending
+MR-159,B06-R027,Lighting,C10,formalization_pending
+MR-160,B06-R028,Lighting,C03;C10,formalization_pending
+MR-161,B06-R029,Lighting,C03;C10,formalization_pending
+MR-162,B06-R034,Lighting,C10,formalization_pending
+MR-163,B06-R035,Lighting,C01;C17,formalization_pending
+MR-164,B06-R036,Lighting,C01;C17,formalization_pending
+MR-165,B06-R037,Lighting,C01;C17,formalization_pending
+MR-166,B06-R038,Lighting,C04;C12,formalization_pending
+MR-167,B06-R039,Validation,C17,formalization_pending
+MR-168,B07-R001,Daylight,C11,formalization_pending
+MR-169,B07-R002,Daylight,C11,formalization_pending
+MR-170,B07-R003,Daylight,C11,formalization_pending
+MR-171,B07-R004,Daylight,C04;C11,formalization_pending
+MR-172,B07-R005,Context,C11,formalization_pending
+MR-173,B07-R007,Daylight,C11,formalization_pending
+MR-174,B07-R011,Daylight,C11,formalization_pending
+MR-175,B07-R012,Daylight,C11,formalization_pending
+MR-176,B07-R013,Daylight,C11,formalization_pending
+MR-177,B07-R014,Daylight,C11,formalization_pending
+MR-178,B07-R015,Daylight,C11,formalization_pending
+MR-179,B07-R018,Daylight,C11,formalization_pending
+MR-180,B07-R019,Context,C11,formalization_pending
+MR-181,B07-R024,Daylight,C03;C04,formalization_pending
+MR-182,B08-R003,Validation,C17;C20,formalization_pending
+MR-183,B08-R004,Validation,C17;C20,formalization_pending
+MR-184,B08-R005,Validation,C11;C17;C20,formalization_pending
+MR-185,B08-R006,Validation,C11;C17;C20,formalization_pending
+MR-186,B08-R008,Validation,C17;C20,formalization_pending
+MR-187,B09-R004,Context,C09,formalization_pending
+MR-188,B09-R007,Context,C09,formalization_pending
+MR-189,B09-R009,Context,C09,formalization_pending
+MR-190,B09-R010,Context,C09,formalization_pending
+MR-191,B09-R011,Context,C09,formalization_pending
+MR-192,B09-R012,Context,C09,formalization_pending
+MR-193,B09-R013,Context,C09,formalization_pending
+MR-194,B09-R016,Context,C09,formalization_pending
+MR-195,B09-R018,Colour science,C09,formalization_pending
+MR-196,B09-R021,Colour science,C07,formalization_pending
+MR-197,B09-R022,Colour science,C20,formalization_pending
+MR-198,B09-R024,Colour science,C09,formalization_pending
+MR-199,B09-R025,Colour science,C09;C20,formalization_pending
+MR-200,B09-R026,Colour science,C09;C20,formalization_pending
+MR-201,B09-R028,Colour science,C09,formalization_pending
+MR-202,B10-R006,Colour science,C09,formalization_pending
+MR-203,B10-R009,Materials,C08,formalization_pending
+MR-204,B10-R011,Materials,C20,formalization_pending
+MR-205,B10-R014,Colour science,C09,formalization_pending
+MR-206,B10-R015,Colour science,C09;C20,formalization_pending
+MR-207,B10-R018,Colour science,C07;C09,formalization_pending
+MR-208,B11-R001,Regional style,C07;C08,formalization_pending
+MR-209,B11-R002,Regional style,C08,formalization_pending
+MR-210,B11-R003,Regional style,C08,formalization_pending
+MR-211,B11-R004,Regional style,C08,formalization_pending
+MR-212,B11-R005,Regional style,C08,formalization_pending
+MR-213,B11-R006,Regional style,C08,formalization_pending
+MR-214,B11-R007,Regional style,C08,formalization_pending
+MR-215,B11-R009,Regional style,C08,formalization_pending
+MR-216,B11-R010,Regional style,C08;C16,formalization_pending
+MR-217,B11-R011,Regional style,C07,formalization_pending
+MR-218,B11-R012,Regional style,C08,formalization_pending
+MR-219,B11-R013,Regional style,C08,formalization_pending
+MR-220,B11-R014,Regional style,C11,formalization_pending
+MR-221,B11-R015,Regional style,C08;C20,formalization_pending
+MR-222,B12-R001,Materials,C04;C13,formalization_pending
+MR-223,B12-R002,Materials,C04;C13,formalization_pending
+MR-224,B12-R003,Materials,C04;C13,formalization_pending
+MR-225,B12-R005,Materials,C15,formalization_pending
+MR-226,B12-R006,Materials,C15,formalization_pending
+MR-227,B12-R010,Materials,C13;C16,formalization_pending
+MR-228,B12-R011,Materials,C14;C15,formalization_pending
+MR-229,B12-R014,Safety,C01;C14;C19,formalization_pending
+MR-230,B12-R016,Materials,C14,formalization_pending
+MR-231,B12-R017,Materials,C14,formalization_pending
+MR-232,B12-R018,Materials,C14,formalization_pending
+MR-233,B12-R020,Materials,C14,formalization_pending
+MR-234,B12-R021,Materials,C15,formalization_pending
+MR-235,B12-R022,Materials,C15,formalization_pending
+MR-236,B12-R023,Materials,C14,formalization_pending
+MR-237,B12-R024,Decision,C16,formalization_pending
+MR-238,B12-R025,Materials,C16,formalization_pending
+MR-239,B12-R026,Decision,C08;C16,formalization_pending
+MR-240,B12-R027,Materials,C14,formalization_pending

@@ -1,0 +1,210 @@
+[
+  {
+    "id": "B05-M01",
+    "mood": "Serene",
+    "pdf_pages": "65–66",
+    "candidate_hues": "Blue, blue-green, green, lavender; white accent",
+    "composition": "Light to deep tones; vivid accents sparingly",
+    "proposed_application": "Rest and quiet"
+  },
+  {
+    "id": "B05-M02",
+    "mood": "Earthy",
+    "pdf_pages": "67–68",
+    "candidate_hues": "Forest green, barn red, tan, brown, russet, ochre",
+    "composition": "Predominantly warm; natural material associations",
+    "proposed_application": "Rustic or regional identity"
+  },
+  {
+    "id": "B05-M03",
+    "mood": "Mellow",
+    "pdf_pages": "69–70",
+    "candidate_hues": "Warm-leaning soft colours; some cool tones",
+    "composition": "Light to medium value; avoid strong dark or vivid contrast",
+    "proposed_application": "Gentle comfort"
+  },
+  {
+    "id": "B05-M04",
+    "mood": "Capricious",
+    "pdf_pages": "71–72",
+    "candidate_hues": "Unexpected colour combinations",
+    "composition": "Subtle surprise rather than intense brightness",
+    "proposed_application": "Eclectic character"
+  },
+  {
+    "id": "B05-M05",
+    "mood": "Spiritual",
+    "pdf_pages": "73–74",
+    "candidate_hues": "Purple, blue, dusty mauve, grey, white",
+    "composition": "Muted or deep contemplative accents",
+    "proposed_application": "Meditative atmosphere"
+  },
+  {
+    "id": "B05-M06",
+    "mood": "Romantic",
+    "pdf_pages": "75–76",
+    "candidate_hues": "Pink, lavender",
+    "composition": "Light to medium; gentle contrasts",
+    "proposed_application": "Intimate, soft character"
+  },
+  {
+    "id": "B05-M07",
+    "mood": "Sensual",
+    "pdf_pages": "77–78",
+    "candidate_hues": "Spicy red, hot purple, orange, vivid pink, mustard, black",
+    "composition": "Dark or bright; dramatic",
+    "proposed_application": "Expressive intimate character"
+  },
+  {
+    "id": "B05-M08",
+    "mood": "Powerful",
+    "pdf_pages": "79–80",
+    "candidate_hues": "Black, scarlet, royal blue, purple, yellow, charcoal, deep blue/green",
+    "composition": "High impact and contrast",
+    "proposed_application": "Authority or emphasis"
+  },
+  {
+    "id": "B05-M09",
+    "mood": "Elegant",
+    "pdf_pages": "81–82",
+    "candidate_hues": "Black, grey, taupe, jewel tones, metallic accents",
+    "composition": "Deep colours and restrained neutrals",
+    "proposed_application": "Refined character"
+  },
+  {
+    "id": "B05-M10",
+    "mood": "Robust",
+    "pdf_pages": "83–84",
+    "candidate_hues": "Chocolate, wine reds, plum, berry, vineyard green",
+    "composition": "Rich earthy or food-inspired tones",
+    "proposed_application": "Dining character"
+  },
+  {
+    "id": "B05-M11",
+    "mood": "Delicate",
+    "pdf_pages": "85–86",
+    "candidate_hues": "Pale pastels, tinted whites, light neutrals",
+    "composition": "Low intensity, soft transitions",
+    "proposed_application": "Gentle atmosphere"
+  },
+  {
+    "id": "B05-M12",
+    "mood": "Playful",
+    "pdf_pages": "87–88",
+    "candidate_hues": "Vivid warm and cool hues",
+    "composition": "High intensity and variety",
+    "proposed_application": "Playful activity zones"
+  },
+  {
+    "id": "B05-M13",
+    "mood": "Energetic",
+    "pdf_pages": "89–90",
+    "candidate_hues": "Predominantly vivid warm hues",
+    "composition": "Dark backgrounds add drama; white can lighten mood",
+    "proposed_application": "Active social zones"
+  },
+  {
+    "id": "B05-M14",
+    "mood": "Traditional",
+    "pdf_pages": "91–92",
+    "candidate_hues": "Navy, colonial blue, hunter green, burgundy, cranberry, plum, amber, taupe, mahogany",
+    "composition": "Subdued metallics if desired",
+    "proposed_application": "Historical character, locally verified"
+  },
+  {
+    "id": "B05-M15",
+    "mood": "Classic",
+    "pdf_pages": "93",
+    "candidate_hues": "Mineral neutrals, beige, grey, taupe, black and white",
+    "composition": "Restrained, enduring appearance",
+    "proposed_application": "Timeless interiors"
+  },
+  {
+    "id": "B05-M16",
+    "mood": "Festive",
+    "pdf_pages": "94–95",
+    "candidate_hues": "Varied vivid hues with deeper accents",
+    "composition": "More complex than playful; high variety",
+    "proposed_application": "Short-duration celebration"
+  },
+  {
+    "id": "B05-M17",
+    "mood": "Fanciful",
+    "pdf_pages": "96–97",
+    "candidate_hues": "Lively hues, cream and off-white",
+    "composition": "Less intense than other bright palettes",
+    "proposed_application": "Whimsical character"
+  },
+  {
+    "id": "B05-M18",
+    "mood": "Cool",
+    "pdf_pages": "98–99",
+    "candidate_hues": "Cool clear colours, seafoam greens, crisp white",
+    "composition": "Fresh, clear; slight warmth possible",
+    "proposed_application": "Refreshing impression"
+  },
+  {
+    "id": "B05-M19",
+    "mood": "Warm",
+    "pdf_pages": "100–101",
+    "candidate_hues": "Cream whites, golden undertones, warm hues",
+    "composition": "Gentle and inviting",
+    "proposed_application": "Warm hospitality"
+  },
+  {
+    "id": "B05-M20",
+    "mood": "Luscious/Sweet",
+    "pdf_pages": "102–103",
+    "candidate_hues": "Fruit and confectionery associations, pink, peach, cream, chocolate",
+    "composition": "Food-inspired colour cues",
+    "proposed_application": "Cafe or confectionery identity"
+  },
+  {
+    "id": "B05-M21",
+    "mood": "Spicy/Tangy",
+    "pdf_pages": "104–105",
+    "candidate_hues": "Curried yellow, orange, chili red, lively green, citrus tones",
+    "composition": "Vivid warm palette with optional cool accents",
+    "proposed_application": "Food-themed venue"
+  },
+  {
+    "id": "B05-M22",
+    "mood": "Unique 1",
+    "pdf_pages": "106–107",
+    "candidate_hues": "Unusual combinations",
+    "composition": "Subtle to striking surprise; subjective",
+    "proposed_application": "Experimental design"
+  },
+  {
+    "id": "B05-M23",
+    "mood": "Unique 2",
+    "pdf_pages": "108–109",
+    "candidate_hues": "Catalogue examples of unusual combinations",
+    "composition": "Review visually; no fixed recipe extracted",
+    "proposed_application": "Experimental design"
+  },
+  {
+    "id": "B05-M24",
+    "mood": "Unique 3",
+    "pdf_pages": "110–111",
+    "candidate_hues": "Catalogue examples of unusual combinations",
+    "composition": "Review visually; no fixed recipe extracted",
+    "proposed_application": "Experimental design"
+  },
+  {
+    "id": "B05-M25",
+    "mood": "Unique 4",
+    "pdf_pages": "112–113",
+    "candidate_hues": "Catalogue examples of unusual combinations",
+    "composition": "Review visually; no fixed recipe extracted",
+    "proposed_application": "Experimental design"
+  },
+  {
+    "id": "B05-M26",
+    "mood": "Naturals",
+    "pdf_pages": "114–115",
+    "candidate_hues": "Vegetal green and environmental neutrals",
+    "composition": "Restrained, authentic impression",
+    "proposed_application": "Natural-material context"
+  }
+]

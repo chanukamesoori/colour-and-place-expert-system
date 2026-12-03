@@ -1,0 +1,83 @@
+﻿module,id,type,allowed_or_unit,required,unknown_policy,note
+Consultation,room_type,enum,"living_room, bedroom, kitchen, dining_room, bathroom, office, classroom, restaurant, other",core,ask if rule depends on value; otherwise leave unknown,
+Consultation,activity,list,"reading, resting, cooking, computer_work, dining, socializing, other",core,ask if rule depends on value; otherwise leave unknown,
+Consultation,occupancy_duration,enum,"short, intermittent, prolonged, unknown",core,ask if rule depends on value; otherwise leave unknown,
+Consultation,occupant_needs,list,"self-reported visual, accessibility and functional needs; none_reported or unknown",core,ask if rule depends on value; otherwise leave unknown,
+Consultation,preferred_colours,list,colour references,optional,ask if rule depends on value; otherwise leave unknown,
+Consultation,excluded_colours,list,colour references,core,ask if rule depends on value; otherwise leave unknown,
+Consultation,priority,enum per requirement,"essential, valuable, optional",core,ask if rule depends on value; otherwise leave unknown,
+Consultation,theme,enum,"minimalist, contemporary, tropical_natural, tropical_courtyard, tropical_expressive, rustic, luxury, other, unknown",core,ask if rule depends on value; otherwise leave unknown,
+Consultation,desired_moods,list,B05 mood IDs or custom descriptors,core,ask if rule depends on value; otherwise leave unknown,
+Consultation,atmosphere_axes,map,-3 to +3 per named bipolar axis; existing and target separate,optional,ask if rule depends on value; otherwise leave unknown,
+Consultation,budget,number/enum,"LKR or low, medium, high; qualitative scope only",optional,ask if rule depends on value; otherwise leave unknown,No sourced price database.
+Consultation,changeable_surfaces,list,surface IDs,core,ask if rule depends on value; otherwise leave unknown,
+Geometry,room_length_m,number,"m, >0",conditional,ask if rule depends on value; otherwise leave unknown,
+Geometry,room_width_m,number,"m, >0",conditional,ask if rule depends on value; otherwise leave unknown,
+Geometry,ceiling_height_m,number,"m, >0",conditional,ask if rule depends on value; otherwise leave unknown,
+Geometry,shape,enum,"rectangular, square, irregular, other, unknown",core,ask if rule depends on value; otherwise leave unknown,
+Geometry,spatial_goal,list,"wider, narrower, higher, lower, deeper, shorter, grounded, none",core,ask if rule depends on value; otherwise leave unknown,
+Geometry,surface_role,enum,"side_wall, end_wall, ceiling, floor, furniture, trim, accent, other",core,ask if rule depends on value; otherwise leave unknown,
+Geometry,surface_area_m2,number,"m², >0",conditional,ask if rule depends on value; otherwise leave unknown,
+Geometry,adjacent_surface_ids,list,surface IDs,conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,daylight_level,enum,"low, moderate, high, unknown; self-report or measured",core,ask if rule depends on value; otherwise leave unknown,
+Daylight,window_orientation,enum,"N, NE, E, SE, S, SW, W, NW, multiple, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,window_arrangement,enum,"single_sided, bilateral, skylight, courtyard, other, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,window_head_height_m,number,"m, >0",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,room_depth_m,number,"m, >0; perpendicular to window",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,latitude_deg,number,"degrees, -90 to 90",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,occupancy_periods,list,"morning, afternoon, evening, night",core,ask if rule depends on value; otherwise leave unknown,
+Daylight,shading,enum,"none, fixed, adjustable, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,direct_sun,enum,"yes, no, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,external_obstruction,enum,"none, partial, substantial, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,external_reflector,list,"vegetation, wall, ground, water, other",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,glazing,enum,"clear, tinted, coated, other, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,indoor_lux,number,"lux, >=0; record scene and measurement context",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,outdoor_lux,number,"lux, >0; simultaneous unobstructed diffuse sky",conditional,ask if rule depends on value; otherwise leave unknown,
+Daylight,daylight_distribution,enum,"balanced, uneven, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Lighting,lighting_scene,enum,"day, evening, task, other",core,ask if rule depends on value; otherwise leave unknown,
+Lighting,cct_k,number,"K, positive; source-specific",conditional,ask if rule depends on value; otherwise leave unknown,
+Lighting,cri_ra,number,"Ra, <=100; measured or manufacturer reported",conditional,ask if rule depends on value; otherwise leave unknown,
+Lighting,spd,array,wavelength and relative/absolute power pairs,conditional,ask if rule depends on value; otherwise leave unknown,
+Lighting,task_lux,number,"lux, >=0",conditional,ask if rule depends on value; otherwise leave unknown,
+Lighting,surface_luminance_cd_m2,number,"cd/m², >=0",conditional,ask if rule depends on value; otherwise leave unknown,
+Lighting,glare,enum,"none_reported, direct, reflected, both, unknown",core,ask if rule depends on value; otherwise leave unknown,
+Lighting,distribution,enum,"ambient, focal, direct, indirect, diffuse, mixed, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,fixed_material,object,"material ID, retained boolean, surface ID, actual sample reference",core,ask if rule depends on value; otherwise leave unknown,
+Materials,colour_hex,string,#RRGGBB; digital representation only,conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,physical_lab,object,"L*, a*, b*, reference white, observer, geometry, provenance",conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,measured_lrv,number,0–100%; reported measurement and provenance,conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,gloss,enum,"matte, satin, semi_gloss, glossy, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,texture,enum,"smooth, fine, rough, patterned, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,translucency,enum,"opaque, translucent, transparent, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,spectral_reflectance,array,"wavelength nm, reflectance fraction, measurement geometry",conditional,ask if rule depends on value; otherwise leave unknown,
+Materials,pattern_scale,enum,"fine, medium, large, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Context,viewing_distance_m,number,"m, >0",conditional,ask if rule depends on value; otherwise leave unknown,
+Context,critical_boundary,boolean,"true, false, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Context,colour_match_required,boolean,"true, false, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Validation,measurement_provenance,enum,"self_report, photograph, scan, manufacturer, instrument, unknown",conditional,ask if rule depends on value; otherwise leave unknown,
+Validation,sample_review,enum,"pending, accepted, rejected, unknown",core,ask if rule depends on value; otherwise leave unknown,
+Validation,expert_review,enum,"pending, accepted, rejected",core,ask if rule depends on value; otherwise leave unknown,
+Validation,acceptance_tolerance,object,application-specific metric and threshold; never invented,conditional,ask if rule depends on value; otherwise leave unknown,
+Regional style,courtyard_visible,boolean,"true, false, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,pool_visible,boolean,"true, false, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,verandah_shading,enum,"none, partial, substantial, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,exposed_roof_structure,boolean,"true, false, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,local_craft_priority,enum,"essential, valuable, optional, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,indoor_outdoor_continuity,enum,"desired, not desired, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,accent_identity,string,desired localized identity or unknown,conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Regional style,source_evidence_type,enum,"text, monochrome photograph, colour photograph, measured, unknown",conditional,ask if rule depends on value; otherwise leave unknown,B11 precedent-derived field
+Materials,substrate,enum,"plaster, gypsum_board, wood, masonry, concrete, metal, other, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,substrate_condition,enum,"sound, uneven, degraded, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,traffic_level,enum,"low, moderate, high, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,moisture_exposure,enum,"dry, humid, splash, wet, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,cleaning_frequency,enum,"low, moderate, frequent, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,finish_washability,enum,"verified_suitable, unsuitable, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,finish_wear_suitability,enum,"verified_suitable, unsuitable, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,slip_suitability,enum,"verified_suitable, unsuitable, unknown, not_applicable",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,finish_emissions_status,enum,"documented, concern, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,local_safety_status,enum,"verified_suitable, unsuitable, unknown, not_applicable",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,lightfastness_status,enum,"verified_suitable, unsuitable, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,coating_colour_stability,enum,"stable_for_use, ambering_or_yellowing_risk, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,acoustic_requirement,enum,"essential, desirable, none, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,life_cycle_cost,number,"LKR; documented estimate, unknown if missing",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate
+Materials,reuse_feasibility,enum,"feasible, infeasible, unknown",conditional,ask when relevant; do not assume suitability,B12 proposed field; assess per surface/product where appropriate

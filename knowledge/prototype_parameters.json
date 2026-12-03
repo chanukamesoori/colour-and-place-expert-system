@@ -1,0 +1,33 @@
+{
+  "version": "1.1",
+  "status": "proposed engineering heuristics, not standards",
+  "parameters": {
+    "light-base-min": 65,
+    "quiet-chroma-max": 35,
+    "relationship-neutral-max": 8,
+    "monochromatic-angle-max": 30,
+    "analogous-angle-max": 60,
+    "opposing-angle-min": 150,
+    "relationship-boundary-band": 3,
+    "tone-bright-min": 65,
+    "tone-dark-max": 40,
+    "tone-pale-min": 70,
+    "tone-deep-max": 45,
+    "tone-chroma-split": 25,
+    "tone-boundary-band": 3
+  },
+  "other_predicates": "Hue sectors, mood lightness/chroma and accent differences are explicit in clips/evaluation.clp and clips/colour_context.clp. Digital L* is not measured LRV.",
+  "hue_sectors": {
+    "reference": "CIELAB hue degrees under assumed sRGB D65/2\u00b0",
+    "neutral_chroma_max": 8,
+    "red": "350\u2013360 or 0\u201350",
+    "orange": "50\u201385",
+    "yellow": "85\u2013115",
+    "green": "115\u2013195",
+    "blue": "195\u2013315",
+    "purple": "315\u2013350",
+    "boundary_uncertainty_degrees": 3,
+    "status": "Proposed digital vocabulary; user must confirm category against the swatch. Near-boundary exclusions are unknown, not passes."
+  },
+  "completion_interpretation": "New hue-angle and tone cutoffs are authored prototype comparison parameters, not book thresholds, validated harmony metrics, physical LRV or emotion predictions. Only explicit soft user goals activate them; threshold boundaries remain unknown. Grounded balance uses only relative digital L* ordering."
+}
