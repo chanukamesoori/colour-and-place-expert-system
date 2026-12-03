@@ -1,3 +1,7 @@
+# Current limitations
+
+The current upgrade limitations are in [REMAINING_LIMITATIONS.md](REMAINING_LIMITATIONS.md). The historical implementation notes below are retained for context and do not describe current counts or repaired defects.
+
 # Scope and limitations
 
 This is a tested engineering prototype, not a professionally validated interior design or safety system.

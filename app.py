@@ -4,12 +4,16 @@ import streamlit as st
 from app.consultation import Consultation
 from app.views import CSS
 from app import ui_pages
+from app.evidence import bundle_hashes
 
 st.set_page_config(page_title='Colour & Place · Interior design studio',page_icon='◈',layout='wide',initial_sidebar_state='auto')
 st.markdown(CSS,unsafe_allow_html=True)
 if 'consultation' not in st.session_state:st.session_state.consultation=Consultation()
 session=st.session_state.consultation
-if not hasattr(session,'reviews'):session.reviews=[]
+if not hasattr(session,'review_history'):
+    session=Consultation.restore(dict(schema_version='1.1',consultation_id=session.identifier,answers=session.export(),reviews=session.__dict__.get('reviews',[])))
+    st.session_state.consultation=session
+if not hasattr(session,'material_evidence_history'):session.material_evidence_history=[]
 if 'page' not in st.session_state:st.session_state.page='Dashboard'
 if 'answer_epoch' not in st.session_state:st.session_state.answer_epoch=0
 if 'result_cache' not in st.session_state:st.session_state.result_cache={}
@@ -26,7 +30,7 @@ def reset():
 def start():reset();navigate('Room Analysis')
 
 def result(full=True):
-    signature=json.dumps(session.snapshot(),sort_keys=True)
+    signature=json.dumps([session.snapshot(),bundle_hashes()],sort_keys=True)
     mode='full' if full else 'questions'
     cached=st.session_state.result_cache.get(mode)
     if not cached or cached[0]!=signature:

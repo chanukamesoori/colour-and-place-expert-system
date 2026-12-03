@@ -49,8 +49,8 @@ grounded-room,geometry,MR-049,B01-R023,73,advisory,tests/test_rules.py::test_rul
 reflected-glare,lighting,MR-013,B01-R031,46–47,advisory,tests/test_rules.py::test_rule_witness
 reflected-glare,lighting,MR-013,B06-R021,53,advisory,tests/test_rules.py::test_rule_witness
 rendering-independent,lighting,MR-010,B01-R028,43–44,advisory,tests/test_rules.py::test_rule_witness
-metamerism-review,lighting,MR-028,B06-R026,61,advisory,tests/test_rules.py::test_rule_witness
 metamerism-review,lighting,MR-028,B09-R020,304–305,advisory,tests/test_rules.py::test_rule_witness
+metamerism-review,lighting,MR-028,B06-R026,61,advisory,tests/test_rules.py::test_rule_witness
 two-scenes,lighting,MR-023,B07-R027,p. 240; design adaptation,advisory,tests/test_rules.py::test_rule_witness
 east-west-inquiry,daylight,MR-169,B07-R002,"Sun path depends on location and time; pp. 78–80,100",advisory,tests/test_rules.py::test_rule_witness
 local-sun,daylight,MR-173,B07-R007,"Regional solar geometry matters; pp. 23–24,78–80; local adaptation",advisory,tests/test_rules.py::test_rule_witness
@@ -92,8 +92,8 @@ screen-limit,validation,MR-205,B10-R014,"8.2–8.5, 16.2",advisory,tests/test_kn
 sample-context,validation,MR-011,B03-R015,22–24; scan limitation,advisory,tests/test_rules.py::test_rule_witness
 large-samples,validation,MR-018,B03-R011,23–24,advisory,tests/test_rules.py::test_rule_witness
 surface-proportions,validation,MR-006,B03-R013,23–24,advisory,tests/test_rules.py::test_rule_witness
-difference-not-harmony,validation,MR-195,B09-R018,80–82; implementation distinction,advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
 difference-not-harmony,validation,MR-030,B10-R003,2.17–2.19,advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
+difference-not-harmony,validation,MR-195,B09-R018,80–82; implementation distinction,advisory,tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses; tests/test_rules.py::test_rule_witness
 explicit-uncertainty,validation,MR-003,B01-R067,77–81,advisory,tests/test_rules.py::test_rule_witness
 validated-daylight-factor,daylight,MR-175,B07-R012,DF = 100 Ei/Eo; p. 148,domain,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
 unvalidated-light-ratio,daylight,MR-176,B07-R013,"Measurement context; pp. 143,148; implementation safeguard",domain,tests/test_acceptance.py; tests/test_engine.py; tests/test_production_coverage.py
@@ -133,9 +133,40 @@ diffuse-wall-imperfections,lighting,MR-155,B06-R018,46,advisory,tests/test_knowl
 visual-detail-review,accessibility,MR-014,B02-R021,336–339,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 visual-detail-review,accessibility,MR-090,B02-R019,312–313,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 adaptation-transition-review,accessibility,MR-015,B02-R027,"339, 342",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
-adaptation-transition-review,accessibility,MR-015,B06-R003,"12, 19–21",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 adaptation-transition-review,accessibility,MR-015,B09-R014,"134–135, 146–165",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+adaptation-transition-review,accessibility,MR-015,B06-R003,"12, 19–21",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 controls-visibility-review,accessibility,MR-096,B02-R028,342,advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 washable-wall-glare-tradeoff,materials,MR-013,B12-R004,"Ch 11, PDF p. 297, Table 11.1; B06/B08 for glare context",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 washable-wall-glare-tradeoff,materials,MR-227,B12-R010,"Ch 1, PDF pp. 15–16, 27–28",advisory,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
 floor-wear-check,evaluation,MR-227,B12-R010,"Ch 1, PDF pp. 15–16, 27–28",evaluation,tests/test_knowledge_completion.py::test_every_new_production_fires; tests/test_knowledge_completion.py
+observe-limited-daylight,design_reasoning,MR-026,B11-R008,9–15,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-brightness-support,design_reasoning,MR-026,B11-R008,9–15,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-brightness-support,design_reasoning,MR-026,B12-R008,"Ch 14, PDF p. 416",derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+select-light-surface-strategy,design_reasoning,MR-026,B06-R014,43–45,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-task-restraint,design_reasoning,MR-034,B06-R005,22–23,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+select-restrained-base,design_reasoning,MR-034,B06-R005,22–23,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+evaluate-task-field,design_reasoning,MR-034,B06-R005,22–23,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py
+task-mood-tradeoff,design_reasoning,MR-088,B02-R013,220–221,advisory,tests/test_upgrade.py; tests/test_production_coverage.py
+observe-retained-surface,design_reasoning,MR-110,B04-R006,9–10,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+select-material-adjacency-review,design_reasoning,MR-019,B04-R005,9–10,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+select-material-adjacency-review,design_reasoning,MR-017,B03-R007,22–23,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+material-review-action,design_reasoning,MR-019,B04-R005,9–10,advisory,tests/test_upgrade.py; tests/test_production_coverage.py
+material-review-action,design_reasoning,MR-017,B03-R007,22–23,advisory,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-spatial-direction,design_reasoning,MR-009,B05-R012,17,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-spatial-direction,design_reasoning,MR-047,B01-R019,67–68,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-spatial-direction,design_reasoning,MR-048,B01-R020,67–68,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+evaluate-spatial-direction,design_reasoning,MR-009,B05-R012,17,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py
+evaluate-spatial-direction,design_reasoning,MR-047,B01-R019,67–68,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py
+evaluate-spatial-direction,design_reasoning,MR-048,B01-R020,67–68,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py
+calm-accent-strategy,design_reasoning,MR-125,B05-R005,13,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+evaluate-calm-complement,design_reasoning,MR-125,B05-R005,13,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py
+mood-priority-unresolved,design_reasoning,MR-087,B02-R012,220–221,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py
+rendering-data-action,design_reasoning,MR-010,B01-R028,43–44,advisory,tests/test_upgrade.py; tests/test_production_coverage.py
+exterior-context-review,design_reasoning,MR-172,B07-R005,Natural surfaces alter reflected spectrum; pp. 235–236,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+exterior-review-action,design_reasoning,MR-172,B07-R005,Natural surfaces alter reflected spectrum; pp. 235–236,advisory,tests/test_upgrade.py; tests/test_production_coverage.py
+essential-spatial-requirement,integrity,MR-087,B02-R012,220–221,control,tests/test_upgrade.py; tests/test_production_coverage.py
+ask-retained_scope,elicitation,MR-110,B04-R006,9–10,elicitation,tests/test_upgrade.py; tests/test_production_coverage.py
+ask-opposing-goal-revision,elicitation,MR-088,B02-R013,220–221,elicitation,tests/test_upgrade.py; tests/test_production_coverage.py
+derive-accent-allocation,design_reasoning,MR-004,B05-R017,62,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+select-accent-allocation,design_reasoning,MR-006,B03-R013,23–24,derivation,tests/test_upgrade.py; tests/test_production_coverage.py
+evaluate-accent-allocation,design_reasoning,MR-004,B05-R017,62,evaluation,tests/test_upgrade.py; tests/test_production_coverage.py

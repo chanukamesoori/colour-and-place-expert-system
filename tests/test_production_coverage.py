@@ -28,6 +28,9 @@ def test_all_productions_execute(candidates):
     from .completion_cases import WITNESSES
     for values,_,_,_ in WITNESSES.values():
         fired.update(run({'room_type':'living_room','theme':'contemporary',**values},candidates=candidates)['fired_rules'])
+    from .test_upgrade import UPGRADE_SCENARIOS,integrity_firings
+    fired.update(integrity_firings())
+    for values in UPGRADE_SCENARIOS:fired.update(run(values,candidates=candidates)['fired_rules'])
     compiled=set(read('executable_rule_map.json'))
     (ROOT/'artifacts/production-coverage.json').write_text(json.dumps({'compiled':len(compiled),'fired':len(fired),'missing':sorted(compiled-fired),'fired_rules':sorted(fired)},indent=2)+'\n')
     assert fired==compiled,sorted(compiled-fired)

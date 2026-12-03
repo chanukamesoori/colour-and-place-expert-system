@@ -25,7 +25,14 @@
       "ask-composition_priority",
       "ask-floor_wear_suitability",
       "visual-needs-check",
-      "floor-wear-check"
+      "floor-wear-check",
+      "require-retained-anchor",
+      "evaluate-retained-anchor",
+      "essential-spatial-requirement",
+      "mandatory-requirement-gap",
+      "normalize-criterion-priority",
+      "merge-duplicate-criterion",
+      "ask-opposing-goal-revision"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -37,7 +44,8 @@
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
       "tests/test_rules.py::test_rule_witness",
-      "tests/test_ui_contract.py"
+      "tests/test_ui_contract.py",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -55,7 +63,11 @@
       "spatial-priority-missing",
       "ceiling-higher-fit",
       "ceiling-lower-fit",
-      "grounded-balance-fit"
+      "grounded-balance-fit",
+      "derive-spatial-direction",
+      "evaluate-spatial-direction",
+      "essential-spatial-requirement",
+      "ask-opposing-goal-revision"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -66,7 +78,8 @@
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -82,7 +95,11 @@
       "furniture-daylight-path",
       "fixed-task-lighting",
       "flexible-task-lighting",
-      "spatial-perimeter-lighting"
+      "spatial-perimeter-lighting",
+      "observe-limited-daylight",
+      "derive-brightness-support",
+      "select-light-surface-strategy",
+      "ceiling-light-support"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -93,7 +110,8 @@
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -156,7 +174,15 @@
       "mood-quiet",
       "mood-energy",
       "colour-relationship-fit",
-      "calm-complementary-allocation"
+      "calm-complementary-allocation",
+      "derive-task-restraint",
+      "select-restrained-base",
+      "evaluate-task-field",
+      "task-mood-tradeoff",
+      "calm-accent-strategy",
+      "evaluate-calm-complement",
+      "derive-accent-allocation",
+      "evaluate-accent-allocation"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -167,7 +193,8 @@
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -200,7 +227,9 @@
       "calm-complementary-allocation",
       "ask-colour_relationship",
       "ask-composition_priority",
-      "ask-visual_difficulty"
+      "ask-visual_difficulty",
+      "task-mood-tradeoff",
+      "mood-priority-unresolved"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -213,7 +242,8 @@
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
       "tests/test_rules.py::test_rule_witness",
-      "tests/test_ui_contract.py"
+      "tests/test_ui_contract.py",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -228,7 +258,16 @@
       "exclusion-check",
       "colour-relationship-fit",
       "grounded-balance-fit",
-      "furniture-daylight-path"
+      "furniture-daylight-path",
+      "observe-retained-surface",
+      "require-retained-anchor",
+      "evaluate-retained-anchor",
+      "select-material-adjacency-review",
+      "material-review-action",
+      "ask-retained_scope",
+      "derive-accent-allocation",
+      "select-accent-allocation",
+      "evaluate-accent-allocation"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -238,7 +277,8 @@
       "tests/test_knowledge_completion.py",
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -254,7 +294,12 @@
       "classify-blue",
       "classify-purple",
       "classify-ambiguous",
-      "colour-relationship-fit"
+      "colour-relationship-fit",
+      "ceiling-light-support",
+      "evaluate-task-field",
+      "evaluate-spatial-direction",
+      "calm-accent-strategy",
+      "evaluate-calm-complement"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -266,7 +311,8 @@
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -274,12 +320,15 @@
     "rules": [
       "rendering-independent",
       "metamerism-review",
-      "two-scenes"
+      "two-scenes",
+      "rendering-data-action"
     ],
     "mode": "executable_inquiry_or_advisory",
     "status": "scoped prototype implementation; not all source-family branches",
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -302,7 +351,13 @@
       "exterior-obstruction-review",
       "bright-exterior-reflection",
       "courtyard-light-path",
-      "exterior-colour-cast"
+      "exterior-colour-cast",
+      "observe-limited-daylight",
+      "shading-review-context",
+      "sun-review-strategy",
+      "sun-review-action",
+      "exterior-context-review",
+      "exterior-review-action"
     ],
     "mode": "executable_inquiry_or_advisory",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -312,7 +367,8 @@
       "tests/test_knowledge_completion.py",
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -509,7 +565,16 @@
       "visual-needs-check",
       "floor-wear-check",
       "missing-visual_review",
-      "missing-floor_wear_suitability"
+      "missing-floor_wear_suitability",
+      "mood-priority-unresolved",
+      "invalidate-assurance",
+      "essential-spatial-requirement",
+      "mandatory-requirement-gap",
+      "merge-duplicate-criterion",
+      "unresolved-criterion",
+      "zero-fit-disclosure",
+      "tied-choice-disclosure",
+      "ask-retained_scope"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -521,7 +586,8 @@
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
       "tests/test_production_coverage.py",
       "tests/test_rules.py::test_rule_witness",
-      "tests/test_ui_contract.py"
+      "tests/test_ui_contract.py",
+      "tests/test_upgrade.py"
     ]
   },
   {
@@ -572,7 +638,13 @@
       "ask-exterior_reflection",
       "exterior-colour-cast",
       "diffuse-wall-imperfections",
-      "adaptation-transition-review"
+      "adaptation-transition-review",
+      "select-material-adjacency-review",
+      "material-review-action",
+      "sun-review-strategy",
+      "sun-review-action",
+      "exterior-context-review",
+      "exterior-review-action"
     ],
     "mode": "executable_guard_or_evaluation",
     "status": "scoped prototype implementation; not all source-family branches",
@@ -582,7 +654,8 @@
       "tests/test_knowledge_completion.py",
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_production_coverage.py",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ]
   }
 ]

@@ -16,7 +16,7 @@ def swatches(colors):
         items.append(f'<details class="colour-chip"><summary aria-label="Inspect {name} {color}"><span class="pigment" style="background:{color}"></span><span class="chip-label"><b>{name}</b><br>{color}</span></summary><div class="chip-detail">sRGB: {rgb}<br>Digital reference only.</div></details>')
     return '<div class="palette-strip">'+''.join(items)+'</div>'
 
-def room_svg(colors, label='Room concept', room_type='living_room', selected_surface=None, instance=''):
+def room_svg(colors, label='Room concept', room_type='living_room', selected_surface=None, instance='', accent_wall=False):
     """Five schematic templates; changing template never changes consultation facts."""
     if room_type not in ROOM_TYPES:raise ValueError('Unsupported visual room template')
     c={k:validate_hex(colors[k]) for k in ('wall','ceiling','floor','accent')}
@@ -50,7 +50,7 @@ def room_svg(colors, label='Room concept', room_type='living_room', selected_sur
 {surface('ceiling','ceiling','M42 38H758L590 134H210Z')}
 {surface('left-wall','wall','M42 38L210 134V331L42 434Z')}
 {surface('right-wall','wall','M758 38L590 134V331L758 434Z')}
-{surface('back-wall','wall','M210 134H590V331H210Z')}
+{surface('back-wall','accent' if accent_wall else 'wall','M210 134H590V331H210Z')}
 {surface('floor','floor','M42 434L210 331H590L758 434Z')}
 <path d="M210 134L42 38V434L210 331Z" fill="#233b2f" opacity=".035"/>
 <g id="window" stroke="#617b70" stroke-width="1.5"><path d="M78 151L174 190V290L78 307Z" fill="#d7e5de"/><path d="M88 293L112 257L133 278L164 240V288Z" fill="#94aa87" stroke="none"/><path d="M126 172V298M78 232L174 239"/><path d="M72 145L180 187" stroke="#eee9dc" stroke-width="6"/></g>

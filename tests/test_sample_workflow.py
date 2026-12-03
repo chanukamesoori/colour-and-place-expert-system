@@ -39,7 +39,10 @@ def test_brief_revision_invalidates_reviews(action):
     s=session();s.record_review('GEN-001','day','satisfied',REF)
     if action=='answer':s.answer('daylight_level','low')
     else:getattr(s,action)()
-    assert s.reviews==[]
+    if action=='back':
+        assert len(s.reviews)==1  # Removing an unrelated theme preserves the sample.
+    else:assert s.reviews==[]
+    if action!='reset':assert len(s.review_history)==1
 
 def test_snapshot_restores_reviews_and_identifier():
     s=session();s.record_review('GEN-001','evening','satisfied',REF)

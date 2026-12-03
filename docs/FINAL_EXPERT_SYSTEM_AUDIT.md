@@ -1,26 +1,39 @@
-# Final expert-system audit — 3 December 2026
+# Final Expert System audit — 3 December 2026
 
-The current prototype demonstrates native forward-chaining inference, adaptive questioning, separate agenda and design-conflict resolution, alternatives, incomplete-information handling and traceable explanations. It now compiles and exercises **182 application productions**. Its domain coverage is partial and its design advice has not received professional validation.
+Colour & Place now has repaired evidence/assurance contracts, explicit multi-step native reasoning, a broader bounded proposal space, more meaningful ranking and refreshed offline visual evidence. The complete suite passes **278 tests**, including the original 34 acceptance scenarios. All **219 application productions** execute in native witness tests; six illustrative seed rules are isolated.
 
-This assessment uses the supplied [lecture PDF](lecturer_slides.pdf), the original [requirement matrix](LECTURER_REQUIREMENTS.md), actual CLIPS execution, [test evidence](TEST_REPORT.md), and the [implementation comparisons](KNOWLEDGE_IMPLEMENTATION_REPORT.md). Page numbers are 1-based PDF pages. It supersedes implementation counts and outstanding debugger items in the historical 2 December audit; the lecture itself is unchanged.
+## Delivered behavior
 
-| Characteristic | Lecture basis | Current implementation and executed evidence | Assessment and limits |
-|---|---|---|---|
-| Knowledge representation | pp. 55–58, 75, 84, 90–91 | Typed `input`, `swatch`, `criterion`, question, advice, support and selection facts; explicit authored productions; `test_rule_map`, `test_fact_contract_identifiers`, `test_every_new_production_fires` | Demonstrated. Original prose is evidence, not executable string matching. 240 families are individually classified; 160 remain unimplemented. |
-| Inference engine | pp. 60, 75–76, 85–86 | Native clipspy/CLIPS `env.run()`, six phased runs, rule watch output, actual agenda snapshots; `test_all_productions_execute` records 182/182 firing witnesses | Demonstrated. Python validates/imports/calculates/orchestrates/presents; CLIPS makes eligibility, inquiry and ranking decisions. |
-| Domain versus problem-solving knowledge | pp. 56, 60 | Domain modules produce criteria/advice; `elicitation.clp`, `ranking.clp`, `explanations.clp` implement inquiry, selection and assurance | Demonstrated. No new framework, learning model, generated source-string rules or hidden Python ranking was introduced. |
-| Dynamic questioning | pp. 61, 70, 78 | Ten new contextual question productions reuse the existing interview; `test_new_questions_respect_unknown_and_skip`, `test_new_inputs_work_in_existing_application` | Demonstrated. Reported visual difficulty triggers review; low daylight triggers obstruction/window questions. Explicit unknown/skip is accepted without repeated questioning. Optional fields need not all be answered. |
-| Conflict-set formation | pp. 68–70, 76 | Native `env.activations()`, salience and complete optional activation event logs; original T28 and trace parity tests | Demonstrated. Default phase-entry display retains the first 100 activations and full count. Detailed capture is opt-in, not fabricated animation. |
-| Agenda conflict resolution | pp. 68–70, 76 | CLIPS depth strategy and declared salience; native ordering tests and live event export | Demonstrated. Scheduling priority is not assurance, evidence quality or preference weight. |
-| Conflicting design goals | pp. 61–62, 68–70 | C01–C20; hard rejection before lexicographic valuable/optional ranking; `test_tonal_priority_changes_rank_without_overriding_safety`, grounded/retained conflict and duplicate-criterion tests | Demonstrated within adopted policies. Calm complements retain alternatives and receive guidance without an extra vote. Policies themselves require domain review. |
-| Incomplete information | pp. 61, 69–70 | Explicit unknown/skipped/not-applicable states; unknown evidence remains provisional; all new rule witnesses include a missing-trigger counterexample | Demonstrated. Unknown priority adds no satisfied preference; unknown hue and threshold bands remain unresolved. Not-applicable cannot waive a mandatory check. |
-| Alternatives | pp. 55, 61–62, 86 | CLIPS selects up to three distinct parent palettes/signatures from the full pool; T20/T21/T30, full-catalogue test and 15 recorded comparisons | Demonstrated. Three alternatives where feasible; none when every current specification fails. Candidate product assemblies are not separately modelled. |
-| Uncertainty | pp. 62, 69, 85–86, 92 | Criterion status, provisional eligibility, ordinal assurance and evidence coverage; `test_new_evidence_gates_and_validation` | Qualified. Coverage is completeness, not probability. No calibrated certainty factors or numerical probability; lecturer acceptance of the ordinal format remains unconfirmed. |
-| Heuristic reasoning | pp. 62, 84 | Relative grounded balance; explicit tone/hue tendencies in CLIPS; versioned `prototype_parameters.json`; boundary, neutral and hue-wrap tests | Demonstrated as engineering heuristics. Book citations do not validate numerical cutoffs. No guaranteed mood, harmony or physical lighting prediction. |
-| Explainability | pp. 62, 69–70, 78, 86 | Actual criteria/reasons, source/policy/engineering IDs, why/why-not, native fact versions, 188 rule flowcharts; traceability and visualization tests | Demonstrated. Static dependencies are potential template interactions. Observed edges record positive fact-version support, not complete causal proof. Policy-only safeguards have no invented source citation. |
-| Local Sri Lankan relevance | p. 74 | Courtyard/exterior colour casts, actual obstructions and sun inquiry, retained timber/terracotta, humid-timber assembly review; original T11/T18 and recorded courtyard/timber comparisons | Demonstrated as local context. No universal regional taste, fabricated local material approvals, current code determination or professional sign-off. |
-| User interface and application integration | pp. 75, 78 | Existing Streamlit/CLI workflows, optional editor, evidence-reference forms, save/revise/recompute, conceptual SVGs; AppTest plus actual Chromium visualizer checks | Demonstrated. Offline runtime; seven updated screenshots and tested 390px layout. This is not comprehensive accessibility certification. |
-| Shell investigation and study | p. 74; pp. 86, 130, 132–133 | [SHELL_STUDY.md](SHELL_STUDY.md), installed clipspy 1.0.6, native compilation/firing/agenda tests | Demonstrated through CLIPS binding. Jess/Flex are compared, not claimed installed. No standalone CLIPS GUI installation claimed. |
-| Chaining strategy | pp. 60, 84–85, 90–91 | Forward rules and fresh environments on revision; consultation isolation/revision tests | Forward chaining demonstrated. Backward chaining is absent; adaptive inquiry is not relabelled backward chaining. Page 74 does not explicitly require both strategies. |
+- Essential failures dominate aesthetic scores; missing mandatory assessment produces an unresolved criterion. Priorities are canonical, and repeated source paths cannot multiply the same scoped criterion vote.
+- Assurance is exclusive and updates consistently. Rejected, provisional, insufficient, conditional and verification-required information remain distinct; no probability is fabricated.
+- Sample/product history survives unrelated edits. Relevant schedule/material/lighting changes require reassessment while retaining the previous record. Version 1.1 saves migrate to identity-bound version 1.2 events. CLI resume works with saved reviews.
+- Low daylight, room tasks, retained surfaces, spatial direction and supporting/accent roles activate real observations/requirements/strategies and candidate criteria. Material/shading/rendering/exterior context produces appropriately qualified verification actions.
+- Canonical source-order-independent role proposals expose 6,531 default schedules, bounded at 36 per four-colour palette. CLIPS alone judges suitability and ranks. Functional task fit precedes decorative preferences; ties and zero-fit choices are explained.
+- Contextual work stages, retained-surface scope and early contradictory-goal recovery improve questioning. The original complete network and eight tabs remain, supplemented by provenance, domain, compatible-dependency and actual-conflict views.
+- Inference exports retain the knowledge/source bundle used by the run. Full native demonstration evidence reconciles 209,026 firings with no unparsed records. All 225 application/seed rules have individual flowcharts.
 
-The audit supports a lecturer demonstration of the implemented behaviours; it cannot guarantee grading or acceptance. Source-page checking, independent design review, physical finish samples and any applicable professional requirements remain outstanding. Use the blank [review form](REVIEW_FORM.md) for actual feedback. Keep deferred records visible and extend explicit rules only when inputs, scope and verification are adequate.
+## Evidence and interpretation
+
+Baseline: local checkpoint `0b6a46e`, 250 passing tests and sixteen captured full-pool briefs. The pure tally refactor retained semantic parity in all sixteen unchanged-pool runs. Final identical-input comparisons evaluate more candidates and criteria, with measured inference of 7.623–10.469 seconds per brief. Those final times are not an equivalent-workload speedup claim. Recorded differences demonstrate repaired constraints and decision sensitivity, not professional aesthetic quality.
+
+Current knowledge coverage: **30 partial / 52 advisory-only / 158 unimplemented families**; **93 linked / 253 deferred source branches**; **zero fully implemented families**. All 240 families have explicit implementation dispositions and source references. Original source records, family registry, palette data and authoritative conflict policies remain intact. No dependencies or runtime network/LLM services were added.
+
+## Review the delivery
+
+| Deliverable | Purpose |
+|---|---|
+| [Baseline audit](BASELINE_AUDIT.md) | Pre-change code checkpoint and reproduced defects |
+| [Upgrade audit](AUDIT_REPORT.md) | Findings, implemented resolutions and open limits |
+| [Correctness repairs](CORRECTNESS_REPAIR_REPORT.md) | Invariants, migration, evidence and failure semantics |
+| [Family implementation audit](KNOWLEDGE_FAMILY_IMPLEMENTATION_AUDIT.md) | All 240 A–G dispositions and provenance |
+| [Knowledge implementation](KNOWLEDGE_IMPLEMENTATION_REPORT.md) | Actual source-linked chains and their boundaries |
+| [Before/after recommendations](BEFORE_AFTER_RECOMMENDATIONS.md) | Sixteen actual input/output comparisons |
+| [Performance comparison](PERFORMANCE_COMPARISON.md) | Isolated parity experiment versus final workload |
+| [Coverage](KNOWLEDGE_COVERAGE_REPORT.md) | Explicit partial/advisory/deferred counts |
+| [Lecturer demonstration](LECTURER_DEMO_GUIDE.md) | Reproducible native reasoning and 18-feature map |
+| [Tests](TEST_REPORT.md) | Actual commands, results and investigated failures |
+| [Architecture](SYSTEM_ARCHITECTURE.md) | CLIPS/Python ownership, phases and evidence lifecycle |
+| [Remaining limitations](REMAINING_LIMITATIONS.md) | Unimplemented scope and independent validation needs |
+| [Full visual report](knowledge_visualization/KNOWLEDGE_BASE_VISUAL_REPORT.md) | Offline graphs, inventories, PDF and actual trace |
+
+The lecturer's shell/knowledge/working-memory/agenda/forward-chaining/questioning/alternatives/explanation features are demonstrable. Backward chaining and calibrated probabilities are absent. Source-page revalidation, richer surface geometry, product-specific data, perceptual diversity evaluation and independent professional assessment remain future work. No professional compliance, guaranteed emotional effects, grade or expert sign-off is claimed.

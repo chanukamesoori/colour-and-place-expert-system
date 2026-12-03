@@ -1,22 +1,23 @@
 {
   "families": {
-    "advisory_only": 62,
-    "not_implemented": 160,
-    "partially_implemented": 18
+    "advisory_only": 52,
+    "not_implemented": 158,
+    "partially_implemented": 30
   },
   "branches": {
-    "deferred": 260,
-    "executable_advisory": 67,
-    "partial_executable": 19
+    "deferred": 253,
+    "executable_advisory": 60,
+    "partial_executable": 33
   },
-  "productions": 182,
+  "productions": 219,
   "rule_kinds": {
-    "elicitation": 46,
-    "control": 8,
-    "advisory": 74,
+    "elicitation": 48,
+    "control": 15,
+    "advisory": 79,
     "domain": 2,
-    "evaluation": 45,
-    "evidence_projection": 7
+    "evaluation": 53,
+    "evidence_projection": 7,
+    "derivation": 15
   },
   "policies": 20,
   "fully_implemented_families": 0

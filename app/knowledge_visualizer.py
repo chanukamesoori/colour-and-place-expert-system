@@ -32,7 +32,8 @@ def render_graph(model,nodes=None,edges=None,title='Complete rule network'):
 
 
 def live_trace(session,model):
-    signature=json.dumps(session.snapshot(),sort_keys=True)
+    from .evidence import bundle_hashes
+    signature=json.dumps([session.snapshot(),bundle_hashes()],sort_keys=True)
     previous=st.session_state.get('visualizer_capture')
     if previous and previous['signature']!=signature:
         st.session_state.pop('visualizer_capture');previous=None
@@ -120,11 +121,19 @@ def page(session):
         for name in ['KNOWLEDGE_BASE_OVERVIEW.pdf','KNOWLEDGE_BASE_VISUAL_REPORT.md']:
             if (EXPORTS/name).exists():st.download_button('Download '+name,(EXPORTS/name).read_bytes(),name)
     with tabs[1]:
-        content=render_graph(model)
-        st.download_button('Download standalone offline network',content,'COMPLETE_RULE_NETWORK.html','text/html')
+        from .knowledge_graph import domain_graph
+        mode=st.selectbox('Network view',['Complete production and source network','Source provenance','Domain reasoning chain'])
+        nodes=model['nodes'];edges=model['edges']
+        if mode=='Source provenance':
+            nodes=[n for n in nodes if n['type'] in {'book','source','family','rule'}]
+            ids={n['id'] for n in nodes};edges=[e for e in edges if e['source'] in ids and e['target'] in ids and e['type'] in {'BOOK_CONTAINS_RECORD','SOURCE_SUPPORTS_FAMILY','FAMILY_IMPLEMENTED_BY_RULE','SOURCE_SUPPORTS_RULE'}]
+        elif mode=='Domain reasoning chain':
+            graph=domain_graph(model);nodes,edges=graph['nodes'],graph['edges']
+        content=render_graph(model,nodes,edges,mode)
+        st.download_button('Download complete interactive network',content,'COMPLETE_RULE_NETWORK.html','text/html')
     with tabs[2]:
         st.write('Actual source categories are preserved. A production can belong to several families; repeated references are not additional productions.')
-        module=st.selectbox('Knowledge module',[m['module'] for m in model['modules']])
+        module=st.selectbox('Knowledge module',[m['module'] for m in model['modules']],key='visualizer-knowledge-module')
         families=[f for f in model['families'] if f['module']==module]
         fid=st.selectbox('Knowledge family',[f['id'] for f in families],format_func=lambda id:next(f['id']+' · '+f['title'] for f in families if f['id']==id))
         family=next(f for f in families if f['id']==fid);coverage=next(c for c in model['coverage'] if c['id']==fid)
@@ -154,8 +163,11 @@ def page(session):
         with st.expander('Every fact template and deffacts construct'):st.json(dict(templates=model['templates'],deffacts=model['deffacts']))
     with tabs[4]:
         st.write('Potential dependencies use explicit written/read templates. They do not prove matching slot values, reachable cycles or execution order.')
-        graph_mode=st.radio('Dependency evidence',['Potential static relationships','Observed demonstration relationships'],horizontal=True)
-        if graph_mode=='Potential static relationships':
+        graph_mode=st.radio('Dependency evidence',['Potential static relationships','Compatible slots and phases','Observed demonstration relationships'],horizontal=True)
+        if graph_mode=='Compatible slots and phases':
+            content=render_graph(model,[n for n in model['nodes'] if n['type']=='rule'],model['precise_dependencies'],'Slot/phase-compatible potential dependencies')
+            st.caption('Fixed literal conflicts are excluded. Variable constraints, negation, OR and reachability remain conditional; this is not observed execution.')
+        elif graph_mode=='Potential static relationships':
             content=render_graph(model,[n for n in model['nodes'] if n['type']=='rule'],model['dependencies'],'Potential rule dependencies')
             st.json(dependency_analysis(model),expanded=False)
         else:
@@ -166,6 +178,12 @@ def page(session):
             else:content='';st.info('Generate the documentation to create demonstration evidence.')
         if content:st.download_button('Download this dependency graph',content,'dependency-graph.html','text/html')
     with tabs[5]:
+        if st.checkbox('Show actual current conflict outcomes'):
+            from .knowledge_graph import consultation_conflict_graph
+            result=st.session_state.get('result')
+            if result and result.get('consultation_id')==session.identifier:
+                graph=consultation_conflict_graph(result);render_graph(model,graph['nodes'],graph['edges'],'Actual candidate constraints and outcomes')
+            else:st.info('Evaluate the current consultation first to inspect actual outcomes.')
         st.write('Agenda ordering schedules firings. Domain policies decide rejection, provisional status and ranking. These are separate mechanisms.')
         policy=st.selectbox('Conflict policy',[p['id'] for p in model['policies']])
         p=next(p for p in model['policies'] if p['id']==policy);st.subheader(p['title']);st.write(p['resolution']);st.caption(p['status'])

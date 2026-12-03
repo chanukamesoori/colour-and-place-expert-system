@@ -282,7 +282,7 @@
 (defrule ask-direct_sun
  (declare (salience 100))
  (phase (name elicit))
- (input (key window_orientation) (scope room) (scope-id room) (status known) (value E|W|NE|NW|SE|SW))
+ (input (key window_orientation) (scope room) (scope-id room) (status known) (value ?orientation))
  (input (key direct_sun) (scope room) (scope-id room) (status unknown) (supplied no))
  
  =>
@@ -300,6 +300,7 @@
 (defrule ask-cct_k
  (declare (salience 100))
  (phase (name elicit))
+ (not (input (key consultation_stage) (status known) (value concept)))
  (input (key occupancy_period) (scope room) (scope-id room) (status known) (value evening|day_and_evening))
  (input (key cct_k) (scope lighting_scene) (scope-id evening) (status unknown) (supplied no))
  
@@ -336,6 +337,7 @@
 (defrule ask-retained_wall
  (declare (salience 100))
  (phase (name elicit))
+ (or (input (key retained_scope) (status known) (value wall|multiple)) (input (key retained_scope) (status ?state&~known)))
  (input (key retained_material) (scope room) (scope-id room) (status known) (value ?m))
  (input (key retained_wall) (scope surface) (scope-id wall) (status unknown) (supplied no))
  (test (neq ?m none))
@@ -345,6 +347,7 @@
 (defrule ask-retained_ceiling
  (declare (salience 100))
  (phase (name elicit))
+ (or (input (key retained_scope) (status known) (value ceiling|multiple)) (input (key retained_scope) (status ?state&~known)))
  (input (key retained_material) (scope room) (scope-id room) (status known) (value ?m))
  (input (key retained_ceiling) (scope surface) (scope-id ceiling) (status unknown) (supplied no))
  (test (neq ?m none))
@@ -354,6 +357,7 @@
 (defrule ask-retained_floor
  (declare (salience 100))
  (phase (name elicit))
+ (or (input (key retained_scope) (status known) (value floor|multiple)) (input (key retained_scope) (status ?state&~known)))
  (input (key retained_material) (scope room) (scope-id room) (status known) (value ?m))
  (input (key retained_floor) (scope surface) (scope-id floor) (status unknown) (supplied no))
  (test (neq ?m none))
@@ -363,6 +367,7 @@
 (defrule ask-retained_accent
  (declare (salience 100))
  (phase (name elicit))
+ (or (input (key retained_scope) (status known) (value accent|multiple)) (input (key retained_scope) (status ?state&~known)))
  (input (key retained_material) (scope room) (scope-id room) (status known) (value ?m))
  (input (key retained_accent) (scope surface) (scope-id accent) (status unknown) (supplied no))
  (test (neq ?m none))
@@ -377,3 +382,20 @@
  (not (question-request (key ?earlier&:(< (str-compare ?earlier ?k) 0)) (priority ?p)))
  =>
  (assert (next-question (key ?k))))
+
+
+(defrule ask-retained_scope
+ (declare (salience 100))
+ (phase (name elicit))
+ (input (key retained_material) (status known) (value ?m&~none))
+ (input (key retained_scope) (status unknown) (supplied no))
+ => (assert (question-request (key retained_scope) (priority 820) (rule ask-retained_scope)
+ (reason "Identify what actually remains before requesting individual retained colours. Unselected surfaces need not be measured."))))
+
+(defrule ask-opposing-goal-revision
+ (declare (salience 100))
+ (phase (name elicit))
+ (input (key spatial_goal) (status known) (value higher_and_lower))
+ (input (key spatial_priority) (status known) (value essential))
+ => (assert (question-request (key spatial_goal) (critical yes) (priority 1200) (rule ask-opposing-goal-revision)
+ (reason "Both opposite ceiling directions are essential. Revise this client-changeable objective before unrelated questions; safety cannot be waived."))))

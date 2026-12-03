@@ -1,6 +1,6 @@
 # Assignment compliance audit — design stage
 
-For the current 3 December 2026 implementation, see [FINAL_EXPERT_SYSTEM_AUDIT.md](FINAL_EXPERT_SYSTEM_AUDIT.md): 182 native application productions, 250 passing tests and explicit remaining qualifications. The design-stage and 2 December records below are historical evidence.
+For the current 3 December 2026 implementation, see [FINAL_EXPERT_SYSTEM_AUDIT.md](FINAL_EXPERT_SYSTEM_AUDIT.md): 219 native application productions and current passing-test evidence in TEST_REPORT.md and explicit remaining qualifications. The design-stage and 2 December records below are historical evidence.
 
 Source: exact included IT 3610 - Expert Systems-2026(1).pdf. PDF page numbers (1-based) below. Assignment page 74 requires search several shells, download a shell, study development, build a locally relevant ES, demonstrate essential ES characteristics. Page 74 does not prescribe a particular shell or exact rule count. Page 61–70 features are the primary acceptance criteria. No grades promised.
 

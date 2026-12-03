@@ -175,11 +175,11 @@
  (declare (salience 40))
  (phase (name evaluate))
  (candidate (id ?id))
- (input (key daylight_level) (scope room) (scope-id room) (status known) (value low))
+ (design-strategy (key light-surfaces))
  (swatch (candidate ?id) (surface wall) (l ?l))
  (parameter (key light-base-min) (value ?min))
  =>
- (assert (criterion (candidate ?id) (key light-base) (surface room) (scene all) (priority valuable) (status (if (>= ?l ?min) then satisfied else unsatisfied)) (rule light-base) (reason "A light digital wall base is an optional design response to reported dimness; actual lighting and LRV still need review."))))
+ (assert (criterion (candidate ?id) (key light-base) (surface room) (scene all) (priority valuable) (status (if (>= ?l ?min) then satisfied else unsatisfied)) (rule light-base) (reason "A light digital wall base is a valuable prototype design response to reported dimness; actual lighting and LRV still need review."))))
 
 (defrule mood-quiet
  (declare (salience 40))
@@ -238,7 +238,7 @@
  (input (key theme) (scope room) (scope-id room) (status known) (value tropical_natural|tropical_courtyard|rustic))
  (swatch (candidate ?id) (surface wall) (c ?c))
  =>
- (assert (criterion (candidate ?id) (key theme-fit) (surface room) (scene all) (priority optional) (status (if (<= ?c 35) then satisfied else unsatisfied)) (rule theme-natural) (reason "Proposed material-led theme mapping compares restrained bases with actual retained materials; regional references are illustrative."))))
+ (assert (criterion (candidate ?id) (key theme-fit) (surface room) (scene all) (priority optional) (status (if (<= ?c 35) then satisfied else unsatisfied)) (rule theme-natural) (reason "Proposed material-led theme proxy checks restrained digital wall chroma. Retained anchors and physical samples are evaluated separately; this rule does not establish material compatibility."))))
 
 (defrule theme-expressive
  (declare (salience 40))

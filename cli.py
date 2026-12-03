@@ -15,7 +15,7 @@ def main():
     session=Consultation.restore(json.loads(args.answers.read_text())) if args.answers else Consultation()
     if args.interactive:
         while True:
-            questions=session.evaluate(candidates=[]);key=questions['next_question']
+            questions=session.evaluate(candidates=[],reviews=());key=questions['next_question']
             if not key:break
             q=CATALOG[key];request=next(x for x in questions['questions'] if x['key']==key)
             print('\n'+q['label']);print(q['help']);print('Options:',', '.join(q['options']) or q['type'])

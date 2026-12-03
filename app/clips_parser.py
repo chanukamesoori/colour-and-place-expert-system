@@ -81,7 +81,7 @@ def walk(expr):
         yield from walk(child)
 
 
-def inspect_rule(expr, source, templates):
+def inspect_rule(expr, source, templates, declared_functions=()):
     children = expr.children
     divider = next(i for i, child in enumerate(children) if child.value == '=>')
     lhs, rhs = children[2:divider], children[divider+1:]
@@ -124,6 +124,7 @@ def inspect_rule(expr, source, templates):
                 unresolved.append('Dynamic/indirect side effects not interpreted: '+node.raw(source))
     # Preserve calls; unknown external functions may have unobservable side effects.
     known = {'assert','modify','retract','duplicate','bind','if','and','or','not','eq','neq','>','<','>=','<=','=','+','-','*','/','abs','fact-index','str-compare','create$','printout'}
+    known.update(declared_functions)
     slot_heads = {x.head for action in rhs for x in walk(action) if x.head in templates}
     def functions(node):
         if node.head in {'assert','modify','duplicate'}:

@@ -3562,5 +3562,731 @@
       "tests/test_knowledge_completion.py"
     ],
     "interpretation_limit": "Source supports the qualitative trigger/action; numerical cutoffs and gate interpretation are explicit prototype policy, not a quoted source standard."
+  },
+  "observe-limited-daylight": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-026"
+    ],
+    "source_ids": [
+      "B11-R008"
+    ],
+    "policies": [
+      "C03",
+      "C11"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-observe-limited-daylight",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "derive-brightness-support": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-026"
+    ],
+    "source_ids": [
+      "B11-R008",
+      "B12-R008"
+    ],
+    "policies": [
+      "C03"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-derive-brightness-support",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "select-light-surface-strategy": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-026"
+    ],
+    "source_ids": [
+      "B06-R014"
+    ],
+    "policies": [
+      "C03"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-select-light-surface-strategy",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "ceiling-light-support": {
+    "module": "design_reasoning",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C03",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-ceiling-light-support",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "derive-task-restraint": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-034"
+    ],
+    "source_ids": [
+      "B06-R005"
+    ],
+    "policies": [
+      "C06"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-derive-task-restraint",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "select-restrained-base": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-034"
+    ],
+    "source_ids": [
+      "B06-R005"
+    ],
+    "policies": [
+      "C06"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-select-restrained-base",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "evaluate-task-field": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-034"
+    ],
+    "source_ids": [
+      "B06-R005"
+    ],
+    "policies": [
+      "C06",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-evaluate-task-field",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "task-mood-tradeoff": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-088"
+    ],
+    "source_ids": [
+      "B02-R013"
+    ],
+    "policies": [
+      "C06",
+      "C07"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-task-mood-tradeoff",
+    "coverage": "advisory",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "observe-retained-surface": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-110"
+    ],
+    "source_ids": [
+      "B04-R006"
+    ],
+    "policies": [
+      "C08"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-observe-retained-surface",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "require-retained-anchor": {
+    "module": "design_reasoning",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C08",
+      "C01"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-require-retained-anchor",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "evaluate-retained-anchor": {
+    "module": "design_reasoning",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C08",
+      "C01"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-evaluate-retained-anchor",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "select-material-adjacency-review": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-019",
+      "MR-017"
+    ],
+    "source_ids": [
+      "B04-R005",
+      "B03-R007"
+    ],
+    "policies": [
+      "C08",
+      "C20"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-select-material-adjacency-review",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "material-review-action": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-019",
+      "MR-017"
+    ],
+    "source_ids": [
+      "B04-R005",
+      "B03-R007"
+    ],
+    "policies": [
+      "C08",
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-material-review-action",
+    "coverage": "advisory",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "derive-spatial-direction": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-009",
+      "MR-047",
+      "MR-048"
+    ],
+    "source_ids": [
+      "B05-R012",
+      "B01-R019",
+      "B01-R020"
+    ],
+    "policies": [
+      "C02"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-derive-spatial-direction",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "evaluate-spatial-direction": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-009",
+      "MR-047",
+      "MR-048"
+    ],
+    "source_ids": [
+      "B05-R012",
+      "B01-R019",
+      "B01-R020"
+    ],
+    "policies": [
+      "C02",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-evaluate-spatial-direction",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "calm-accent-strategy": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-125"
+    ],
+    "source_ids": [
+      "B05-R005"
+    ],
+    "policies": [
+      "C06",
+      "C09"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-calm-accent-strategy",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "evaluate-calm-complement": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-125"
+    ],
+    "source_ids": [
+      "B05-R005"
+    ],
+    "policies": [
+      "C06",
+      "C09"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-evaluate-calm-complement",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "mood-priority-unresolved": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-087"
+    ],
+    "source_ids": [
+      "B02-R012"
+    ],
+    "policies": [
+      "C07",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mood-priority-unresolved",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "shading-review-context": {
+    "module": "design_reasoning",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C11"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-shading-review-context",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "sun-review-strategy": {
+    "module": "design_reasoning",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C11",
+      "C20"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-sun-review-strategy",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "sun-review-action": {
+    "module": "design_reasoning",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C11",
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-sun-review-action",
+    "coverage": "advisory",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "rendering-data-action": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-010"
+    ],
+    "source_ids": [
+      "B01-R028"
+    ],
+    "policies": [
+      "C10"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-rendering-data-action",
+    "coverage": "advisory",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "exterior-context-review": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-172"
+    ],
+    "source_ids": [
+      "B07-R005"
+    ],
+    "policies": [
+      "C11",
+      "C20"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-exterior-context-review",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "exterior-review-action": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-172"
+    ],
+    "source_ids": [
+      "B07-R005"
+    ],
+    "policies": [
+      "C11",
+      "C20"
+    ],
+    "kind": "advisory",
+    "engineering_id": "ENG-exterior-review-action",
+    "coverage": "advisory",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "invalidate-assurance": {
+    "module": "explanations",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-invalidate-assurance",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "essential-spatial-requirement": {
+    "module": "integrity",
+    "families": [
+      "MR-087",
+      "MR-021"
+    ],
+    "source_ids": [
+      "B02-R012"
+    ],
+    "policies": [
+      "C01",
+      "C02",
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-essential-spatial-requirement",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "mandatory-requirement-gap": {
+    "module": "integrity",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-mandatory-requirement-gap",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "normalize-criterion-priority": {
+    "module": "integrity",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-normalize-criterion-priority",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "merge-duplicate-criterion": {
+    "module": "integrity",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C01",
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-merge-duplicate-criterion",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "unresolved-criterion": {
+    "module": "integrity",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-unresolved-criterion",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "zero-fit-disclosure": {
+    "module": "integrity",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-zero-fit-disclosure",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "tied-choice-disclosure": {
+    "module": "integrity",
+    "families": [],
+    "source_ids": [],
+    "policies": [
+      "C17"
+    ],
+    "kind": "control",
+    "engineering_id": "ENG-tied-choice-disclosure",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "ask-retained_scope": {
+    "module": "elicitation",
+    "families": [
+      "MR-110"
+    ],
+    "source_ids": [
+      "B04-R006"
+    ],
+    "policies": [
+      "C08",
+      "C17"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-retained_scope",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "ask-opposing-goal-revision": {
+    "module": "elicitation",
+    "families": [
+      "MR-088"
+    ],
+    "source_ids": [
+      "B02-R013"
+    ],
+    "policies": [
+      "C01",
+      "C02"
+    ],
+    "kind": "elicitation",
+    "engineering_id": "ENG-ask-opposing-goal-revision",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "derive-accent-allocation": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-004"
+    ],
+    "source_ids": [
+      "B05-R017"
+    ],
+    "policies": [
+      "C06",
+      "C08"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-derive-accent-allocation",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "select-accent-allocation": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-006"
+    ],
+    "source_ids": [
+      "B03-R013"
+    ],
+    "policies": [
+      "C08"
+    ],
+    "kind": "derivation",
+    "engineering_id": "ENG-select-accent-allocation",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
+  },
+  "evaluate-accent-allocation": {
+    "module": "design_reasoning",
+    "families": [
+      "MR-004"
+    ],
+    "source_ids": [
+      "B05-R017"
+    ],
+    "policies": [
+      "C06",
+      "C08"
+    ],
+    "kind": "evaluation",
+    "engineering_id": "ENG-evaluate-accent-allocation",
+    "coverage": "partial",
+    "validation": "Scoped prototype interpretation; digital proxies and control contracts are engineering choices, not professional validation.",
+    "tests": [
+      "tests/test_upgrade.py",
+      "tests/test_production_coverage.py"
+    ]
   }
 }

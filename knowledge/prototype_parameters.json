@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "2.0",
   "status": "proposed engineering heuristics, not standards",
   "parameters": {
     "light-base-min": 65,
@@ -29,5 +29,6 @@
     "boundary_uncertainty_degrees": 3,
     "status": "Proposed digital vocabulary; user must confirm category against the swatch. Near-boundary exclusions are unknown, not passes."
   },
-  "completion_interpretation": "New hue-angle and tone cutoffs are authored prototype comparison parameters, not book thresholds, validated harmony metrics, physical LRV or emotion predictions. Only explicit soft user goals activate them; threshold boundaries remain unknown. Grounded balance uses only relative digital L* ordering."
+  "completion_interpretation": "New hue-angle and tone cutoffs are authored prototype comparison parameters, not book thresholds, validated harmony metrics, physical LRV or emotion predictions. Only explicit soft user goals activate them; threshold boundaries remain unknown. Grounded balance uses only relative digital L* ordering.",
+  "upgrade_scope": "Existing digital L*/chroma parameters are reused for explicit wall/ceiling and spatial strategies. Warm/cool hue intervals are proposed engineering proxies; not empirical geometric thresholds. Accent-role comparison is relative chroma only, with no fixed surface-area ratio."
 }

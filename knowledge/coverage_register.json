@@ -105,15 +105,22 @@
   {
     "id": "MR-004",
     "module": "Composition",
-    "status": "not_implemented",
-    "rules": [],
-    "linked_source_branches": [],
-    "deferred_source_branches": [
-      "B01-R012",
+    "status": "partially_implemented",
+    "rules": [
+      "derive-accent-allocation",
+      "evaluate-accent-allocation"
+    ],
+    "linked_source_branches": [
       "B05-R017"
     ],
-    "tests": [],
-    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "deferred_source_branches": [
+      "B01-R012"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
   },
   {
@@ -139,9 +146,10 @@
   {
     "id": "MR-006",
     "module": "Composition",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "surface-proportions"
+      "surface-proportions",
+      "select-accent-allocation"
     ],
     "linked_source_branches": [
       "B03-R013"
@@ -152,7 +160,9 @@
       "B03-R010"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -194,22 +204,28 @@
   {
     "id": "MR-009",
     "module": "Geometry",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
       "deeper-room",
-      "shorter-room"
+      "shorter-room",
+      "derive-spatial-direction",
+      "evaluate-spatial-direction"
     ],
     "linked_source_branches": [
+      "B01-R019",
+      "B01-R020",
       "B01-R021",
-      "B01-R022"
+      "B01-R022",
+      "B05-R012"
     ],
     "deferred_source_branches": [
       "B01-R026",
-      "B01-R027",
-      "B05-R012"
+      "B01-R027"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -219,7 +235,8 @@
     "module": "Lighting",
     "status": "advisory_only",
     "rules": [
-      "rendering-independent"
+      "rendering-independent",
+      "rendering-data-action"
     ],
     "linked_source_branches": [
       "B01-R028"
@@ -229,7 +246,9 @@
       "B06-R025"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -380,23 +399,28 @@
   {
     "id": "MR-017",
     "module": "Materials",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "retained-timber"
+      "retained-timber",
+      "select-material-adjacency-review",
+      "material-review-action"
     ],
     "linked_source_branches": [
+      "B03-R007",
+      "B04-R005",
       "B12-R019"
     ],
     "deferred_source_branches": [
       "B01-R035",
       "B01-R037",
       "B02-R003",
-      "B03-R007",
       "B10-R007",
       "B10-R008"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -424,21 +448,29 @@
   {
     "id": "MR-019",
     "module": "Context",
-    "status": "not_implemented",
-    "rules": [],
-    "linked_source_branches": [],
+    "status": "partially_implemented",
+    "rules": [
+      "select-material-adjacency-review",
+      "material-review-action"
+    ],
+    "linked_source_branches": [
+      "B03-R007",
+      "B04-R005"
+    ],
     "deferred_source_branches": [
       "B04-R001",
       "B04-R002",
       "B04-R004",
-      "B04-R005",
       "B05-R011",
       "B07-R031",
       "B09-R005",
       "B09-R006"
     ],
-    "tests": [],
-    "reason": "Deferred: no production or tested workflow mapping. Original source remains inspectable in the library.",
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
   },
   {
@@ -467,17 +499,21 @@
     "status": "partially_implemented",
     "rules": [
       "essential-failure-support",
-      "safety-failure-support"
+      "safety-failure-support",
+      "essential-spatial-requirement"
     ],
     "linked_source_branches": [
       "B02-R011",
+      "B02-R012",
       "B12-R013"
     ],
     "deferred_source_branches": [
       "B03-R016"
     ],
     "tests": [
-      "tests/test_acceptance.py"
+      "tests/test_acceptance.py",
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -569,20 +605,26 @@
   {
     "id": "MR-026",
     "module": "Daylight",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "dim-light-review"
+      "dim-light-review",
+      "observe-limited-daylight",
+      "derive-brightness-support",
+      "select-light-surface-strategy"
     ],
-    "linked_source_branches": [],
-    "deferred_source_branches": [
+    "linked_source_branches": [
       "B06-R014",
-      "B07-R016",
       "B11-R008",
-      "B09-R003",
       "B12-R008"
     ],
+    "deferred_source_branches": [
+      "B07-R016",
+      "B09-R003"
+    ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -715,9 +757,12 @@
   {
     "id": "MR-034",
     "module": "Function",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "task-focus"
+      "task-focus",
+      "derive-task-restraint",
+      "select-restrained-base",
+      "evaluate-task-field"
     ],
     "linked_source_branches": [
       "B06-R005"
@@ -728,7 +773,9 @@
       "B02-R007"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -917,16 +964,22 @@
   {
     "id": "MR-047",
     "module": "Geometry",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "wider-room"
+      "wider-room",
+      "derive-spatial-direction",
+      "evaluate-spatial-direction"
     ],
     "linked_source_branches": [
-      "B01-R019"
+      "B01-R019",
+      "B01-R020",
+      "B05-R012"
     ],
     "deferred_source_branches": [],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -934,16 +987,22 @@
   {
     "id": "MR-048",
     "module": "Geometry",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "narrower-room"
+      "narrower-room",
+      "derive-spatial-direction",
+      "evaluate-spatial-direction"
     ],
     "linked_source_branches": [
-      "B01-R020"
+      "B01-R019",
+      "B01-R020",
+      "B05-R012"
     ],
     "deferred_source_branches": [],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -1470,7 +1529,9 @@
     "rules": [
       "ask-spatial_priority",
       "ask-mood_priority",
-      "ask-composition_priority"
+      "ask-composition_priority",
+      "mood-priority-unresolved",
+      "essential-spatial-requirement"
     ],
     "linked_source_branches": [
       "B01-R067",
@@ -1481,7 +1542,9 @@
       "tests/test_knowledge_completion.py",
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -1489,9 +1552,11 @@
   {
     "id": "MR-088",
     "module": "Decision",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "opposite-goals"
+      "opposite-goals",
+      "task-mood-tradeoff",
+      "ask-opposing-goal-revision"
     ],
     "linked_source_branches": [
       "B02-R013"
@@ -1499,7 +1564,9 @@
     "deferred_source_branches": [],
     "tests": [
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -1801,7 +1868,9 @@
       "ask-retained_wall",
       "ask-retained_ceiling",
       "ask-retained_floor",
-      "ask-retained_accent"
+      "ask-retained_accent",
+      "observe-retained-surface",
+      "ask-retained_scope"
     ],
     "linked_source_branches": [
       "B01-R067",
@@ -1810,7 +1879,9 @@
     "deferred_source_branches": [],
     "tests": [
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -2021,9 +2092,11 @@
   {
     "id": "MR-125",
     "module": "Composition",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "calm-complementary-allocation"
+      "calm-complementary-allocation",
+      "calm-accent-strategy",
+      "evaluate-calm-complement"
     ],
     "linked_source_branches": [
       "B05-R005"
@@ -2031,7 +2104,9 @@
     "deferred_source_branches": [],
     "tests": [
       "tests/test_knowledge_completion.py",
-      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"
@@ -2688,9 +2763,11 @@
   {
     "id": "MR-172",
     "module": "Context",
-    "status": "advisory_only",
+    "status": "partially_implemented",
     "rules": [
-      "exterior-colour-cast"
+      "exterior-colour-cast",
+      "exterior-context-review",
+      "exterior-review-action"
     ],
     "linked_source_branches": [
       "B07-R005"
@@ -2698,7 +2775,9 @@
     "deferred_source_branches": [],
     "tests": [
       "tests/test_knowledge_completion.py",
-      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
     ],
     "reason": "Only the listed scoped triggers and branches are represented; no full-family completion claimed.",
     "validation": "pending independent source-page and professional review"

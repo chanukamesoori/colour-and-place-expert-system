@@ -1,0 +1,14 @@
+{
+  "version": "2.0",
+  "status": "Engineering proposal space, not expert suitability decisions",
+  "policies": ["C08", "C17"],
+  "ceiling_alternative": "#F3EEE3",
+  "ceiling_note": "Optional authored ivory proposal, not a required ceiling colour or source palette swatch",
+  "neutral_alternatives": [
+    ["#E8E3D6", "#F3EEE3", "#604A34", "#637B4C"],
+    ["#D9D9D3", "#F4F3EF", "#85837C", "#3E6395"],
+    ["#D8C7AD", "#EEE2CC", "#A45F43", "#765344"]
+  ],
+  "bound": "At most 36 schedules per four-swatch source palette before retained-surface deduplication; no preference pruning",
+  "roles": {"wall": "main and side-wall proposal", "ceiling": "ceiling", "floor": "floor", "accent": "accent furnishing or deliberately placed end/accent wall; placement must be reviewed"}
+}

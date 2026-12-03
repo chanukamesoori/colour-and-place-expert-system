@@ -75,9 +75,9 @@ def overview_sections(model):
     return [
         ('KNOWLEDGE BASE',f"{c['sources']} source records → {c['families']} consolidated families → {c['application_rules']} application productions\n{c['seed_rules']} additional illustrative productions are isolated in seed.clp; not loaded in consultations."),
         ('FACTS → RULE MATCHING','Typed input facts + candidate/swatch data → native CLIPS pattern matching\nPython validates/imports data and performs deterministic colour arithmetic; CLIPS makes expert decisions.'),
-        ('CONFLICT SET → AGENDA ORDER','Actual activations form the conflict set. CLIPS depth strategy and declared salience choose firing order.\nPython advances phases: elicit → infer → evaluate → tally → rank → explain.'),
+        ('CONFLICT SET → AGENDA ORDER','Actual activations form the conflict set. CLIPS depth strategy and declared salience choose firing order.\nPython advances phases: elicit → infer → evaluate → complete → tally → rank → explain.'),
         ('RULE FIRING → NEW FACTS','Fired productions assert advice, questions, criteria, selections and assurance; ranking modifies tallies/cursors.\nNew facts can create or remove activations; native detailed traces record this forward-chaining cycle.'),
-        ('DOMAIN CONFLICT RESOLUTION → RECOMMENDATIONS','Known essential failure → rejected. Unknown mandatory criterion → provisional. No aesthetic score rescues rejection.\nEligible before provisional → valuable then optional satisfaction → stable candidate ID → up to three distinct alternatives.'),
+        ('DOMAIN CONFLICT RESOLUTION → RECOMMENDATIONS','Known essential failure → rejected. Unknown mandatory criterion → provisional. No aesthetic score rescues rejection.\nEligible before provisional → functional, valuable then optional satisfaction → stable candidate ID → up to three distinct alternatives.'),
         ('EXPLANATIONS & COVERAGE','Actual criteria and firing records join explicit source/policy mappings. Evidence coverage is not probability.\nFamily status: '+json.dumps(c['family_statuses'])+'\nSource branch status: '+json.dumps(c['branch_statuses'])),
         ('SCOPE','Forward chaining only; digital previews are conceptual. Source-page and professional validation remain pending.\nStatic graph edges are structural possibilities; only native fact-version evidence establishes observed support.')]
 
@@ -152,7 +152,7 @@ def graph_html(model, nodes=None, edges=None, title='Complete rule network'):
 
 def conflict_sections(model):
     sections=[('AGENDA ORDER IS SEPARATE','CLIPS depth strategy + salience order activations inside each phase. Priority 200 does not certify a candidate.\nSee exact production declarations in RULE_INVENTORY.csv.'),
-              ('CANDIDATE GATES → RANKING','evaluate: criterion facts → create-tally → count-criterion\nKnown hard_safety/hard_client failure → rejected; mandatory unknown → provisional.\nconsider-candidate: eligible > provisional; valuable > optional satisfaction; stable-ID enumeration breaks ties.\nselect-champion: requires room and a contextual brief, avoids duplicate parents/signatures; maximum three choices.\nassurance-* derives evidence qualifications independently of rejection.')]
+              ('CANDIDATE GATES → RANKING','evaluate → complete: scoped criteria and mandatory gaps → create-tally → count-criterion\nKnown hard_safety/hard_client failure → rejected; mandatory unknown → provisional.\nconsider-candidate: eligible > provisional; functional > valuable > optional satisfaction; stable-ID enumeration breaks ties.\nselect-champion: requires room and a contextual brief, avoids duplicate parents/signatures; maximum three choices.\nassurance-* derives evidence qualifications independently of rejection.')]
     for p in model['policies']:
         rules=[r['name'] for r in model['rules'] if p['id'] in r['mapping'].get('policies',[])]
         sections.append((p['id']+' · '+p['title'],p['resolution']+'\nMapped rules: '+', '.join(rules)+'\n'+p['status']))

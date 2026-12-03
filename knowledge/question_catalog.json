@@ -1031,5 +1031,35 @@
     "scope": "room",
     "scope_id": "room",
     "help": "Only confirmed sun-exposed textiles trigger a lightfastness inquiry."
+  },
+  {
+    "id": "consultation_stage",
+    "group": "Functional requirements",
+    "label": "Which stage are you working on?",
+    "type": "enum",
+    "options": [
+      "concept",
+      "specification",
+      "verification"
+    ],
+    "scope": "consultation",
+    "scope_id": "consultation",
+    "help": "Concepts keep physical checks unresolved. Specification and verification request product and sample details."
+  },
+  {
+    "id": "retained_scope",
+    "group": "Existing materials",
+    "label": "Which surfaces are staying?",
+    "type": "enum",
+    "options": [
+      "wall",
+      "ceiling",
+      "floor",
+      "accent",
+      "multiple"
+    ],
+    "scope": "room",
+    "scope_id": "room",
+    "help": "Choose the retained surface, or multiple to review each role. Accent includes retained furnishings."
   }
 ]

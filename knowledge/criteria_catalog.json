@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "2.0",
   "dedup_key": [
     "candidate",
     "surface",
@@ -33,9 +33,15 @@
     "wall-tone": "Explicit bright/dark/pale/deep wall goal; versioned digital cutoffs and boundary uncertainty, with known valuable/optional priority.",
     "colour-relationship": "Explicit wall/accent hue-angle relationship; neutral or boundary hue comparisons unresolved; no guarantee of harmony.",
     "visual-needs": "Policy C05: current reported functional visual difficulty requires actual review. Unknown is provisional, reported failure rejects the supplied specification.",
-    "floor-wear": "High-traffic floor performance: actual product wear/cleaning evidence, independent of digital palette. Unknown provisional; known failure rejects current specification."
+    "floor-wear": "High-traffic floor performance: actual product wear/cleaning evidence, independent of digital palette. Unknown provisional; known failure rejects current specification.",
+    "ceiling-light-support": "Reported dimness derives lighter-surface strategy; compare ceiling digital lightness, not measured reflectance.",
+    "task-field": "Functional tier under C06: restrained main-wall/task-field proxy; actual comfort remains unverified.",
+    "retained-anchor": "Hard client equality to the declared retained surface HEX, not physical compatibility.",
+    "spatial-direction": "Explicit wider/narrower side-wall or deeper/shorter accent/end-wall proxy. Unknown neutral hue or missing priority stays unresolved.",
+    "calm-accent": "Explicit calm complementary brief: softened/deeper accent tendency distinct from hue relationship.",
+    "accent-allocation": "Explicit energetic mood: stronger digital chroma on accent than wall; visible proportions still require review."
   },
-  "ranking": "Compare identical applicable scopes across the pool. CLIPS chooses eligible over provisional; then valuable and optional satisfied counts. Rejected candidates cannot compete. Stable candidate ID breaks ties; one result per parent and distinct surface colour schedule.",
+  "ranking": "CLIPS: eligible before provisional; functional task-field satisfaction under C06, then valuable and optional satisfaction. Known mandatory failures never compete. Exact ties are disclosed and represented deterministically; one parent and one exact colour schedule per selection.",
   "coverage": "100 * known applicable / all applicable; not probability or confidence",
   "evidence": "Source support facts may be many-to-one; they never create extra criterion votes."
 }

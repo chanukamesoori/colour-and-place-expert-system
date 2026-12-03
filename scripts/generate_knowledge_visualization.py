@@ -6,7 +6,7 @@ import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from app.data import ROOT
-from app.knowledge_graph import build_model, dependency_analysis
+from app.knowledge_graph import build_model, dependency_analysis, domain_graph, consultation_conflict_graph
 from app.graph_exports import (cards_svg, graph_svg, rule_svg, overview_sections, overview_pdf,
                                hierarchy_svg, inventory_csv, graph_html, coverage_report, conflict_sections, timeline_svg)
 from app.engine import run, environment
@@ -38,6 +38,12 @@ def main():
     write('KNOWLEDGE_BASE_OVERVIEW.svg',cards_svg('Colour & Place · knowledge base overview',overview))
     (out/'KNOWLEDGE_BASE_OVERVIEW.pdf').write_bytes(overview_pdf(overview))
     write('COMPLETE_RULE_NETWORK.html',graph_html(model))
+    domain=domain_graph(model)
+    write('DOMAIN_KNOWLEDGE_GRAPH.html',graph_html(model,domain['nodes'],domain['edges'],'Domain reasoning: actual intermediate template dependencies'))
+    provenance_nodes=[n for n in model['nodes'] if n['type'] in {'book','source','family','rule'}]
+    ids={n['id'] for n in provenance_nodes}
+    write('SOURCE_PROVENANCE_GRAPH.html',graph_html(model,provenance_nodes,[e for e in model['edges'] if e['source'] in ids and e['target'] in ids],'Source evidence and scoped executable links'))
+    write('COMPATIBLE_DEPENDENCY_GRAPH.html',graph_html(model,[n for n in model['nodes'] if n['type']=='rule'],model['precise_dependencies'],'Slot/phase-compatible potential dependencies'))
     write('COMPLETE_RULE_NETWORK.svg',graph_svg(model['nodes'],model['edges'],'Complete static network · use HTML to filter and inspect'))
     write('KNOWLEDGE_HIERARCHY.svg',hierarchy_svg(model))
     rule_nodes=[n for n in model['nodes'] if n['type']=='rule']
@@ -50,6 +56,8 @@ def main():
     # Actual engine execution, fictional brief explicitly labelled; no fabricated physical evidence.
     answers={'room_type':'living_room','theme':'tropical_natural','daylight_level':'low','spatial_goal':'higher','spatial_priority':'valuable'}
     result=run(answers,consultation_id='visualization-demonstration',trace_details=True)
+    conflicts=consultation_conflict_graph(result)
+    write('ACTUAL_CONFLICT_OUTCOMES.html',graph_html(model,conflicts['nodes'],conflicts['edges'],'Actual fictional consultation criteria and decisions'))
     trace=native_events(result)
     if len(trace['events'])!=result['firings'] or trace['unresolved']:raise ValueError('Detailed native trace did not reconcile')
     graph=observed_graph(trace,model)
@@ -68,7 +76,7 @@ def main():
         if event:examples.append((f"{phase['phase'].upper()} · event {event['order']} · {event['rule']}",event['native']+'\n'+'\n'.join(c['operation']+' '+c['expression'] for c in event['changes'])))
     examples.append(('ACTUAL OUTCOME',f"{len(result['candidates'])} evaluated; {sum(c['status']=='rejected' for c in result['candidates'])} rejected.\nSelected IDs: {', '.join(result['selected_ids'])}\nNo physical sample/manufacturer evidence was invented; selections remain provisional."))
     write('ACADEMIC_INFERENCE_EXAMPLE.svg',cards_svg('Actual CLIPS execution · fictional room brief',examples))
-    write('ACADEMIC_PRESENTATION.md', '# Lecturer walkthrough\n\n1. Open KNOWLEDGE_BASE_OVERVIEW.svg or PDF: distinguish source records, families and executable productions.\n2. Explain Facts → matching → conflict set → agenda ordering → firing → new facts → recommendations → explanations. Python advances the six phases; CLIPS forward chaining operates within each.\n3. Open COMPLETE_RULE_NETWORK.html and focus count-criterion. Inspect exact gates and actions, then upstream/downstream dependencies.\n4. Explain that C01/C14 hard gates are different from salience. Open CONFLICT_RESOLUTION_MAP.svg.\n5. Open ACADEMIC_INFERENCE_EXAMPLE.svg and EXAMPLE_NATIVE_TRACE.txt. This is a real run of a fictional living-room brief, not an observed physical room.\n6. In Streamlit, use Knowledge Base Visualizer → Live Inference Trace → capture current consultation. Inspect an assertion and its later positive support edge. Change an answer and recapture; old traces are invalidated.\n7. Show Coverage Audit: deferred records remain visible, and no fully implemented family or professional compliance is claimed.\n')
+    write('ACADEMIC_PRESENTATION.md', '# Lecturer walkthrough\n\n1. Open KNOWLEDGE_BASE_OVERVIEW.svg or PDF: distinguish source records, families and executable productions.\n2. Explain Facts → matching → conflict set → agenda ordering → firing → new facts → recommendations → explanations. Python advances the explicit phases; CLIPS forward chaining operates within each.\n3. Open COMPLETE_RULE_NETWORK.html and focus count-criterion. Inspect exact gates and actions, then upstream/downstream dependencies.\n4. Explain that C01/C14 hard gates are different from salience. Open CONFLICT_RESOLUTION_MAP.svg.\n5. Open ACADEMIC_INFERENCE_EXAMPLE.svg and EXAMPLE_NATIVE_TRACE.txt. This is a real run of a fictional living-room brief, not an observed physical room.\n6. In Streamlit, use Knowledge Base Visualizer → Live Inference Trace → capture current consultation. Inspect an assertion and its later positive support edge. Change an answer and recapture; old traces are invalidated.\n7. Show Coverage Audit: deferred records remain visible, and no fully implemented family or professional compliance is claimed.\n')
     # Inventory every stored legacy firing log without inventing intermediate fact provenance.
     archive=[]
     for path in sorted((ROOT/'artifacts').rglob('*')):
@@ -129,7 +137,7 @@ A lexical, balanced S-expression parser preserves comments/strings, offsets, var
 
 ## Conflict resolution and uncertainty
 
-Salience and depth order native agenda activations; Python advances named phases. Criterion evaluation and tally/ranking rules implement domain policies separately. Essential failure cannot be offset by styling; mandatory unknown remains provisional. Ranking prefers eligible before provisional, then valuable and optional satisfaction, with deterministic candidate-ID order and distinct parent/signature selection. Assurance and evidence coverage remain separate from fit; unknown is not false and coverage is not probability.
+Salience and depth order native agenda activations; Python advances named phases. Criterion evaluation and tally/ranking rules implement domain policies separately. Essential failure cannot be offset by styling; mandatory unknown remains provisional. Ranking prefers eligible before provisional, then functional, valuable and optional satisfaction, with deterministic candidate-ID order and distinct parent/signature selection. Assurance and evidence coverage remain separate from fit; unknown is not false and coverage is not probability.
 
 ## Actual execution evidence
 
@@ -145,7 +153,7 @@ Overview SVG/PDF and ACADEMIC_INFERENCE_EXAMPLE.svg support a lecture explanatio
 
 ## Limits
 
-Source page references retain the repository's original conventions and are not independently revalidated. No professional validation, code compliance, calibrated confidence, physical simulation or complete source-family implementation is claimed. Function calls and complex slot predicates are displayed faithfully; they are not executed by visualization code. Existing reasoning productions and source evidence remain unchanged. There are no remote scripts, fonts, CDN assets, API calls or runtime external services.
+Source page references retain the repository's original conventions and are not independently revalidated. No professional validation, code compliance, calibrated confidence, physical simulation or complete source-family implementation is claimed. Function calls and complex slot predicates are displayed faithfully; they are not executed by visualization code. This export reflects the upgraded reasoning productions; original source evidence remains unchanged. There are no remote scripts, fonts, CDN assets, API calls or runtime external services.
 '''
     write('KNOWLEDGE_BASE_VISUAL_REPORT.md',report)
     manifest={str(p.relative_to(out)):hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(out.rglob('*')) if p.is_file() and p.name!='EXPORT_MANIFEST.json'}

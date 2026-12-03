@@ -175,7 +175,7 @@ def test_visualizer_streamlit_page_and_filters():
     assert any('count-criterion' in str(c.value) for c in at.code)
     at.text_input(key='visualizer-rule-search').set_value('not-a-real-rule-zz').run()
     assert not at.exception
-    at.selectbox[0].set_value('Geometry').run()
+    at.selectbox(key='visualizer-knowledge-module').set_value('Geometry').run()
     assert not at.exception
 
 

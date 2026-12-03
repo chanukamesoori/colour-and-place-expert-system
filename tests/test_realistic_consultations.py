@@ -9,12 +9,16 @@ from app.explanations import provenance,firing_events
 def test_case01_small_dim_living_room_dark_furniture(reason):
     r=reason({'room_length_m':3,'room_width_m':3,'ceiling_height_m':2.4,'daylight_level':'low','retained_material':'timber','retained_accent':'#252525','spatial_goal':'wider'})
     assert {'dim-light-review','wider-room'}<=set(r['fired_rules'])
-    assert len(r['selected_ids'])==3
-    assert all(c['status']=='provisional' for c in r['candidates'])
+    # The injected fixture does not retain the required accent: CLIPS must reject it.
+    assert not r['selected_ids']
+    assert all(c['status']=='rejected' for c in r['candidates'])
     assert provenance('wider-room')['sources']
     # Furniture is represented by the retained accent role; geometry is a brief, not a 3D model.
     pool=enumerate_candidates({k:Answer(k,v['value']) for k,v in r['inputs'].items()})
     assert all(c.colors['accent']=='#252525' for c in pool)
+    anchored=reason({k:Answer(k,v['value']) for k,v in r['inputs'].items()},candidates=pool[:36])
+    assert anchored['selected_ids']
+    assert all(c['status']=='provisional' for c in anchored['candidates'])
 
 
 def test_case02_wet_bathroom_unsuitable_gloss(reason):
@@ -85,6 +89,6 @@ def test_case09_actual_competing_activations(reason):
 
 def test_case10_entire_catalogue_rejected():
     r=run({'room_type':'bathroom','theme':'luxury','moisture_exposure':'wet','slip_suitability':'unsuitable','preferred_family':'green'})
-    assert len(r['candidates'])==2067
+    assert len(r['candidates'])==len(enumerate_candidates({}))==6531
     assert not r['selected_ids'] and all(c['status']=='rejected' for c in r['candidates'])
     assert all(any(x['key']=='wet-slip' and x['status']=='unsatisfied' for x in c['criteria']) for c in r['candidates'])

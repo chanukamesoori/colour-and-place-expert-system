@@ -68,6 +68,15 @@ def evidence_form(key,prior,widget_key):
 
 def analysis(session,r,save_answer,fresh_form,navigate):
     page_header('Let’s get to know your room.','A design interview that follows your answers. The expert system chooses the next relevant question.','Room analysis')
+    with st.expander('Work stage and retained review history'):
+        current=session.answers.get('consultation_stage')
+        stages=['concept','specification','verification']
+        chosen=st.selectbox('Work stage',stages,index=stages.index(current.value) if current and current.status=='known' else None,format_func=human)
+        if st.button('Apply work stage') and chosen:
+            save_answer('consultation_stage',chosen);st.rerun()
+        st.caption('Concept work keeps essential checks unresolved and defers technical lamp collection. Specification/verification use actual product and sample records.')
+        if session.review_history:st.json(session.review_states(),expanded=False)
+        if session.material_evidence_history:st.json(session.material_evidence_history,expanded=False)
     key=st.session_state.get('edit_question') or r['next_question']
     stage=stage_for(key) if key else 'Final review';stage_strip(stage)
     answered=len(session.answers);pending=len(r['questions']);gaps=r['missing_inputs']
@@ -137,6 +146,11 @@ def recommendations(session,r,navigate):
     selected=selected_candidates(r);rejected=sum(c['status']=='rejected' for c in r['candidates'])
     if not selected:
         html('<div class="empty-state"><h3>No concept selected yet</h3><p>Complete the room brief or inspect an essential conflict. No failed requirement is traded for a better styling score.</p></div>')
+        conflicts=[a for a in r['advice'] if a['kind']=='conflict']
+        for a in conflicts:st.warning(a['text'])
+        blocked={x['reason'] for c in r['candidates'] for x in c['criteria'] if x['status']=='unsatisfied' and x['priority'] in {'hard_safety','hard_client'}}
+        for reason in sorted(blocked):st.write(reason)
+        st.button('Inspect rejected alternatives',on_click=navigate,args=('Expert Explanation',))
         st.button('Return to the room brief',on_click=navigate,args=('Room Analysis',));return
     if all(c['status']=='provisional' for c in selected):st.info('Provisional colour concepts · required evidence is still missing. These are not confirmed material specifications.',icon=':material/info:')
     strip=[]
@@ -148,6 +162,8 @@ def recommendations(session,r,navigate):
         with col,st.container(key='palette_card_'+c['id']):
             html(f'<div class="palette-banner"><span class="palette-index">Alternative {c["rank"]:02d}</span>{badge(c["status"],"clay" if c["status"]=="provisional" else "")}</div><div class="palette-name">{escape(candidate_title(c))}</div><div class="palette-sub">{escape(c["id"])} · {escape(c["origin"])}</div><div class="palette-preview">'+room_svg(c['colors'],c['name'],viewed_room(session),instance='recommend-'+c['id'])+'</div>'+swatches(c['colors']))
             st.caption('Select a swatch to inspect its digital value.')
+            for note in r.get('ranking_notes',[]):
+                if note['candidate']==c['id']:st.caption(note['reason'])
             good=[x for x in c['criteria'] if x['status']=='satisfied'];issues=[x for x in c['criteria'] if x['status']!='satisfied']
             st.markdown('**What this palette satisfies**');criterion_rows(good,max_items=4)
             if not good:st.caption('No applicable criterion is confirmed satisfied yet.')
@@ -156,7 +172,7 @@ def recommendations(session,r,navigate):
                     st.markdown(f"**{x['key'].replace('-',' ').title()}** · {x['surface']} / {x['scene']}")
                     st.write(x['reason']);st.caption(f"{x['status']} · {x['rule']}")
             with st.expander('Why this palette?'):
-                st.write(r['ranking']);st.caption(f"Valuable criteria satisfied: {c['valuable']} · optional: {c['optional']}. Equal scores are ties, resolved by stable ID.")
+                st.write(r['ranking']);st.caption(f"Functional task criteria satisfied: {c.get('functional',0)}. Valuable criteria satisfied: {c['valuable']} · optional: {c['optional']}. Equal scores are ties, resolved by stable ID.")
                 for x in c['criteria']:
                     st.write(x['reason']);show_provenance(x['rule'])
                 if c['edits']:st.write('Tracked adaptations:',c['edits'])
@@ -194,6 +210,8 @@ def visualization(session,r):
     if not selected:st.info('Complete a room brief to see selected alternatives.');return
     room=st.selectbox('Viewed room template',ROOM_TYPES,index=ROOM_TYPES.index(viewed_room(session)),format_func=human,key='view-room')
     st.caption('Conceptual illustrations only · no accurate lighting, material performance or physical dimensions are simulated.')
+    accent_wall=st.checkbox('Preview the accent on the end wall',value=False)
+    st.caption('Width goals use main/side walls; depth goals use the accent as an end-wall proposal. Confirm actual placement; the preview is not a dimensional prediction.')
     choices={c['id']:c for c in selected};ids=list(choices)
     for key in ['compare_left','compare_right']:
         if st.session_state.get(key) not in ids:st.session_state.pop(key,None)
@@ -202,7 +220,7 @@ def visualization(session,r):
             cid=st.selectbox('Compare alternative',ids,index=min(i,len(ids)-1),format_func=lambda v:candidate_title(choices[v]),key='compare_left' if i==0 else 'compare_right')
             c=choices[cid]
             surface=st.selectbox('Inspect surface',['wall','ceiling','floor','accent'],format_func=human,key=f'surface-{i}')
-            html(room_svg(c['colors'],c['name'],room,surface,instance=f'compare-{i}'))
+            html(room_svg(c['colors'],c['name'],room,surface,instance=f'compare-{i}',accent_wall=accent_wall))
             html(swatches(c['colors']))
             st.code(c['colors'][surface],language=None)
             st.caption(f"{human(surface)} · {c['id']} · {c['status']} · copy the HEX above")
@@ -238,6 +256,9 @@ def visualization(session,r):
 
 
 def explanation(session,r):
+    with st.expander('Derived requirements, strategies and unresolved checks'):
+        st.json({key:r.get(key,[]) for key in ['observations','requirements','strategies','ranking_notes']},expanded=False)
+        if r.get('review_history'):st.json(r['review_history'],expanded=False)
     page_header('Follow the thinking.','Inspect the facts, competing requirements and actual rule firings behind your alternatives.','Expert explanation')
     summary=reasoning_summary(r)
     html('<div class="reasoning-flow">'+''.join(f'<div class="reason-step"><b>{summary[k]:,}</b><span>{label}</span></div>' for k,label in [('recorded_facts','Recorded answers'),('matched_rules_in_snapshots','Rules matched*'),('fired_rules','Distinct rules fired'),('evaluated','Candidate conclusions'),('rejected','Rejected'),('selected','Selected')])+'</div>')
@@ -323,7 +344,7 @@ def explanation(session,r):
                 try:session.record_review(cid,scene,outcome,ref);st.rerun()
                 except ValueError as exc:st.error(str(exc))
         if session.reviews:st.dataframe(session.reviews,hide_index=True)
-        if st.button('Clear sample records'):session.reviews.clear();st.rerun()
+        if st.button('Clear sample records'):session.clear_reviews();st.rerun()
     left,right=st.columns(2)
     left.download_button('Export complete reasoning · JSON',report_json(r),'colour-reasoning.json','application/json',width='stretch')
     right.download_button('Export complete reasoning · HTML',report_html(r),'colour-reasoning.html','text/html',width='stretch')

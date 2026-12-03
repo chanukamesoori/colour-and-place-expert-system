@@ -1,5 +1,5 @@
 {
-  "version": "1.2",
+  "version": "2.0",
   "status": "implementation specification",
   "fact_scopes": [
     "consultation",
@@ -53,6 +53,10 @@
     "palette_origin": "catalogue/adapted/generated",
     "colour_family_exclusions": "explicit families and scope, user-confirmed, never inferred",
     "sample_check_by_scene": "pending/accepted/rejected",
-    "functional_review": "verified_suitable/unsuitable/unknown/not_applicable"
+    "functional_review": "verified_suitable/unsuitable/unknown/not_applicable",
+    "review_identity": "Stable colour schedule, surface, material/light context and scene; immutable events with active/superseded/reassessment applicability.",
+    "intermediate_inference": "contextual-observation -> design-requirement -> design-strategy -> criterion; each includes authored rule identity.",
+    "criterion_integrity": "Canonical priority, one outcome per candidate/key/surface/scene; preserve duplicate origins without duplicate votes.",
+    "functional_tier": "C06 task-field fit precedes decorative soft preferences; never overrides rejection or mandatory uncertainty."
   }
 }

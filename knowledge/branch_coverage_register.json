@@ -150,10 +150,16 @@
   {
     "id": "B05-R017",
     "family": "MR-004",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "derive-accent-allocation",
+      "evaluate-accent-allocation"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B01-R013",
@@ -210,12 +216,15 @@
   {
     "id": "B03-R013",
     "family": "MR-006",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "surface-proportions"
+      "surface-proportions",
+      "select-accent-allocation"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -306,20 +315,29 @@
   {
     "id": "B05-R012",
     "family": "MR-009",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "derive-spatial-direction",
+      "evaluate-spatial-direction"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B01-R028",
     "family": "MR-010",
     "status": "executable_advisory",
     "rules": [
-      "rendering-independent"
+      "rendering-independent",
+      "rendering-data-action"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -668,10 +686,16 @@
   {
     "id": "B03-R007",
     "family": "MR-017",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "select-material-adjacency-review",
+      "material-review-action"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B10-R007",
@@ -756,10 +780,16 @@
   {
     "id": "B04-R005",
     "family": "MR-019",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "select-material-adjacency-review",
+      "material-review-action"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B05-R011",
@@ -990,10 +1020,15 @@
   {
     "id": "B06-R014",
     "family": "MR-026",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "select-light-surface-strategy"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B07-R016",
@@ -1006,10 +1041,16 @@
   {
     "id": "B11-R008",
     "family": "MR-026",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "observe-limited-daylight",
+      "derive-brightness-support"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B09-R003",
@@ -1022,10 +1063,15 @@
   {
     "id": "B12-R008",
     "family": "MR-026",
-    "status": "deferred",
-    "rules": [],
-    "tests": [],
-    "limitation": "No executable branch link; retained as evidence only. Requires explicit scoped predicates and an inference test before implementation credit."
+    "status": "partial_executable",
+    "rules": [
+      "derive-brightness-support"
+    ],
+    "tests": [
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
+    ],
+    "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B06-R015",
@@ -1256,12 +1302,17 @@
   {
     "id": "B06-R005",
     "family": "MR-034",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "task-focus"
+      "task-focus",
+      "derive-task-restraint",
+      "select-restrained-base",
+      "evaluate-task-field"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -1404,24 +1455,32 @@
   {
     "id": "B01-R019",
     "family": "MR-047",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "wider-room"
+      "wider-room",
+      "derive-spatial-direction",
+      "evaluate-spatial-direction"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B01-R020",
     "family": "MR-048",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "narrower-room"
+      "narrower-room",
+      "derive-spatial-direction",
+      "evaluate-spatial-direction"
     ],
     "tests": [
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -1771,26 +1830,34 @@
     "rules": [
       "ask-spatial_priority",
       "ask-mood_priority",
-      "ask-composition_priority"
+      "ask-composition_priority",
+      "mood-priority-unresolved",
+      "essential-spatial-requirement"
     ],
     "tests": [
       "tests/test_knowledge_completion.py",
       "tests/test_knowledge_completion.py::test_every_new_production_fires",
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
   {
     "id": "B02-R013",
     "family": "MR-088",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "opposite-goals"
+      "opposite-goals",
+      "task-mood-tradeoff",
+      "ask-opposing-goal-revision"
     ],
     "tests": [
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -1985,11 +2052,15 @@
       "ask-retained_wall",
       "ask-retained_ceiling",
       "ask-retained_floor",
-      "ask-retained_accent"
+      "ask-retained_accent",
+      "observe-retained-surface",
+      "ask-retained_scope"
     ],
     "tests": [
       "tests/test_knowledge_completion.py::test_merged_source_links_have_firing_witnesses",
-      "tests/test_rules.py::test_rule_witness"
+      "tests/test_production_coverage.py",
+      "tests/test_rules.py::test_rule_witness",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -2123,13 +2194,17 @@
   {
     "id": "B05-R005",
     "family": "MR-125",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "calm-complementary-allocation"
+      "calm-complementary-allocation",
+      "calm-accent-strategy",
+      "evaluate-calm-complement"
     ],
     "tests": [
       "tests/test_knowledge_completion.py",
-      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
@@ -2556,13 +2631,17 @@
   {
     "id": "B07-R005",
     "family": "MR-172",
-    "status": "executable_advisory",
+    "status": "partial_executable",
     "rules": [
-      "exterior-colour-cast"
+      "exterior-colour-cast",
+      "exterior-context-review",
+      "exterior-review-action"
     ],
     "tests": [
       "tests/test_knowledge_completion.py",
-      "tests/test_knowledge_completion.py::test_every_new_production_fires"
+      "tests/test_knowledge_completion.py::test_every_new_production_fires",
+      "tests/test_production_coverage.py",
+      "tests/test_upgrade.py"
     ],
     "limitation": "Prototype operationalization of the stated trigger; source wording, applicability and professional validation still require review."
   },
