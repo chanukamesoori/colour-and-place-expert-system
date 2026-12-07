@@ -1,0 +1,25 @@
+{
+  "tests": 278,
+  "failures": 0,
+  "errors": 0,
+  "skipped_tests": 0,
+  "test_seconds": 117.167,
+  "productions": 219,
+  "acceptance_scenarios": 34,
+  "families": 240,
+  "coverage": {
+    "partially_implemented": 30,
+    "advisory_only": 52,
+    "not_implemented": 158
+  },
+  "selected": [
+    "B03-P003-Scc8924b9fc595320",
+    "B03-P007-S76ac12c1c376d728",
+    "B03-P008-S21b1ea993cdc28ee"
+  ],
+  "firings": 215563,
+  "candidate_count": 6531,
+  "skipped_question": "retained_material",
+  "unparsed_native_records": 0,
+  "conflict_rejected": 6531
+}

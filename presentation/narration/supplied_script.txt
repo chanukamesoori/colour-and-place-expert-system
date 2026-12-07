@@ -1,0 +1,36 @@
+Hello everyone.
+This is Colour and Place, a classical Expert System developed to assist interior designers in selecting suitable colour combinations for architectural spaces.
+The system is designed with particular attention to Sri Lankan interiors, tropical conditions, and practical design requirements.
+Choosing interior colours involves much more than personal preference.
+Designers must consider natural and artificial lighting, room dimensions, ceiling height, existing materials, furniture, room function, and the atmosphere expected by the client.
+These factors can conflict with one another. For example, a client may prefer dark luxury colours in a small room with limited daylight.
+A simple colour-matching application cannot adequately reason about all these requirements.
+This is why we selected an Expert System approach.
+Our application uses expert knowledge, production rules, and an inference engine to analyze design conditions, resolve conflicts, and recommend alternative solutions.
+We selected CLIPS as our Expert System shell because it supports knowledge representation, forward chaining, rule-based reasoning, agenda management, and conflict resolution.
+The application consists of three main components: a Streamlit user interface, a Python application layer, and the CLIPS inference engine.
+The knowledge base was developed using twelve architectural, colour theory, lighting, and material reference sources.
+It includes knowledge about colour harmony, spatial perception, materials, lighting, accessibility, and Sri Lankan architectural characteristics.
+Now, let's demonstrate the application.
+The consultation begins by identifying the room type and relevant design requirements.
+Unlike a fixed questionnaire, the Expert System dynamically selects questions based on the available information and its reasoning requirements.
+For this demonstration, we are designing a living room with limited natural daylight, existing timber finishes, and a preference for a relaxing tropical atmosphere.
+As information is provided, CLIPS evaluates the relevant facts and activates applicable production rules.
+When information is missing, the system can ask additional questions or explicitly retain uncertainty.
+The system then generates alternative colour arrangements and evaluates them against the client's requirements.
+Here, we can compare recommended palettes, inspect their colour combinations, and view conceptual room visualizations.
+These recommendations are not selected randomly.
+The inference engine considers relevant design requirements, evaluates competing alternatives, and prevents essential constraints from being overridden by aesthetic preferences.
+One important characteristic is conflict resolution.
+For example, when a desired dark palette conflicts with a room's lighting or spatial objectives, the system can evaluate alternative arrangements while preserving important client requirements.
+Another characteristic is explainability.
+The system provides reasons for its recommendations, identifies applicable rules, and distinguishes supported conclusions from information requiring further verification.
+We can also inspect the reasoning trace to observe how facts lead to intermediate conclusions, candidate evaluations, and final recommendations.
+The Knowledge Base Visualizer provides another important feature.
+It displays the relationships between knowledge sources, rule families, executable production rules, and derived conclusions.
+This helps demonstrate the separation between domain knowledge and problem-solving knowledge.
+The system was tested using automated regression tests and thirty-four original acceptance scenarios.
+Its CLIPS inference rules were also exercised through native execution tests.
+These tests verify software behaviour, although professional validation of aesthetic recommendations remains a separate requirement.
+In conclusion, Colour and Place demonstrates how a classical Expert System can support interior design decisions through specialized knowledge, forward chaining, dynamic questioning, conflict resolution, alternative solutions, and explainable recommendations.
+Thank you.

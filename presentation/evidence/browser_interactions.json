@@ -1,0 +1,18 @@
+[
+  {
+    "action": "click",
+    "label": "Restore consultation",
+    "time": 1796301216.7112932
+  },
+  {
+    "action": "click",
+    "label": "Room Visualization",
+    "time": 1796301220.3603897
+  },
+  {
+    "action": "select",
+    "label": "Compare alternative",
+    "value": "Wada \u00b7 008",
+    "time": 1796301241.4357562
+  }
+]

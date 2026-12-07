@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.2",
+  "consultation_id": "presentation-fictional-living-room",
+  "answers": {
+    "room_type": {
+      "key": "room_type",
+      "value": "living_room",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "activity": {
+      "key": "activity",
+      "value": "resting",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "spatial_goal": {
+      "key": "spatial_goal",
+      "value": "higher_and_lower",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "daylight_level": {
+      "key": "daylight_level",
+      "value": "low",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "theme": {
+      "key": "theme",
+      "value": "tropical_natural",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "mood": {
+      "key": "mood",
+      "value": "serene",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "retained_material": {
+      "key": "retained_material",
+      "value": "timber",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    },
+    "spatial_priority": {
+      "key": "spatial_priority",
+      "value": "essential",
+      "status": "known",
+      "provenance": "user",
+      "reference": "",
+      "evidence_state": ""
+    }
+  },
+  "reviews": [],
+  "review_history": [],
+  "material_evidence_history": []
+}

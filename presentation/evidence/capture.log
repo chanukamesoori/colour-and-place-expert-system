@@ -1,0 +1,64 @@
+/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/presentation/capture_browser.py:15: DeprecationWarning: connect() must be used as a context manager: with connect(...) as websocket: ...; alternatively, use websocket = connect(..., legacy=True) to connect directly
+  seq+=1;rid=seq;ws.send(json.dumps(dict(id=rid,method=method,params=params or {})))
+CAPTURED dashboard 13.68 seconds
+CAPTURED consultation 33.67 seconds
+CAPTURED unknown_information 22.75 seconds
+CAPTURED recommendations 35.19 seconds
+CAPTURED room_visualization 15.22 seconds
+CAPTURED palette_comparison 12.03 seconds
+CAPTURED expert_explanation 19.53 seconds
+CAPTURED inference_trace 22.12 seconds
+CAPTURED knowledge_network 24.57 seconds
+CAPTURED rule_details 24.86 seconds
+CAPTURED live_trace 91.65 seconds
+Exception in thread Thread-36 (run):
+Traceback (most recent call last):
+  File "/home/chanuka/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/threading.py", line 1045, in _bootstrap_inner
+    self.run()
+  File "/home/chanuka/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/threading.py", line 982, in run
+    self._target(*self._args, **self._kwargs)
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/presentation/capture_browser.py", line 64, in run
+    with connect(WS,max_size=50_000_000) as rec:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/sync/client.py", line 816, in connect
+    connection = connecter.connect()
+                 ^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/sync/client.py", line 496, in connect
+    connection = self.open_connection(deadline)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/sync/client.py", line 378, in open_connection
+    sock = self.open_socket(deadline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/sync/client.py", line 350, in open_socket
+    sock = socket.create_connection(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/socket.py", line 863, in create_connection
+    raise exceptions[0]
+  File "/home/chanuka/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/socket.py", line 848, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+Traceback (most recent call last):
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/protocol.py", line 584, in parse
+    raise EOFError("unexpected end of stream")
+EOFError: unexpected end of stream
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/presentation/capture_browser.py", line 134, in <module>
+    (P/'evidence'/'browser_failure.txt').write_text(str(js('document.body.innerText')))
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/presentation/capture_browser.py", line 22, in js
+    r=cdp('Runtime.evaluate',dict(expression=s,returnByValue=True,awaitPromise=True))
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/presentation/capture_browser.py", line 15, in cdp
+    seq+=1;rid=seq;ws.send(json.dumps(dict(id=rid,method=method,params=params or {})))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/sync/connection.py", line 491, in send
+    with self.send_context():
+  File "/home/chanuka/.local/share/uv/python/cpython-3.11.18-linux-x86_64-gnu/lib/python3.11/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/chanuka/Desktop/interior design colour assistance/InteriorColour_Codex/.venv/lib/python3.11/site-packages/websockets/sync/connection.py", line 1084, in send_context
+    raise self.close_exc
+websockets.exceptions.ConnectionClosedError: no close frame received or sent

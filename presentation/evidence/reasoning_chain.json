@@ -1,0 +1,414 @@
+[
+  {
+    "order": 26,
+    "rule": "observe-limited-daylight",
+    "phase": "infer",
+    "native": "FIRE    8 observe-limited-daylight: f-109,f-5",
+    "basis": "f-109,f-5",
+    "supporting_facts": [
+      {
+        "fact_id": "109",
+        "record": {
+          "fact_id": 109,
+          "template": "phase",
+          "expression": "(phase (name infer))",
+          "slots": {
+            "name": "infer"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "5",
+        "record": {
+          "fact_id": 5,
+          "template": "input",
+          "consultation-id": "presentation-fictional-living-room",
+          "supplied": "yes",
+          "key": "daylight_level",
+          "scope": "room",
+          "scope-id": "room",
+          "value": "low",
+          "status": "known",
+          "provenance": "user",
+          "reference": ""
+        },
+        "version": 0,
+        "producer": null
+      }
+    ],
+    "changes": [
+      {
+        "operation": "assert",
+        "version": 0,
+        "fact_id": 117,
+        "template": "contextual-observation",
+        "expression": "(contextual-observation (key limited-daylight) (surface room) (value reported) (rule observe-limited-daylight))",
+        "slots": {
+          "key": "limited-daylight",
+          "surface": "room",
+          "value": "reported",
+          "rule": "observe-limited-daylight"
+        },
+        "native_abbreviated": false,
+        "slot_reconstruction": "full native assertion"
+      }
+    ],
+    "activations": [
+      36
+    ]
+  },
+  {
+    "order": 27,
+    "rule": "derive-brightness-support",
+    "phase": "infer",
+    "native": "FIRE    9 derive-brightness-support: f-109,f-117",
+    "basis": "f-109,f-117",
+    "supporting_facts": [
+      {
+        "fact_id": "109",
+        "record": {
+          "fact_id": 109,
+          "template": "phase",
+          "expression": "(phase (name infer))",
+          "slots": {
+            "name": "infer"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "117",
+        "record": {
+          "fact_id": 117,
+          "template": "contextual-observation",
+          "expression": "(contextual-observation (key limited-daylight) (surface room) (value reported) (rule observe-limited-daylight))",
+          "slots": {
+            "key": "limited-daylight",
+            "surface": "room",
+            "value": "reported",
+            "rule": "observe-limited-daylight"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": 26
+      }
+    ],
+    "changes": [
+      {
+        "operation": "assert",
+        "version": 0,
+        "fact_id": 118,
+        "template": "design-requirement",
+        "expression": "(design-requirement (key brightness-support) (criterion-key light-base) (surface room) (scene all) (goal light-surfaces) (priority valuable) (rule derive-brightness-support) (reason \"Reported limited daylight motivates a lighter digital wall/ceiling proposal and lighting review; no actual illuminance or reflectance is inferred.\"))",
+        "slots": {
+          "key": "brightness-support",
+          "criterion-key": "light-base",
+          "surface": "room",
+          "scene": "all",
+          "goal": "light-surfaces",
+          "priority": "valuable",
+          "rule": "derive-brightness-support",
+          "reason": "\"Reported limited daylight motivates a lighter digital wall/ceiling proposal and lighting review; no actual illuminance or reflectance is inferred.\""
+        },
+        "native_abbreviated": false,
+        "slot_reconstruction": "full native assertion"
+      }
+    ],
+    "activations": [
+      37
+    ]
+  },
+  {
+    "order": 28,
+    "rule": "select-light-surface-strategy",
+    "phase": "infer",
+    "native": "FIRE   10 select-light-surface-strategy: f-109,f-118",
+    "basis": "f-109,f-118",
+    "supporting_facts": [
+      {
+        "fact_id": "109",
+        "record": {
+          "fact_id": 109,
+          "template": "phase",
+          "expression": "(phase (name infer))",
+          "slots": {
+            "name": "infer"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "118",
+        "record": {
+          "fact_id": 118,
+          "template": "design-requirement",
+          "expression": "(design-requirement (key brightness-support) (criterion-key light-base) (surface room) (scene all) (goal light-surfaces) (priority valuable) (rule derive-brightness-support) (reason \"Reported limited daylight motivates a lighter digital wall/ceiling proposal and lighting review; no actual illuminance or reflectance is inferred.\"))",
+          "slots": {
+            "key": "brightness-support",
+            "criterion-key": "light-base",
+            "surface": "room",
+            "scene": "all",
+            "goal": "light-surfaces",
+            "priority": "valuable",
+            "rule": "derive-brightness-support",
+            "reason": "\"Reported limited daylight motivates a lighter digital wall/ceiling proposal and lighting review; no actual illuminance or reflectance is inferred.\""
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": 27
+      }
+    ],
+    "changes": [
+      {
+        "operation": "assert",
+        "version": 0,
+        "fact_id": 119,
+        "template": "design-strategy",
+        "expression": "(design-strategy (key light-surfaces) (requirement brightness-support) (surface room) (goal light-wall-and-ceiling) (priority valuable) (rule select-light-surface-strategy))",
+        "slots": {
+          "key": "light-surfaces",
+          "requirement": "brightness-support",
+          "surface": "room",
+          "goal": "light-wall-and-ceiling",
+          "priority": "valuable",
+          "rule": "select-light-surface-strategy"
+        },
+        "native_abbreviated": false,
+        "slot_reconstruction": "full native assertion"
+      }
+    ],
+    "activations": []
+  },
+  {
+    "order": 71876,
+    "rule": "ceiling-light-support",
+    "phase": "evaluate",
+    "native": "FIRE 71842 ceiling-light-support: f-32781,f-119,f-32778,f-77",
+    "basis": "f-32781,f-119,f-32778,f-77",
+    "supporting_facts": [
+      {
+        "fact_id": "32781",
+        "record": {
+          "fact_id": 32781,
+          "template": "phase",
+          "expression": "(phase (name evaluate))",
+          "slots": {
+            "name": "evaluate"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "119",
+        "record": {
+          "fact_id": 119,
+          "template": "design-strategy",
+          "expression": "(design-strategy (key light-surfaces) (requirement brightness-support) (surface room) (goal light-wall-and-ceiling) (priority valuable) (rule select-light-surface-strategy))",
+          "slots": {
+            "key": "light-surfaces",
+            "requirement": "brightness-support",
+            "surface": "room",
+            "goal": "light-wall-and-ceiling",
+            "priority": "valuable",
+            "rule": "select-light-surface-strategy"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": 28
+      },
+      {
+        "fact_id": "32778",
+        "record": {
+          "fact_id": 32778,
+          "template": "swatch",
+          "expression": "(swatch (candidate GEN-003) (surface ceiling) (hex \"#EEE2CC\") (l 90.2896520870363) (c 12.2300409171803) (h 87.7087358741867) (retained no))",
+          "slots": {
+            "candidate": "GEN-003",
+            "surface": "ceiling",
+            "hex": "\"#EEE2CC\"",
+            "l": "90.2896520870363",
+            "c": "12.2300409171803",
+            "h": "87.7087358741867",
+            "retained": "no"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "77",
+        "record": {
+          "fact_id": 77,
+          "template": "parameter",
+          "key": "light-base-min",
+          "value": 65
+        },
+        "version": 0,
+        "producer": null
+      }
+    ],
+    "changes": [
+      {
+        "operation": "assert",
+        "version": 0,
+        "fact_id": 104623,
+        "template": "criterion",
+        "expression": "(criterion (tier preference) (counted no) (candidate GEN-003) (key ceiling-light-support) (surface ceiling) (scene all) (priority valuable) (status satisfied) (rule ceiling-light-support) (reason \"Reported dimness led to a lighter-surface strategy. This ceiling meets or misses the declared digital L* proxy; physical reflectance and light distribution still require review.\"))",
+        "slots": {
+          "tier": "preference",
+          "counted": "no",
+          "candidate": "GEN-003",
+          "key": "ceiling-light-support",
+          "surface": "ceiling",
+          "scene": "all",
+          "priority": "valuable",
+          "status": "satisfied",
+          "rule": "ceiling-light-support",
+          "reason": "\"Reported dimness led to a lighter-surface strategy. This ceiling meets or misses the declared digital L* proxy; physical reflectance and light distribution still require review.\""
+        },
+        "native_abbreviated": false,
+        "slot_reconstruction": "full native assertion"
+      }
+    ],
+    "activations": []
+  },
+  {
+    "order": 52284,
+    "rule": "light-base",
+    "phase": "evaluate",
+    "native": "FIRE 52250 light-base: f-32781,f-32776,f-119,f-32777,f-77",
+    "basis": "f-32781,f-32776,f-119,f-32777,f-77",
+    "supporting_facts": [
+      {
+        "fact_id": "32781",
+        "record": {
+          "fact_id": 32781,
+          "template": "phase",
+          "expression": "(phase (name evaluate))",
+          "slots": {
+            "name": "evaluate"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "32776",
+        "record": {
+          "fact_id": 32776,
+          "template": "candidate",
+          "expression": "(candidate (id GEN-003) (parent GEN-003) (signature \"#D8C7AD|#EEE2CC|#A45F43|#765344\") (seq 6530))",
+          "slots": {
+            "id": "GEN-003",
+            "parent": "GEN-003",
+            "signature": "\"#D8C7AD|#EEE2CC|#A45F43|#765344\"",
+            "seq": "6530"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "119",
+        "record": {
+          "fact_id": 119,
+          "template": "design-strategy",
+          "expression": "(design-strategy (key light-surfaces) (requirement brightness-support) (surface room) (goal light-wall-and-ceiling) (priority valuable) (rule select-light-surface-strategy))",
+          "slots": {
+            "key": "light-surfaces",
+            "requirement": "brightness-support",
+            "surface": "room",
+            "goal": "light-wall-and-ceiling",
+            "priority": "valuable",
+            "rule": "select-light-surface-strategy"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": 28
+      },
+      {
+        "fact_id": "32777",
+        "record": {
+          "fact_id": 32777,
+          "template": "swatch",
+          "expression": "(swatch (candidate GEN-003) (surface wall) (hex \"#D8C7AD\") (l 80.9961527203538) (c 15.2871435631254) (h 83.277163689645) (retained no))",
+          "slots": {
+            "candidate": "GEN-003",
+            "surface": "wall",
+            "hex": "\"#D8C7AD\"",
+            "l": "80.9961527203538",
+            "c": "15.2871435631254",
+            "h": "83.277163689645",
+            "retained": "no"
+          },
+          "native_abbreviated": false,
+          "slot_reconstruction": "full native assertion"
+        },
+        "version": 0,
+        "producer": null
+      },
+      {
+        "fact_id": "77",
+        "record": {
+          "fact_id": 77,
+          "template": "parameter",
+          "key": "light-base-min",
+          "value": 65
+        },
+        "version": 0,
+        "producer": null
+      }
+    ],
+    "changes": [
+      {
+        "operation": "assert",
+        "version": 0,
+        "fact_id": 85031,
+        "template": "criterion",
+        "expression": "(criterion (tier preference) (counted no) (candidate GEN-003) (key light-base) (surface room) (scene all) (priority valuable) (status satisfied) (rule light-base) (reason \"A light digital wall base is a valuable prototype design response to reported dimness; actual lighting and LRV still need review.\"))",
+        "slots": {
+          "tier": "preference",
+          "counted": "no",
+          "candidate": "GEN-003",
+          "key": "light-base",
+          "surface": "room",
+          "scene": "all",
+          "priority": "valuable",
+          "status": "satisfied",
+          "rule": "light-base",
+          "reason": "\"A light digital wall base is a valuable prototype design response to reported dimness; actual lighting and LRV still need review.\""
+        },
+        "native_abbreviated": false,
+        "slot_reconstruction": "full native assertion"
+      }
+    ],
+    "activations": []
+  }
+]

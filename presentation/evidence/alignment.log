@@ -1,0 +1,37 @@
+Matched 528 of 533 words; captions 73
+0 0.0 0.72 Hello everyone.
+1 1.42 10.48 This is Colour and Place, a classical Expert System developed to assist interior desi
+2 11.26 18.86 The system is designed with particular attention to Sri Lankan interiors, tropical co
+3 19.82 23.3 Choosing interior colours involves much more than personal preference.
+4 24.06 35.86 Designers must consider natural and artificial lighting, room dimensions, ceiling hei
+5 36.54 44.46 These factors can conflict with one another. For example, a client may prefer dark lu
+6 45.2 49.72 A simple colour-matching application cannot adequately reason about all these require
+7 50.62 53.3 This is why we selected an Expert System approach.
+8 54.0 64.3 Our application uses expert knowledge, production rules, and an inference engine to a
+9 65.4 76.04 We selected CLIPS as our Expert System shell because it supports knowledge representa
+10 76.94 85.72 The application consists of three main components: a Streamlit user interface, a Pyth
+11 86.42 93.82 The knowledge base was developed using twelve architectural, colour theory, lighting,
+12 94.54 103.82 It includes knowledge about colour harmony, spatial perception, materials, lighting, 
+13 104.82 106.48 Now, let's demonstrate the application.
+14 107.52 111.8 The consultation begins by identifying the room type and relevant design requirements
+15 112.66 120.56 Unlike a fixed questionnaire, the Expert System dynamically selects questions based o
+16 121.42 130.34 For this demonstration, we are designing a living room with limited natural daylight,
+17 131.24 137.36 As information is provided, CLIPS evaluates the relevant facts and activates applicab
+18 138.18 143.72 When information is missing, the system can ask additional questions or explicitly re
+19 144.64 150.18 The system then generates alternative colour arrangements and evaluates them against 
+20 151.22 158.42 Here, we can compare recommended palettes, inspect their colour combinations, and vie
+21 159.28 161.62 These recommendations are not selected randomly.
+22 162.38 172.58 The inference engine considers relevant design requirements, evaluates competing alte
+23 173.48 176.12 One important characteristic is conflict resolution.
+24 177.24 187.98 For example, when a desired dark palette conflicts with a room's lighting or spatial 
+25 189.08 191.32 Another characteristic is explainability.
+26 191.76 201.8 The system provides reasons for its recommendations, identifies applicable rules, and
+27 202.8 211.28 We can also inspect the reasoning trace to observe how facts lead to intermediate con
+28 212.24 215.58 The Knowledge Base Visualizer provides another important feature.
+29 216.26 223.78 It displays the relationships between knowledge sources, rule families, executable pr
+30 224.8 229.66 This helps demonstrate the separation between domain knowledge and problem-solving kn
+31 230.38 236.02 The system was tested using automated regression tests and thirty-four original accep
+32 237.06 241.28 Its CLIPS inference rules were also exercised through native execution tests.
+33 242.12 249.5 These tests verify software behaviour, although professional validation of aesthetic 
+34 250.22 267.14 In conclusion, Colour and Place demonstrates how a classical Expert System can suppor
+35 268.28 268.62 Thank you.

@@ -1,0 +1,3200 @@
+[
+  {
+    "word": "Hello",
+    "start": 0.0,
+    "end": 0.46,
+    "matched": true
+  },
+  {
+    "word": "everyone.",
+    "start": 0.46,
+    "end": 0.72,
+    "matched": true
+  },
+  {
+    "word": "This",
+    "start": 1.42,
+    "end": 1.58,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 1.58,
+    "end": 1.72,
+    "matched": true
+  },
+  {
+    "word": "Colour",
+    "start": 1.72,
+    "end": 1.98,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 1.98,
+    "end": 2.26,
+    "matched": true
+  },
+  {
+    "word": "Place,",
+    "start": 2.26,
+    "end": 2.54,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 3.0,
+    "end": 3.2,
+    "matched": true
+  },
+  {
+    "word": "classical",
+    "start": 3.2,
+    "end": 3.44,
+    "matched": true
+  },
+  {
+    "word": "Expert",
+    "start": 3.44,
+    "end": 3.96,
+    "matched": true
+  },
+  {
+    "word": "System",
+    "start": 3.96,
+    "end": 4.74,
+    "matched": true
+  },
+  {
+    "word": "developed",
+    "start": 4.74,
+    "end": 5.04,
+    "matched": true
+  },
+  {
+    "word": "to",
+    "start": 5.04,
+    "end": 5.38,
+    "matched": true
+  },
+  {
+    "word": "assist",
+    "start": 5.38,
+    "end": 5.6,
+    "matched": true
+  },
+  {
+    "word": "interior",
+    "start": 5.6,
+    "end": 6.22,
+    "matched": true
+  },
+  {
+    "word": "designers",
+    "start": 6.22,
+    "end": 6.64,
+    "matched": true
+  },
+  {
+    "word": "in",
+    "start": 6.64,
+    "end": 7.14,
+    "matched": true
+  },
+  {
+    "word": "selecting",
+    "start": 7.14,
+    "end": 7.44,
+    "matched": true
+  },
+  {
+    "word": "suitable",
+    "start": 7.44,
+    "end": 7.98,
+    "matched": true
+  },
+  {
+    "word": "colour",
+    "start": 7.98,
+    "end": 8.48,
+    "matched": true
+  },
+  {
+    "word": "combinations",
+    "start": 8.48,
+    "end": 8.98,
+    "matched": true
+  },
+  {
+    "word": "for",
+    "start": 8.98,
+    "end": 9.48,
+    "matched": true
+  },
+  {
+    "word": "architectural",
+    "start": 9.48,
+    "end": 9.9,
+    "matched": true
+  },
+  {
+    "word": "spaces.",
+    "start": 9.9,
+    "end": 10.48,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 11.26,
+    "end": 11.56,
+    "matched": true
+  },
+  {
+    "word": "system",
+    "start": 11.56,
+    "end": 11.78,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 11.78,
+    "end": 12.0,
+    "matched": true
+  },
+  {
+    "word": "designed",
+    "start": 12.0,
+    "end": 12.42,
+    "matched": true
+  },
+  {
+    "word": "with",
+    "start": 12.42,
+    "end": 12.72,
+    "matched": true
+  },
+  {
+    "word": "particular",
+    "start": 12.72,
+    "end": 13.16,
+    "matched": true
+  },
+  {
+    "word": "attention",
+    "start": 13.16,
+    "end": 13.76,
+    "matched": true
+  },
+  {
+    "word": "to",
+    "start": 13.76,
+    "end": 14.2,
+    "matched": true
+  },
+  {
+    "word": "Sri",
+    "start": 14.2,
+    "end": 14.36,
+    "matched": true
+  },
+  {
+    "word": "Lankan",
+    "start": 14.36,
+    "end": 14.82,
+    "matched": true
+  },
+  {
+    "word": "interiors,",
+    "start": 14.82,
+    "end": 15.46,
+    "matched": true
+  },
+  {
+    "word": "tropical",
+    "start": 16.0,
+    "end": 16.16,
+    "matched": true
+  },
+  {
+    "word": "conditions,",
+    "start": 16.16,
+    "end": 16.72,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 16.72,
+    "end": 17.58,
+    "matched": true
+  },
+  {
+    "word": "practical",
+    "start": 17.58,
+    "end": 17.9,
+    "matched": true
+  },
+  {
+    "word": "design",
+    "start": 17.9,
+    "end": 18.48,
+    "matched": true
+  },
+  {
+    "word": "requirements.",
+    "start": 18.48,
+    "end": 18.86,
+    "matched": true
+  },
+  {
+    "word": "Choosing",
+    "start": 19.82,
+    "end": 20.08,
+    "matched": true
+  },
+  {
+    "word": "interior",
+    "start": 20.08,
+    "end": 20.5,
+    "matched": true
+  },
+  {
+    "word": "colours",
+    "start": 20.5,
+    "end": 20.96,
+    "matched": true
+  },
+  {
+    "word": "involves",
+    "start": 20.96,
+    "end": 21.4,
+    "matched": true
+  },
+  {
+    "word": "much",
+    "start": 21.4,
+    "end": 21.96,
+    "matched": true
+  },
+  {
+    "word": "more",
+    "start": 21.96,
+    "end": 22.34,
+    "matched": true
+  },
+  {
+    "word": "than",
+    "start": 22.34,
+    "end": 22.52,
+    "matched": true
+  },
+  {
+    "word": "personal",
+    "start": 22.52,
+    "end": 22.76,
+    "matched": true
+  },
+  {
+    "word": "preference.",
+    "start": 22.76,
+    "end": 23.3,
+    "matched": true
+  },
+  {
+    "word": "Designers",
+    "start": 24.06,
+    "end": 24.68,
+    "matched": true
+  },
+  {
+    "word": "must",
+    "start": 24.68,
+    "end": 24.84,
+    "matched": true
+  },
+  {
+    "word": "consider",
+    "start": 24.84,
+    "end": 25.3,
+    "matched": true
+  },
+  {
+    "word": "natural",
+    "start": 25.3,
+    "end": 25.84,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 25.84,
+    "end": 26.3,
+    "matched": true
+  },
+  {
+    "word": "artificial",
+    "start": 26.3,
+    "end": 26.72,
+    "matched": true
+  },
+  {
+    "word": "lighting,",
+    "start": 26.72,
+    "end": 27.22,
+    "matched": true
+  },
+  {
+    "word": "room",
+    "start": 27.78,
+    "end": 27.96,
+    "matched": true
+  },
+  {
+    "word": "dimensions,",
+    "start": 27.96,
+    "end": 28.4,
+    "matched": true
+  },
+  {
+    "word": "ceiling",
+    "start": 29.16,
+    "end": 29.58,
+    "matched": true
+  },
+  {
+    "word": "height,",
+    "start": 29.58,
+    "end": 29.92,
+    "matched": true
+  },
+  {
+    "word": "existing",
+    "start": 29.92,
+    "end": 30.66,
+    "matched": true
+  },
+  {
+    "word": "materials,",
+    "start": 30.66,
+    "end": 31.16,
+    "matched": true
+  },
+  {
+    "word": "furniture,",
+    "start": 31.86,
+    "end": 32.18,
+    "matched": true
+  },
+  {
+    "word": "room",
+    "start": 32.72,
+    "end": 32.98,
+    "matched": true
+  },
+  {
+    "word": "function,",
+    "start": 32.98,
+    "end": 33.3,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 33.3,
+    "end": 34.1,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 34.1,
+    "end": 34.2,
+    "matched": true
+  },
+  {
+    "word": "atmosphere",
+    "start": 34.2,
+    "end": 34.64,
+    "matched": true
+  },
+  {
+    "word": "expected",
+    "start": 34.64,
+    "end": 35.26,
+    "matched": true
+  },
+  {
+    "word": "by",
+    "start": 35.26,
+    "end": 35.56,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 35.56,
+    "end": 35.68,
+    "matched": true
+  },
+  {
+    "word": "client.",
+    "start": 35.68,
+    "end": 35.86,
+    "matched": true
+  },
+  {
+    "word": "These",
+    "start": 36.54,
+    "end": 36.68,
+    "matched": true
+  },
+  {
+    "word": "factors",
+    "start": 36.68,
+    "end": 37.08,
+    "matched": true
+  },
+  {
+    "word": "can",
+    "start": 37.08,
+    "end": 37.44,
+    "matched": true
+  },
+  {
+    "word": "conflict",
+    "start": 37.44,
+    "end": 37.84,
+    "matched": true
+  },
+  {
+    "word": "with",
+    "start": 37.84,
+    "end": 38.12,
+    "matched": true
+  },
+  {
+    "word": "one",
+    "start": 38.12,
+    "end": 38.3,
+    "matched": true
+  },
+  {
+    "word": "another.",
+    "start": 38.3,
+    "end": 38.58,
+    "matched": true
+  },
+  {
+    "word": "For",
+    "start": 39.18,
+    "end": 39.34,
+    "matched": true
+  },
+  {
+    "word": "example,",
+    "start": 39.34,
+    "end": 39.6,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 40.08,
+    "end": 40.22,
+    "matched": true
+  },
+  {
+    "word": "client",
+    "start": 40.22,
+    "end": 40.56,
+    "matched": true
+  },
+  {
+    "word": "may",
+    "start": 40.56,
+    "end": 40.76,
+    "matched": true
+  },
+  {
+    "word": "prefer",
+    "start": 40.76,
+    "end": 41.08,
+    "matched": true
+  },
+  {
+    "word": "dark",
+    "start": 41.08,
+    "end": 41.48,
+    "matched": true
+  },
+  {
+    "word": "luxury",
+    "start": 41.48,
+    "end": 42.1,
+    "matched": true
+  },
+  {
+    "word": "colours",
+    "start": 42.1,
+    "end": 42.44,
+    "matched": true
+  },
+  {
+    "word": "in",
+    "start": 42.44,
+    "end": 42.74,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 42.74,
+    "end": 42.82,
+    "matched": true
+  },
+  {
+    "word": "small",
+    "start": 42.82,
+    "end": 43.08,
+    "matched": true
+  },
+  {
+    "word": "room",
+    "start": 43.08,
+    "end": 43.52,
+    "matched": true
+  },
+  {
+    "word": "with",
+    "start": 43.52,
+    "end": 43.78,
+    "matched": true
+  },
+  {
+    "word": "limited",
+    "start": 43.78,
+    "end": 44.06,
+    "matched": true
+  },
+  {
+    "word": "daylight.",
+    "start": 44.06,
+    "end": 44.46,
+    "matched": true
+  },
+  {
+    "word": "A",
+    "start": 45.2,
+    "end": 45.4,
+    "matched": true
+  },
+  {
+    "word": "simple",
+    "start": 45.4,
+    "end": 45.68,
+    "matched": true
+  },
+  {
+    "word": "colour-matching",
+    "start": 45.68,
+    "end": 46.38,
+    "matched": false
+  },
+  {
+    "word": "application",
+    "start": 46.38,
+    "end": 46.9,
+    "matched": true
+  },
+  {
+    "word": "cannot",
+    "start": 46.9,
+    "end": 47.56,
+    "matched": true
+  },
+  {
+    "word": "adequately",
+    "start": 47.56,
+    "end": 48.22,
+    "matched": true
+  },
+  {
+    "word": "reason",
+    "start": 48.22,
+    "end": 48.78,
+    "matched": true
+  },
+  {
+    "word": "about",
+    "start": 48.78,
+    "end": 49.04,
+    "matched": true
+  },
+  {
+    "word": "all",
+    "start": 49.04,
+    "end": 49.26,
+    "matched": true
+  },
+  {
+    "word": "these",
+    "start": 49.26,
+    "end": 49.4,
+    "matched": true
+  },
+  {
+    "word": "requirements.",
+    "start": 49.4,
+    "end": 49.72,
+    "matched": true
+  },
+  {
+    "word": "This",
+    "start": 50.62,
+    "end": 50.88,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 50.88,
+    "end": 50.98,
+    "matched": true
+  },
+  {
+    "word": "why",
+    "start": 50.98,
+    "end": 51.16,
+    "matched": true
+  },
+  {
+    "word": "we",
+    "start": 51.16,
+    "end": 51.3,
+    "matched": true
+  },
+  {
+    "word": "selected",
+    "start": 51.3,
+    "end": 51.66,
+    "matched": true
+  },
+  {
+    "word": "an",
+    "start": 51.66,
+    "end": 51.96,
+    "matched": true
+  },
+  {
+    "word": "Expert",
+    "start": 51.96,
+    "end": 52.4,
+    "matched": true
+  },
+  {
+    "word": "System",
+    "start": 52.4,
+    "end": 52.92,
+    "matched": true
+  },
+  {
+    "word": "approach.",
+    "start": 52.92,
+    "end": 53.3,
+    "matched": true
+  },
+  {
+    "word": "Our",
+    "start": 54.0,
+    "end": 54.36,
+    "matched": true
+  },
+  {
+    "word": "application",
+    "start": 54.36,
+    "end": 54.68,
+    "matched": true
+  },
+  {
+    "word": "uses",
+    "start": 54.68,
+    "end": 55.32,
+    "matched": true
+  },
+  {
+    "word": "expert",
+    "start": 55.32,
+    "end": 55.68,
+    "matched": true
+  },
+  {
+    "word": "knowledge,",
+    "start": 55.68,
+    "end": 56.34,
+    "matched": true
+  },
+  {
+    "word": "production",
+    "start": 56.34,
+    "end": 57.2,
+    "matched": true
+  },
+  {
+    "word": "rules,",
+    "start": 57.2,
+    "end": 57.46,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 57.46,
+    "end": 58.18,
+    "matched": true
+  },
+  {
+    "word": "an",
+    "start": 58.18,
+    "end": 58.26,
+    "matched": true
+  },
+  {
+    "word": "inference",
+    "start": 58.26,
+    "end": 58.64,
+    "matched": true
+  },
+  {
+    "word": "engine",
+    "start": 58.64,
+    "end": 59.14,
+    "matched": true
+  },
+  {
+    "word": "to",
+    "start": 59.14,
+    "end": 59.42,
+    "matched": true
+  },
+  {
+    "word": "analyze",
+    "start": 59.42,
+    "end": 59.72,
+    "matched": true
+  },
+  {
+    "word": "design",
+    "start": 59.72,
+    "end": 60.14,
+    "matched": true
+  },
+  {
+    "word": "conditions,",
+    "start": 60.14,
+    "end": 60.72,
+    "matched": true
+  },
+  {
+    "word": "resolve",
+    "start": 61.36,
+    "end": 61.62,
+    "matched": true
+  },
+  {
+    "word": "conflicts,",
+    "start": 61.62,
+    "end": 62.2,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 62.2,
+    "end": 62.92,
+    "matched": true
+  },
+  {
+    "word": "recommend",
+    "start": 62.92,
+    "end": 63.22,
+    "matched": true
+  },
+  {
+    "word": "alternative",
+    "start": 63.22,
+    "end": 63.92,
+    "matched": true
+  },
+  {
+    "word": "solutions.",
+    "start": 63.92,
+    "end": 64.3,
+    "matched": true
+  },
+  {
+    "word": "We",
+    "start": 65.4,
+    "end": 65.5,
+    "matched": true
+  },
+  {
+    "word": "selected",
+    "start": 65.5,
+    "end": 65.84,
+    "matched": true
+  },
+  {
+    "word": "CLIPS",
+    "start": 65.84,
+    "end": 66.3,
+    "matched": true
+  },
+  {
+    "word": "as",
+    "start": 66.3,
+    "end": 66.58,
+    "matched": true
+  },
+  {
+    "word": "our",
+    "start": 66.58,
+    "end": 66.7,
+    "matched": true
+  },
+  {
+    "word": "Expert",
+    "start": 66.7,
+    "end": 66.98,
+    "matched": true
+  },
+  {
+    "word": "System",
+    "start": 66.98,
+    "end": 67.7,
+    "matched": true
+  },
+  {
+    "word": "shell",
+    "start": 67.7,
+    "end": 67.94,
+    "matched": true
+  },
+  {
+    "word": "because",
+    "start": 67.94,
+    "end": 68.34,
+    "matched": true
+  },
+  {
+    "word": "it",
+    "start": 68.34,
+    "end": 68.52,
+    "matched": true
+  },
+  {
+    "word": "supports",
+    "start": 68.52,
+    "end": 68.82,
+    "matched": true
+  },
+  {
+    "word": "knowledge",
+    "start": 68.82,
+    "end": 69.28,
+    "matched": true
+  },
+  {
+    "word": "representation,",
+    "start": 69.28,
+    "end": 69.86,
+    "matched": true
+  },
+  {
+    "word": "forward",
+    "start": 70.8,
+    "end": 71.08,
+    "matched": true
+  },
+  {
+    "word": "chaining,",
+    "start": 71.08,
+    "end": 71.62,
+    "matched": true
+  },
+  {
+    "word": "rule-based",
+    "start": 71.62,
+    "end": 72.7,
+    "matched": false
+  },
+  {
+    "word": "reasoning,",
+    "start": 72.7,
+    "end": 73.22,
+    "matched": true
+  },
+  {
+    "word": "agenda",
+    "start": 73.8,
+    "end": 74.02,
+    "matched": true
+  },
+  {
+    "word": "management,",
+    "start": 74.02,
+    "end": 74.5,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 74.5,
+    "end": 75.18,
+    "matched": true
+  },
+  {
+    "word": "conflict",
+    "start": 75.18,
+    "end": 75.64,
+    "matched": true
+  },
+  {
+    "word": "resolution.",
+    "start": 75.64,
+    "end": 76.04,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 76.94,
+    "end": 77.06,
+    "matched": true
+  },
+  {
+    "word": "application",
+    "start": 77.06,
+    "end": 77.44,
+    "matched": true
+  },
+  {
+    "word": "consists",
+    "start": 77.44,
+    "end": 78.04,
+    "matched": true
+  },
+  {
+    "word": "of",
+    "start": 78.04,
+    "end": 78.46,
+    "matched": true
+  },
+  {
+    "word": "three",
+    "start": 78.46,
+    "end": 78.86,
+    "matched": true
+  },
+  {
+    "word": "main",
+    "start": 78.86,
+    "end": 79.14,
+    "matched": true
+  },
+  {
+    "word": "components:",
+    "start": 79.14,
+    "end": 79.62,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 80.58,
+    "end": 80.6,
+    "matched": true
+  },
+  {
+    "word": "Streamlit",
+    "start": 80.6,
+    "end": 81.08,
+    "matched": true
+  },
+  {
+    "word": "user",
+    "start": 81.08,
+    "end": 81.3,
+    "matched": true
+  },
+  {
+    "word": "interface,",
+    "start": 81.3,
+    "end": 81.82,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 82.52,
+    "end": 82.54,
+    "matched": true
+  },
+  {
+    "word": "Python",
+    "start": 82.54,
+    "end": 82.76,
+    "matched": true
+  },
+  {
+    "word": "application",
+    "start": 82.76,
+    "end": 83.28,
+    "matched": true
+  },
+  {
+    "word": "layer,",
+    "start": 83.28,
+    "end": 83.9,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 83.9,
+    "end": 84.42,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 84.42,
+    "end": 84.5,
+    "matched": true
+  },
+  {
+    "word": "CLIPS",
+    "start": 84.5,
+    "end": 84.92,
+    "matched": true
+  },
+  {
+    "word": "inference",
+    "start": 84.92,
+    "end": 85.22,
+    "matched": true
+  },
+  {
+    "word": "engine.",
+    "start": 85.22,
+    "end": 85.72,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 86.42,
+    "end": 86.76,
+    "matched": true
+  },
+  {
+    "word": "knowledge",
+    "start": 86.76,
+    "end": 87.0,
+    "matched": true
+  },
+  {
+    "word": "base",
+    "start": 87.0,
+    "end": 87.32,
+    "matched": true
+  },
+  {
+    "word": "was",
+    "start": 87.32,
+    "end": 87.64,
+    "matched": true
+  },
+  {
+    "word": "developed",
+    "start": 87.64,
+    "end": 87.94,
+    "matched": true
+  },
+  {
+    "word": "using",
+    "start": 87.94,
+    "end": 88.36,
+    "matched": true
+  },
+  {
+    "word": "twelve",
+    "start": 88.36,
+    "end": 88.88,
+    "matched": true
+  },
+  {
+    "word": "architectural,",
+    "start": 88.88,
+    "end": 89.58,
+    "matched": true
+  },
+  {
+    "word": "colour",
+    "start": 90.24,
+    "end": 90.46,
+    "matched": true
+  },
+  {
+    "word": "theory,",
+    "start": 90.46,
+    "end": 90.96,
+    "matched": true
+  },
+  {
+    "word": "lighting,",
+    "start": 91.4,
+    "end": 91.66,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 91.66,
+    "end": 92.34,
+    "matched": true
+  },
+  {
+    "word": "material",
+    "start": 92.34,
+    "end": 92.68,
+    "matched": true
+  },
+  {
+    "word": "reference",
+    "start": 92.68,
+    "end": 93.12,
+    "matched": true
+  },
+  {
+    "word": "sources.",
+    "start": 93.12,
+    "end": 93.82,
+    "matched": true
+  },
+  {
+    "word": "It",
+    "start": 94.54,
+    "end": 94.64,
+    "matched": true
+  },
+  {
+    "word": "includes",
+    "start": 94.64,
+    "end": 94.88,
+    "matched": true
+  },
+  {
+    "word": "knowledge",
+    "start": 94.88,
+    "end": 95.34,
+    "matched": true
+  },
+  {
+    "word": "about",
+    "start": 95.34,
+    "end": 95.78,
+    "matched": true
+  },
+  {
+    "word": "colour",
+    "start": 95.78,
+    "end": 96.16,
+    "matched": true
+  },
+  {
+    "word": "harmony,",
+    "start": 96.16,
+    "end": 96.62,
+    "matched": true
+  },
+  {
+    "word": "spatial",
+    "start": 97.1,
+    "end": 97.34,
+    "matched": true
+  },
+  {
+    "word": "perception,",
+    "start": 97.34,
+    "end": 97.84,
+    "matched": true
+  },
+  {
+    "word": "materials,",
+    "start": 98.48,
+    "end": 98.82,
+    "matched": true
+  },
+  {
+    "word": "lighting,",
+    "start": 99.58,
+    "end": 100.06,
+    "matched": true
+  },
+  {
+    "word": "accessibility,",
+    "start": 100.62,
+    "end": 100.94,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 100.94,
+    "end": 101.98,
+    "matched": true
+  },
+  {
+    "word": "Sri",
+    "start": 101.98,
+    "end": 102.16,
+    "matched": true
+  },
+  {
+    "word": "Lankan",
+    "start": 102.16,
+    "end": 102.68,
+    "matched": true
+  },
+  {
+    "word": "architectural",
+    "start": 102.68,
+    "end": 103.22,
+    "matched": true
+  },
+  {
+    "word": "characteristics.",
+    "start": 103.22,
+    "end": 103.82,
+    "matched": true
+  },
+  {
+    "word": "Now,",
+    "start": 104.82,
+    "end": 104.96,
+    "matched": true
+  },
+  {
+    "word": "let's",
+    "start": 105.34,
+    "end": 105.58,
+    "matched": true
+  },
+  {
+    "word": "demonstrate",
+    "start": 105.58,
+    "end": 105.94,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 105.94,
+    "end": 106.24,
+    "matched": true
+  },
+  {
+    "word": "application.",
+    "start": 106.24,
+    "end": 106.48,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 107.52,
+    "end": 107.6,
+    "matched": true
+  },
+  {
+    "word": "consultation",
+    "start": 107.6,
+    "end": 107.86,
+    "matched": true
+  },
+  {
+    "word": "begins",
+    "start": 107.86,
+    "end": 108.5,
+    "matched": true
+  },
+  {
+    "word": "by",
+    "start": 108.5,
+    "end": 108.9,
+    "matched": true
+  },
+  {
+    "word": "identifying",
+    "start": 108.9,
+    "end": 109.24,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 109.24,
+    "end": 109.78,
+    "matched": true
+  },
+  {
+    "word": "room",
+    "start": 109.78,
+    "end": 109.98,
+    "matched": true
+  },
+  {
+    "word": "type",
+    "start": 109.98,
+    "end": 110.34,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 110.34,
+    "end": 110.64,
+    "matched": true
+  },
+  {
+    "word": "relevant",
+    "start": 110.64,
+    "end": 110.92,
+    "matched": true
+  },
+  {
+    "word": "design",
+    "start": 110.92,
+    "end": 111.38,
+    "matched": true
+  },
+  {
+    "word": "requirements.",
+    "start": 111.38,
+    "end": 111.8,
+    "matched": true
+  },
+  {
+    "word": "Unlike",
+    "start": 112.66,
+    "end": 113.04,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 113.04,
+    "end": 113.22,
+    "matched": true
+  },
+  {
+    "word": "fixed",
+    "start": 113.22,
+    "end": 113.5,
+    "matched": true
+  },
+  {
+    "word": "questionnaire,",
+    "start": 113.5,
+    "end": 114.04,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 114.7,
+    "end": 114.8,
+    "matched": true
+  },
+  {
+    "word": "Expert",
+    "start": 114.8,
+    "end": 115.12,
+    "matched": true
+  },
+  {
+    "word": "System",
+    "start": 115.12,
+    "end": 115.64,
+    "matched": true
+  },
+  {
+    "word": "dynamically",
+    "start": 115.64,
+    "end": 116.14,
+    "matched": true
+  },
+  {
+    "word": "selects",
+    "start": 116.14,
+    "end": 116.8,
+    "matched": true
+  },
+  {
+    "word": "questions",
+    "start": 116.8,
+    "end": 117.44,
+    "matched": true
+  },
+  {
+    "word": "based",
+    "start": 117.44,
+    "end": 117.8,
+    "matched": true
+  },
+  {
+    "word": "on",
+    "start": 117.8,
+    "end": 118.1,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 118.1,
+    "end": 118.2,
+    "matched": true
+  },
+  {
+    "word": "available",
+    "start": 118.2,
+    "end": 118.54,
+    "matched": true
+  },
+  {
+    "word": "information",
+    "start": 118.54,
+    "end": 119.08,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 119.08,
+    "end": 119.66,
+    "matched": true
+  },
+  {
+    "word": "its",
+    "start": 119.66,
+    "end": 119.78,
+    "matched": true
+  },
+  {
+    "word": "reasoning",
+    "start": 119.78,
+    "end": 120.18,
+    "matched": true
+  },
+  {
+    "word": "requirements.",
+    "start": 120.18,
+    "end": 120.56,
+    "matched": true
+  },
+  {
+    "word": "For",
+    "start": 121.42,
+    "end": 121.62,
+    "matched": true
+  },
+  {
+    "word": "this",
+    "start": 121.62,
+    "end": 121.74,
+    "matched": true
+  },
+  {
+    "word": "demonstration,",
+    "start": 121.74,
+    "end": 122.1,
+    "matched": true
+  },
+  {
+    "word": "we",
+    "start": 122.9,
+    "end": 123.06,
+    "matched": true
+  },
+  {
+    "word": "are",
+    "start": 123.06,
+    "end": 123.16,
+    "matched": true
+  },
+  {
+    "word": "designing",
+    "start": 123.16,
+    "end": 123.48,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 123.48,
+    "end": 123.72,
+    "matched": true
+  },
+  {
+    "word": "living",
+    "start": 123.72,
+    "end": 124.0,
+    "matched": true
+  },
+  {
+    "word": "room",
+    "start": 124.0,
+    "end": 124.3,
+    "matched": true
+  },
+  {
+    "word": "with",
+    "start": 124.3,
+    "end": 124.52,
+    "matched": true
+  },
+  {
+    "word": "limited",
+    "start": 124.52,
+    "end": 124.86,
+    "matched": true
+  },
+  {
+    "word": "natural",
+    "start": 124.86,
+    "end": 125.4,
+    "matched": true
+  },
+  {
+    "word": "daylight,",
+    "start": 125.4,
+    "end": 125.74,
+    "matched": true
+  },
+  {
+    "word": "existing",
+    "start": 126.32,
+    "end": 126.66,
+    "matched": true
+  },
+  {
+    "word": "timber",
+    "start": 126.66,
+    "end": 127.06,
+    "matched": true
+  },
+  {
+    "word": "finishes,",
+    "start": 127.06,
+    "end": 127.42,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 127.42,
+    "end": 128.1,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 128.1,
+    "end": 128.2,
+    "matched": true
+  },
+  {
+    "word": "preference",
+    "start": 128.2,
+    "end": 128.5,
+    "matched": true
+  },
+  {
+    "word": "for",
+    "start": 128.5,
+    "end": 128.88,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 128.88,
+    "end": 129.0,
+    "matched": true
+  },
+  {
+    "word": "relaxing",
+    "start": 129.0,
+    "end": 129.4,
+    "matched": true
+  },
+  {
+    "word": "tropical",
+    "start": 129.4,
+    "end": 129.8,
+    "matched": true
+  },
+  {
+    "word": "atmosphere.",
+    "start": 129.8,
+    "end": 130.34,
+    "matched": true
+  },
+  {
+    "word": "As",
+    "start": 131.24,
+    "end": 131.44,
+    "matched": true
+  },
+  {
+    "word": "information",
+    "start": 131.44,
+    "end": 131.68,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 131.68,
+    "end": 132.1,
+    "matched": true
+  },
+  {
+    "word": "provided,",
+    "start": 132.1,
+    "end": 132.52,
+    "matched": true
+  },
+  {
+    "word": "CLIPS",
+    "start": 133.06,
+    "end": 133.4,
+    "matched": true
+  },
+  {
+    "word": "evaluates",
+    "start": 133.4,
+    "end": 133.84,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 133.84,
+    "end": 134.3,
+    "matched": true
+  },
+  {
+    "word": "relevant",
+    "start": 134.3,
+    "end": 134.56,
+    "matched": true
+  },
+  {
+    "word": "facts",
+    "start": 134.56,
+    "end": 134.96,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 134.96,
+    "end": 135.48,
+    "matched": true
+  },
+  {
+    "word": "activates",
+    "start": 135.48,
+    "end": 136.0,
+    "matched": true
+  },
+  {
+    "word": "applicable",
+    "start": 136.0,
+    "end": 136.46,
+    "matched": true
+  },
+  {
+    "word": "production",
+    "start": 136.46,
+    "end": 137.0,
+    "matched": true
+  },
+  {
+    "word": "rules.",
+    "start": 137.0,
+    "end": 137.36,
+    "matched": true
+  },
+  {
+    "word": "When",
+    "start": 138.18,
+    "end": 138.42,
+    "matched": true
+  },
+  {
+    "word": "information",
+    "start": 138.42,
+    "end": 138.72,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 138.72,
+    "end": 139.08,
+    "matched": true
+  },
+  {
+    "word": "missing,",
+    "start": 139.08,
+    "end": 139.4,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 139.86,
+    "end": 140.02,
+    "matched": true
+  },
+  {
+    "word": "system",
+    "start": 140.02,
+    "end": 140.3,
+    "matched": true
+  },
+  {
+    "word": "can",
+    "start": 140.3,
+    "end": 140.52,
+    "matched": true
+  },
+  {
+    "word": "ask",
+    "start": 140.52,
+    "end": 140.78,
+    "matched": true
+  },
+  {
+    "word": "additional",
+    "start": 140.78,
+    "end": 141.08,
+    "matched": true
+  },
+  {
+    "word": "questions",
+    "start": 141.08,
+    "end": 141.68,
+    "matched": true
+  },
+  {
+    "word": "or",
+    "start": 141.68,
+    "end": 142.14,
+    "matched": true
+  },
+  {
+    "word": "explicitly",
+    "start": 142.14,
+    "end": 142.68,
+    "matched": true
+  },
+  {
+    "word": "retain",
+    "start": 142.68,
+    "end": 143.18,
+    "matched": true
+  },
+  {
+    "word": "uncertainty.",
+    "start": 143.18,
+    "end": 143.72,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 144.64,
+    "end": 144.74,
+    "matched": true
+  },
+  {
+    "word": "system",
+    "start": 144.74,
+    "end": 145.04,
+    "matched": true
+  },
+  {
+    "word": "then",
+    "start": 145.04,
+    "end": 145.32,
+    "matched": true
+  },
+  {
+    "word": "generates",
+    "start": 145.32,
+    "end": 145.84,
+    "matched": true
+  },
+  {
+    "word": "alternative",
+    "start": 145.84,
+    "end": 146.42,
+    "matched": true
+  },
+  {
+    "word": "colour",
+    "start": 146.42,
+    "end": 146.9,
+    "matched": true
+  },
+  {
+    "word": "arrangements",
+    "start": 146.9,
+    "end": 147.4,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 147.4,
+    "end": 148.2,
+    "matched": true
+  },
+  {
+    "word": "evaluates",
+    "start": 148.2,
+    "end": 148.52,
+    "matched": true
+  },
+  {
+    "word": "them",
+    "start": 148.52,
+    "end": 149.0,
+    "matched": true
+  },
+  {
+    "word": "against",
+    "start": 149.0,
+    "end": 149.26,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 149.26,
+    "end": 149.46,
+    "matched": true
+  },
+  {
+    "word": "client's",
+    "start": 149.46,
+    "end": 149.9,
+    "matched": true
+  },
+  {
+    "word": "requirements.",
+    "start": 149.9,
+    "end": 150.18,
+    "matched": true
+  },
+  {
+    "word": "Here,",
+    "start": 151.22,
+    "end": 151.44,
+    "matched": true
+  },
+  {
+    "word": "we",
+    "start": 151.68,
+    "end": 151.98,
+    "matched": true
+  },
+  {
+    "word": "can",
+    "start": 151.98,
+    "end": 152.14,
+    "matched": true
+  },
+  {
+    "word": "compare",
+    "start": 152.14,
+    "end": 152.56,
+    "matched": true
+  },
+  {
+    "word": "recommended",
+    "start": 152.56,
+    "end": 153.2,
+    "matched": true
+  },
+  {
+    "word": "palettes,",
+    "start": 153.2,
+    "end": 153.78,
+    "matched": true
+  },
+  {
+    "word": "inspect",
+    "start": 154.22,
+    "end": 154.5,
+    "matched": true
+  },
+  {
+    "word": "their",
+    "start": 154.5,
+    "end": 154.82,
+    "matched": true
+  },
+  {
+    "word": "colour",
+    "start": 154.82,
+    "end": 155.08,
+    "matched": true
+  },
+  {
+    "word": "combinations,",
+    "start": 155.08,
+    "end": 155.52,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 155.52,
+    "end": 156.44,
+    "matched": true
+  },
+  {
+    "word": "view",
+    "start": 156.44,
+    "end": 156.66,
+    "matched": true
+  },
+  {
+    "word": "conceptual",
+    "start": 156.66,
+    "end": 157.16,
+    "matched": true
+  },
+  {
+    "word": "room",
+    "start": 157.16,
+    "end": 157.66,
+    "matched": true
+  },
+  {
+    "word": "visualizations.",
+    "start": 157.66,
+    "end": 158.42,
+    "matched": true
+  },
+  {
+    "word": "These",
+    "start": 159.28,
+    "end": 159.5,
+    "matched": true
+  },
+  {
+    "word": "recommendations",
+    "start": 159.5,
+    "end": 159.84,
+    "matched": true
+  },
+  {
+    "word": "are",
+    "start": 159.84,
+    "end": 160.54,
+    "matched": true
+  },
+  {
+    "word": "not",
+    "start": 160.54,
+    "end": 160.68,
+    "matched": true
+  },
+  {
+    "word": "selected",
+    "start": 160.68,
+    "end": 161.08,
+    "matched": true
+  },
+  {
+    "word": "randomly.",
+    "start": 161.08,
+    "end": 161.62,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 162.38,
+    "end": 162.58,
+    "matched": true
+  },
+  {
+    "word": "inference",
+    "start": 162.58,
+    "end": 162.92,
+    "matched": true
+  },
+  {
+    "word": "engine",
+    "start": 162.92,
+    "end": 163.26,
+    "matched": true
+  },
+  {
+    "word": "considers",
+    "start": 163.26,
+    "end": 163.78,
+    "matched": true
+  },
+  {
+    "word": "relevant",
+    "start": 163.78,
+    "end": 164.4,
+    "matched": true
+  },
+  {
+    "word": "design",
+    "start": 164.4,
+    "end": 164.82,
+    "matched": true
+  },
+  {
+    "word": "requirements,",
+    "start": 164.82,
+    "end": 165.3,
+    "matched": true
+  },
+  {
+    "word": "evaluates",
+    "start": 166.5,
+    "end": 166.5,
+    "matched": true
+  },
+  {
+    "word": "competing",
+    "start": 166.5,
+    "end": 167.1,
+    "matched": true
+  },
+  {
+    "word": "alternatives,",
+    "start": 167.1,
+    "end": 167.52,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 168.18,
+    "end": 168.62,
+    "matched": true
+  },
+  {
+    "word": "prevents",
+    "start": 168.62,
+    "end": 168.84,
+    "matched": true
+  },
+  {
+    "word": "essential",
+    "start": 168.84,
+    "end": 169.18,
+    "matched": true
+  },
+  {
+    "word": "constraints",
+    "start": 169.18,
+    "end": 169.96,
+    "matched": true
+  },
+  {
+    "word": "from",
+    "start": 169.96,
+    "end": 170.48,
+    "matched": true
+  },
+  {
+    "word": "being",
+    "start": 170.48,
+    "end": 170.7,
+    "matched": true
+  },
+  {
+    "word": "overridden",
+    "start": 170.7,
+    "end": 171.46,
+    "matched": true
+  },
+  {
+    "word": "by",
+    "start": 171.46,
+    "end": 171.68,
+    "matched": true
+  },
+  {
+    "word": "aesthetic",
+    "start": 171.68,
+    "end": 171.94,
+    "matched": true
+  },
+  {
+    "word": "preferences.",
+    "start": 171.94,
+    "end": 172.58,
+    "matched": true
+  },
+  {
+    "word": "One",
+    "start": 173.48,
+    "end": 173.62,
+    "matched": true
+  },
+  {
+    "word": "important",
+    "start": 173.62,
+    "end": 174.02,
+    "matched": true
+  },
+  {
+    "word": "characteristic",
+    "start": 174.02,
+    "end": 174.44,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 174.44,
+    "end": 175.12,
+    "matched": true
+  },
+  {
+    "word": "conflict",
+    "start": 175.12,
+    "end": 175.56,
+    "matched": true
+  },
+  {
+    "word": "resolution.",
+    "start": 175.56,
+    "end": 176.12,
+    "matched": true
+  },
+  {
+    "word": "For",
+    "start": 177.24,
+    "end": 177.36,
+    "matched": true
+  },
+  {
+    "word": "example,",
+    "start": 177.36,
+    "end": 177.62,
+    "matched": true
+  },
+  {
+    "word": "when",
+    "start": 178.08,
+    "end": 178.36,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 178.36,
+    "end": 178.44,
+    "matched": true
+  },
+  {
+    "word": "desired",
+    "start": 178.44,
+    "end": 178.86,
+    "matched": true
+  },
+  {
+    "word": "dark",
+    "start": 178.86,
+    "end": 179.3,
+    "matched": true
+  },
+  {
+    "word": "palette",
+    "start": 179.3,
+    "end": 179.86,
+    "matched": true
+  },
+  {
+    "word": "conflicts",
+    "start": 179.86,
+    "end": 180.04,
+    "matched": true
+  },
+  {
+    "word": "with",
+    "start": 180.04,
+    "end": 180.58,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 180.58,
+    "end": 180.62,
+    "matched": true
+  },
+  {
+    "word": "room's",
+    "start": 180.62,
+    "end": 181.06,
+    "matched": true
+  },
+  {
+    "word": "lighting",
+    "start": 181.06,
+    "end": 181.3,
+    "matched": true
+  },
+  {
+    "word": "or",
+    "start": 181.3,
+    "end": 181.8,
+    "matched": true
+  },
+  {
+    "word": "spatial",
+    "start": 181.8,
+    "end": 182.1,
+    "matched": true
+  },
+  {
+    "word": "objectives,",
+    "start": 182.1,
+    "end": 182.68,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 183.42,
+    "end": 183.58,
+    "matched": true
+  },
+  {
+    "word": "system",
+    "start": 183.58,
+    "end": 183.88,
+    "matched": true
+  },
+  {
+    "word": "can",
+    "start": 183.88,
+    "end": 184.1,
+    "matched": true
+  },
+  {
+    "word": "evaluate",
+    "start": 184.1,
+    "end": 184.46,
+    "matched": true
+  },
+  {
+    "word": "alternative",
+    "start": 184.46,
+    "end": 185.16,
+    "matched": true
+  },
+  {
+    "word": "arrangements",
+    "start": 185.16,
+    "end": 185.68,
+    "matched": true
+  },
+  {
+    "word": "while",
+    "start": 185.68,
+    "end": 186.24,
+    "matched": true
+  },
+  {
+    "word": "preserving",
+    "start": 186.24,
+    "end": 186.62,
+    "matched": true
+  },
+  {
+    "word": "important",
+    "start": 186.62,
+    "end": 187.1,
+    "matched": true
+  },
+  {
+    "word": "client",
+    "start": 187.1,
+    "end": 187.68,
+    "matched": true
+  },
+  {
+    "word": "requirements.",
+    "start": 187.68,
+    "end": 187.98,
+    "matched": true
+  },
+  {
+    "word": "Another",
+    "start": 189.08,
+    "end": 189.32,
+    "matched": true
+  },
+  {
+    "word": "characteristic",
+    "start": 189.32,
+    "end": 189.78,
+    "matched": true
+  },
+  {
+    "word": "is",
+    "start": 189.78,
+    "end": 190.4,
+    "matched": true
+  },
+  {
+    "word": "explainability.",
+    "start": 190.4,
+    "end": 191.32,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 191.76,
+    "end": 191.92,
+    "matched": true
+  },
+  {
+    "word": "system",
+    "start": 191.92,
+    "end": 192.2,
+    "matched": true
+  },
+  {
+    "word": "provides",
+    "start": 192.2,
+    "end": 192.6,
+    "matched": true
+  },
+  {
+    "word": "reasons",
+    "start": 192.6,
+    "end": 193.18,
+    "matched": true
+  },
+  {
+    "word": "for",
+    "start": 193.18,
+    "end": 193.56,
+    "matched": true
+  },
+  {
+    "word": "its",
+    "start": 193.56,
+    "end": 193.68,
+    "matched": true
+  },
+  {
+    "word": "recommendations,",
+    "start": 193.68,
+    "end": 194.06,
+    "matched": true
+  },
+  {
+    "word": "identifies",
+    "start": 195.1,
+    "end": 195.3,
+    "matched": true
+  },
+  {
+    "word": "applicable",
+    "start": 195.3,
+    "end": 195.98,
+    "matched": true
+  },
+  {
+    "word": "rules,",
+    "start": 195.98,
+    "end": 196.46,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 196.74,
+    "end": 197.22,
+    "matched": true
+  },
+  {
+    "word": "distinguishes",
+    "start": 197.22,
+    "end": 197.7,
+    "matched": true
+  },
+  {
+    "word": "supported",
+    "start": 197.7,
+    "end": 198.42,
+    "matched": true
+  },
+  {
+    "word": "conclusions",
+    "start": 198.42,
+    "end": 198.88,
+    "matched": true
+  },
+  {
+    "word": "from",
+    "start": 198.88,
+    "end": 199.54,
+    "matched": true
+  },
+  {
+    "word": "information",
+    "start": 199.54,
+    "end": 200.1,
+    "matched": true
+  },
+  {
+    "word": "requiring",
+    "start": 200.1,
+    "end": 200.58,
+    "matched": true
+  },
+  {
+    "word": "further",
+    "start": 200.58,
+    "end": 201.2,
+    "matched": true
+  },
+  {
+    "word": "verification.",
+    "start": 201.2,
+    "end": 201.8,
+    "matched": true
+  },
+  {
+    "word": "We",
+    "start": 202.8,
+    "end": 202.9,
+    "matched": true
+  },
+  {
+    "word": "can",
+    "start": 202.9,
+    "end": 203.02,
+    "matched": true
+  },
+  {
+    "word": "also",
+    "start": 203.02,
+    "end": 203.22,
+    "matched": true
+  },
+  {
+    "word": "inspect",
+    "start": 203.22,
+    "end": 203.66,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 203.66,
+    "end": 203.94,
+    "matched": true
+  },
+  {
+    "word": "reasoning",
+    "start": 203.94,
+    "end": 204.3,
+    "matched": true
+  },
+  {
+    "word": "trace",
+    "start": 204.3,
+    "end": 204.66,
+    "matched": true
+  },
+  {
+    "word": "to",
+    "start": 204.66,
+    "end": 205.0,
+    "matched": true
+  },
+  {
+    "word": "observe",
+    "start": 205.0,
+    "end": 205.16,
+    "matched": true
+  },
+  {
+    "word": "how",
+    "start": 205.16,
+    "end": 205.66,
+    "matched": true
+  },
+  {
+    "word": "facts",
+    "start": 205.66,
+    "end": 205.98,
+    "matched": true
+  },
+  {
+    "word": "lead",
+    "start": 205.98,
+    "end": 206.46,
+    "matched": true
+  },
+  {
+    "word": "to",
+    "start": 206.46,
+    "end": 206.66,
+    "matched": true
+  },
+  {
+    "word": "intermediate",
+    "start": 206.66,
+    "end": 207.22,
+    "matched": true
+  },
+  {
+    "word": "conclusions,",
+    "start": 207.22,
+    "end": 207.7,
+    "matched": true
+  },
+  {
+    "word": "candidate",
+    "start": 208.54,
+    "end": 208.94,
+    "matched": true
+  },
+  {
+    "word": "evaluations,",
+    "start": 208.94,
+    "end": 209.32,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 210.38,
+    "end": 210.48,
+    "matched": true
+  },
+  {
+    "word": "final",
+    "start": 210.48,
+    "end": 210.72,
+    "matched": true
+  },
+  {
+    "word": "recommendations.",
+    "start": 210.72,
+    "end": 211.28,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 212.24,
+    "end": 212.32,
+    "matched": true
+  },
+  {
+    "word": "Knowledge",
+    "start": 212.32,
+    "end": 212.56,
+    "matched": true
+  },
+  {
+    "word": "Base",
+    "start": 212.56,
+    "end": 212.94,
+    "matched": false
+  },
+  {
+    "word": "Visualizer",
+    "start": 212.94,
+    "end": 213.76,
+    "matched": true
+  },
+  {
+    "word": "provides",
+    "start": 213.76,
+    "end": 214.06,
+    "matched": true
+  },
+  {
+    "word": "another",
+    "start": 214.06,
+    "end": 214.6,
+    "matched": true
+  },
+  {
+    "word": "important",
+    "start": 214.6,
+    "end": 214.96,
+    "matched": true
+  },
+  {
+    "word": "feature.",
+    "start": 214.96,
+    "end": 215.58,
+    "matched": true
+  },
+  {
+    "word": "It",
+    "start": 216.26,
+    "end": 216.4,
+    "matched": true
+  },
+  {
+    "word": "displays",
+    "start": 216.4,
+    "end": 216.74,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 216.74,
+    "end": 217.08,
+    "matched": true
+  },
+  {
+    "word": "relationships",
+    "start": 217.08,
+    "end": 217.6,
+    "matched": true
+  },
+  {
+    "word": "between",
+    "start": 217.6,
+    "end": 218.16,
+    "matched": true
+  },
+  {
+    "word": "knowledge",
+    "start": 218.16,
+    "end": 218.48,
+    "matched": true
+  },
+  {
+    "word": "sources,",
+    "start": 218.48,
+    "end": 218.96,
+    "matched": true
+  },
+  {
+    "word": "rule",
+    "start": 219.66,
+    "end": 219.74,
+    "matched": true
+  },
+  {
+    "word": "families,",
+    "start": 219.74,
+    "end": 220.24,
+    "matched": true
+  },
+  {
+    "word": "executable",
+    "start": 220.88,
+    "end": 221.36,
+    "matched": true
+  },
+  {
+    "word": "production",
+    "start": 221.36,
+    "end": 221.9,
+    "matched": true
+  },
+  {
+    "word": "rules,",
+    "start": 221.9,
+    "end": 222.38,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 222.86,
+    "end": 223.08,
+    "matched": true
+  },
+  {
+    "word": "derived",
+    "start": 223.08,
+    "end": 223.38,
+    "matched": true
+  },
+  {
+    "word": "conclusions.",
+    "start": 223.38,
+    "end": 223.78,
+    "matched": true
+  },
+  {
+    "word": "This",
+    "start": 224.8,
+    "end": 224.98,
+    "matched": true
+  },
+  {
+    "word": "helps",
+    "start": 224.98,
+    "end": 225.2,
+    "matched": true
+  },
+  {
+    "word": "demonstrate",
+    "start": 225.2,
+    "end": 225.48,
+    "matched": true
+  },
+  {
+    "word": "the",
+    "start": 225.48,
+    "end": 225.48,
+    "matched": true
+  },
+  {
+    "word": "separation",
+    "start": 225.48,
+    "end": 226.62,
+    "matched": true
+  },
+  {
+    "word": "between",
+    "start": 226.62,
+    "end": 227.06,
+    "matched": true
+  },
+  {
+    "word": "domain",
+    "start": 227.06,
+    "end": 227.46,
+    "matched": true
+  },
+  {
+    "word": "knowledge",
+    "start": 227.46,
+    "end": 227.96,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 227.96,
+    "end": 228.42,
+    "matched": true
+  },
+  {
+    "word": "problem-solving",
+    "start": 228.42,
+    "end": 229.22,
+    "matched": false
+  },
+  {
+    "word": "knowledge.",
+    "start": 229.22,
+    "end": 229.66,
+    "matched": true
+  },
+  {
+    "word": "The",
+    "start": 230.38,
+    "end": 230.52,
+    "matched": true
+  },
+  {
+    "word": "system",
+    "start": 230.52,
+    "end": 230.76,
+    "matched": true
+  },
+  {
+    "word": "was",
+    "start": 230.76,
+    "end": 230.98,
+    "matched": true
+  },
+  {
+    "word": "tested",
+    "start": 230.98,
+    "end": 231.22,
+    "matched": true
+  },
+  {
+    "word": "using",
+    "start": 231.22,
+    "end": 231.74,
+    "matched": true
+  },
+  {
+    "word": "automated",
+    "start": 231.74,
+    "end": 232.2,
+    "matched": true
+  },
+  {
+    "word": "regression",
+    "start": 232.2,
+    "end": 232.74,
+    "matched": true
+  },
+  {
+    "word": "tests",
+    "start": 232.74,
+    "end": 233.4,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 233.4,
+    "end": 233.7,
+    "matched": true
+  },
+  {
+    "word": "thirty-four",
+    "start": 233.7,
+    "end": 234.18,
+    "matched": true
+  },
+  {
+    "word": "original",
+    "start": 234.18,
+    "end": 234.98,
+    "matched": true
+  },
+  {
+    "word": "acceptance",
+    "start": 234.98,
+    "end": 235.38,
+    "matched": true
+  },
+  {
+    "word": "scenarios.",
+    "start": 235.38,
+    "end": 236.02,
+    "matched": true
+  },
+  {
+    "word": "Its",
+    "start": 237.06,
+    "end": 237.26,
+    "matched": true
+  },
+  {
+    "word": "CLIPS",
+    "start": 237.26,
+    "end": 237.48,
+    "matched": true
+  },
+  {
+    "word": "inference",
+    "start": 237.48,
+    "end": 237.92,
+    "matched": true
+  },
+  {
+    "word": "rules",
+    "start": 237.92,
+    "end": 238.38,
+    "matched": true
+  },
+  {
+    "word": "were",
+    "start": 238.38,
+    "end": 238.7,
+    "matched": true
+  },
+  {
+    "word": "also",
+    "start": 238.7,
+    "end": 239.02,
+    "matched": true
+  },
+  {
+    "word": "exercised",
+    "start": 239.02,
+    "end": 239.32,
+    "matched": true
+  },
+  {
+    "word": "through",
+    "start": 239.32,
+    "end": 240.0,
+    "matched": true
+  },
+  {
+    "word": "native",
+    "start": 240.0,
+    "end": 240.3,
+    "matched": true
+  },
+  {
+    "word": "execution",
+    "start": 240.3,
+    "end": 240.7,
+    "matched": true
+  },
+  {
+    "word": "tests.",
+    "start": 240.7,
+    "end": 241.28,
+    "matched": true
+  },
+  {
+    "word": "These",
+    "start": 242.12,
+    "end": 242.34,
+    "matched": true
+  },
+  {
+    "word": "tests",
+    "start": 242.34,
+    "end": 242.66,
+    "matched": true
+  },
+  {
+    "word": "verify",
+    "start": 242.66,
+    "end": 243.12,
+    "matched": true
+  },
+  {
+    "word": "software",
+    "start": 243.12,
+    "end": 243.86,
+    "matched": true
+  },
+  {
+    "word": "behaviour,",
+    "start": 243.86,
+    "end": 244.36,
+    "matched": true
+  },
+  {
+    "word": "although",
+    "start": 244.94,
+    "end": 245.18,
+    "matched": true
+  },
+  {
+    "word": "professional",
+    "start": 245.18,
+    "end": 245.58,
+    "matched": true
+  },
+  {
+    "word": "validation",
+    "start": 245.58,
+    "end": 246.46,
+    "matched": true
+  },
+  {
+    "word": "of",
+    "start": 246.46,
+    "end": 246.6,
+    "matched": true
+  },
+  {
+    "word": "aesthetic",
+    "start": 246.6,
+    "end": 246.78,
+    "matched": true
+  },
+  {
+    "word": "recommendations",
+    "start": 246.78,
+    "end": 247.52,
+    "matched": true
+  },
+  {
+    "word": "remains",
+    "start": 247.52,
+    "end": 248.24,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 248.24,
+    "end": 248.5,
+    "matched": true
+  },
+  {
+    "word": "separate",
+    "start": 248.5,
+    "end": 248.86,
+    "matched": true
+  },
+  {
+    "word": "requirement.",
+    "start": 248.86,
+    "end": 249.5,
+    "matched": true
+  },
+  {
+    "word": "In",
+    "start": 250.22,
+    "end": 250.3,
+    "matched": true
+  },
+  {
+    "word": "conclusion,",
+    "start": 250.3,
+    "end": 250.7,
+    "matched": true
+  },
+  {
+    "word": "Colour",
+    "start": 251.36,
+    "end": 251.72,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 251.72,
+    "end": 251.92,
+    "matched": false
+  },
+  {
+    "word": "Place",
+    "start": 251.92,
+    "end": 252.22,
+    "matched": true
+  },
+  {
+    "word": "demonstrates",
+    "start": 252.22,
+    "end": 252.6,
+    "matched": true
+  },
+  {
+    "word": "how",
+    "start": 252.6,
+    "end": 253.3,
+    "matched": true
+  },
+  {
+    "word": "a",
+    "start": 253.3,
+    "end": 253.4,
+    "matched": true
+  },
+  {
+    "word": "classical",
+    "start": 253.4,
+    "end": 253.86,
+    "matched": true
+  },
+  {
+    "word": "Expert",
+    "start": 253.86,
+    "end": 254.24,
+    "matched": true
+  },
+  {
+    "word": "System",
+    "start": 254.24,
+    "end": 255.06,
+    "matched": true
+  },
+  {
+    "word": "can",
+    "start": 255.06,
+    "end": 255.28,
+    "matched": true
+  },
+  {
+    "word": "support",
+    "start": 255.28,
+    "end": 255.64,
+    "matched": true
+  },
+  {
+    "word": "interior",
+    "start": 255.64,
+    "end": 256.3,
+    "matched": true
+  },
+  {
+    "word": "design",
+    "start": 256.3,
+    "end": 256.74,
+    "matched": true
+  },
+  {
+    "word": "decisions",
+    "start": 256.74,
+    "end": 257.18,
+    "matched": true
+  },
+  {
+    "word": "through",
+    "start": 257.18,
+    "end": 257.72,
+    "matched": true
+  },
+  {
+    "word": "specialized",
+    "start": 257.72,
+    "end": 258.12,
+    "matched": true
+  },
+  {
+    "word": "knowledge,",
+    "start": 258.12,
+    "end": 258.9,
+    "matched": true
+  },
+  {
+    "word": "forward",
+    "start": 259.3,
+    "end": 259.86,
+    "matched": true
+  },
+  {
+    "word": "chaining,",
+    "start": 259.86,
+    "end": 260.44,
+    "matched": true
+  },
+  {
+    "word": "dynamic",
+    "start": 260.98,
+    "end": 261.38,
+    "matched": true
+  },
+  {
+    "word": "questioning,",
+    "start": 261.38,
+    "end": 262.04,
+    "matched": true
+  },
+  {
+    "word": "conflict",
+    "start": 262.68,
+    "end": 263.14,
+    "matched": true
+  },
+  {
+    "word": "resolution,",
+    "start": 263.14,
+    "end": 263.54,
+    "matched": true
+  },
+  {
+    "word": "alternative",
+    "start": 264.42,
+    "end": 264.76,
+    "matched": true
+  },
+  {
+    "word": "solutions,",
+    "start": 264.76,
+    "end": 265.32,
+    "matched": true
+  },
+  {
+    "word": "and",
+    "start": 266.06,
+    "end": 266.1,
+    "matched": true
+  },
+  {
+    "word": "explainable",
+    "start": 266.1,
+    "end": 266.72,
+    "matched": true
+  },
+  {
+    "word": "recommendations.",
+    "start": 266.72,
+    "end": 267.14,
+    "matched": true
+  },
+  {
+    "word": "Thank",
+    "start": 268.28,
+    "end": 268.38,
+    "matched": true
+  },
+  {
+    "word": "you.",
+    "start": 268.38,
+    "end": 268.62,
+    "matched": true
+  }
+]

@@ -1,0 +1,12 @@
+# Local tooling and downloaded transcription models; recreate when needed.
+.tools-venv/
+work/
+
+# Raw browser recordings and oversized generated CLIPS trace stay local.
+recordings/
+evidence/native_trace.txt
+
+# Local assistant configuration is not project source.
+.agents/
+.aws/
+.codex/

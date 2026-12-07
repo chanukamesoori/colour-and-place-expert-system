@@ -1,0 +1,85 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,38,&H00F8F6EF,&H00F8F6EF,&H00203429,&H00203429,0,0,0,0,100,100,0,0,3,1,0,2,100,100,28,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.82,Default,,0,0,0,, Hello everyone.
+Dialogue: 0,0:00:01.42,0:00:05.38,Default,,0,0,0,, This is Colour and Place, a classical Expert\NSystem developed to
+Dialogue: 0,0:00:05.38,0:00:09.48,Default,,0,0,0,, assist interior designers in selecting suitable\Ncolour combinations for
+Dialogue: 0,0:00:09.48,0:00:10.58,Default,,0,0,0,, architectural spaces.
+Dialogue: 0,0:00:11.26,0:00:15.56,Default,,0,0,0,, The system is designed with particular\Nattention to Sri Lankan interiors,
+Dialogue: 0,0:00:16.00,0:00:18.96,Default,,0,0,0,, tropical conditions, and practical design\Nrequirements.
+Dialogue: 0,0:00:19.82,0:00:23.40,Default,,0,0,0,, Choosing interior colours involves much more\Nthan personal preference.
+Dialogue: 0,0:00:24.06,0:00:28.50,Default,,0,0,0,, Designers must consider natural and artificial\Nlighting, room dimensions,
+Dialogue: 0,0:00:29.16,0:00:34.64,Default,,0,0,0,, ceiling height, existing materials, furniture,\Nroom function, and the atmosphere
+Dialogue: 0,0:00:34.64,0:00:35.96,Default,,0,0,0,, expected by the client.
+Dialogue: 0,0:00:36.54,0:00:38.68,Default,,0,0,0,, These factors can conflict with one another.
+Dialogue: 0,0:00:39.18,0:00:42.82,Default,,0,0,0,, For example, a client may prefer dark luxury\Ncolours in a
+Dialogue: 0,0:00:42.82,0:00:44.56,Default,,0,0,0,, small room with limited daylight.
+Dialogue: 0,0:00:45.20,0:00:49.40,Default,,0,0,0,, A simple colour-matching application cannot\Nadequately reason about all these
+Dialogue: 0,0:00:49.40,0:00:49.90,Default,,0,0,0,, requirements.
+Dialogue: 0,0:00:50.62,0:00:53.40,Default,,0,0,0,, This is why we selected an Expert System\Napproach.
+Dialogue: 0,0:00:54.00,0:00:59.14,Default,,0,0,0,, Our application uses expert knowledge,\Nproduction rules, and an inference engine
+Dialogue: 0,0:00:59.14,0:01:03.92,Default,,0,0,0,, to analyze design conditions, resolve\Nconflicts, and recommend alternative
+Dialogue: 0,0:01:03.92,0:01:04.42,Default,,0,0,0,, solutions.
+Dialogue: 0,0:01:05.40,0:01:08.82,Default,,0,0,0,, We selected CLIPS as our Expert System shell\Nbecause it supports
+Dialogue: 0,0:01:08.82,0:01:14.02,Default,,0,0,0,, knowledge representation, forward chaining,\Nrule-based reasoning, agenda
+Dialogue: 0,0:01:14.02,0:01:16.14,Default,,0,0,0,, management, and conflict resolution.
+Dialogue: 0,0:01:16.94,0:01:21.92,Default,,0,0,0,, The application consists of three main\Ncomponents: a Streamlit user interface,
+Dialogue: 0,0:01:22.52,0:01:25.82,Default,,0,0,0,, a Python application layer, and the CLIPS\Ninference engine.
+Dialogue: 0,0:01:26.42,0:01:31.06,Default,,0,0,0,, The knowledge base was developed using twelve\Narchitectural, colour theory,
+Dialogue: 0,0:01:31.40,0:01:33.92,Default,,0,0,0,, lighting, and material reference sources.
+Dialogue: 0,0:01:34.54,0:01:38.92,Default,,0,0,0,, It includes knowledge about colour harmony,\Nspatial perception, materials,
+Dialogue: 0,0:01:39.58,0:01:43.92,Default,,0,0,0,, lighting, accessibility, and Sri Lankan\Narchitectural characteristics.
+Dialogue: 0,0:01:44.82,0:01:46.58,Default,,0,0,0,, Now, let's demonstrate the application.
+Dialogue: 0,0:01:47.52,0:01:51.38,Default,,0,0,0,, The consultation begins by identifying the room\Ntype and relevant design
+Dialogue: 0,0:01:51.38,0:01:51.90,Default,,0,0,0,, requirements.
+Dialogue: 0,0:01:52.66,0:01:57.80,Default,,0,0,0,, Unlike a fixed questionnaire, the Expert System\Ndynamically selects questions based
+Dialogue: 0,0:01:57.80,0:02:00.66,Default,,0,0,0,, on the available information and its reasoning\Nrequirements.
+Dialogue: 0,0:02:01.42,0:02:04.86,Default,,0,0,0,, For this demonstration, we are designing a\Nliving room with limited
+Dialogue: 0,0:02:04.86,0:02:09.40,Default,,0,0,0,, natural daylight, existing timber finishes, and\Na preference for a relaxing
+Dialogue: 0,0:02:09.40,0:02:10.44,Default,,0,0,0,, tropical atmosphere.
+Dialogue: 0,0:02:11.24,0:02:16.00,Default,,0,0,0,, As information is provided, CLIPS evaluates the\Nrelevant facts and activates
+Dialogue: 0,0:02:16.00,0:02:17.46,Default,,0,0,0,, applicable production rules.
+Dialogue: 0,0:02:18.18,0:02:22.14,Default,,0,0,0,, When information is missing, the system can ask\Nadditional questions or
+Dialogue: 0,0:02:22.14,0:02:23.82,Default,,0,0,0,, explicitly retain uncertainty.
+Dialogue: 0,0:02:24.64,0:02:29.00,Default,,0,0,0,, The system then generates alternative colour\Narrangements and evaluates them
+Dialogue: 0,0:02:29.00,0:02:30.28,Default,,0,0,0,, against the client's requirements.
+Dialogue: 0,0:02:31.22,0:02:36.44,Default,,0,0,0,, Here, we can compare recommended palettes,\Ninspect their colour combinations, and
+Dialogue: 0,0:02:36.44,0:02:38.52,Default,,0,0,0,, view conceptual room visualizations.
+Dialogue: 0,0:02:39.28,0:02:41.72,Default,,0,0,0,, These recommendations are not selected\Nrandomly.
+Dialogue: 0,0:02:42.38,0:02:47.10,Default,,0,0,0,, The inference engine considers relevant design\Nrequirements, evaluates competing
+Dialogue: 0,0:02:47.10,0:02:51.94,Default,,0,0,0,, alternatives, and prevents essential\Nconstraints from being overridden by aesthetic
+Dialogue: 0,0:02:51.94,0:02:52.68,Default,,0,0,0,, preferences.
+Dialogue: 0,0:02:53.48,0:02:56.22,Default,,0,0,0,, One important characteristic is conflict\Nresolution.
+Dialogue: 0,0:02:57.24,0:03:01.06,Default,,0,0,0,, For example, when a desired dark palette\Nconflicts with a room's
+Dialogue: 0,0:03:01.06,0:03:05.68,Default,,0,0,0,, lighting or spatial objectives, the system can\Nevaluate alternative arrangements
+Dialogue: 0,0:03:05.68,0:03:08.08,Default,,0,0,0,, while preserving important client requirements.
+Dialogue: 0,0:03:09.08,0:03:11.42,Default,,0,0,0,, Another characteristic is explainability.
+Dialogue: 0,0:03:11.76,0:03:16.56,Default,,0,0,0,, The system provides reasons for its\Nrecommendations, identifies applicable rules,
+Dialogue: 0,0:03:16.74,0:03:21.20,Default,,0,0,0,, and distinguishes supported conclusions from\Ninformation requiring further
+Dialogue: 0,0:03:21.20,0:03:21.90,Default,,0,0,0,, verification.
+Dialogue: 0,0:03:22.80,0:03:25.98,Default,,0,0,0,, We can also inspect the reasoning trace to\Nobserve how facts
+Dialogue: 0,0:03:25.98,0:03:31.38,Default,,0,0,0,, lead to intermediate conclusions, candidate\Nevaluations, and final recommendations.
+Dialogue: 0,0:03:32.24,0:03:35.68,Default,,0,0,0,, The Knowledge Base Visualizer provides another\Nimportant feature.
+Dialogue: 0,0:03:36.26,0:03:41.36,Default,,0,0,0,, It displays the relationships between knowledge\Nsources, rule families, executable
+Dialogue: 0,0:03:41.36,0:03:43.88,Default,,0,0,0,, production rules, and derived conclusions.
+Dialogue: 0,0:03:44.80,0:03:49.22,Default,,0,0,0,, This helps demonstrate the separation between\Ndomain knowledge and problem-solving
+Dialogue: 0,0:03:49.22,0:03:49.76,Default,,0,0,0,, knowledge.
+Dialogue: 0,0:03:50.38,0:03:54.98,Default,,0,0,0,, The system was tested using automated\Nregression tests and thirty-four original
+Dialogue: 0,0:03:54.98,0:03:56.12,Default,,0,0,0,, acceptance scenarios.
+Dialogue: 0,0:03:57.06,0:04:01.38,Default,,0,0,0,, Its CLIPS inference rules were also exercised\Nthrough native execution tests.
+Dialogue: 0,0:04:02.12,0:04:06.60,Default,,0,0,0,, These tests verify software behaviour, although\Nprofessional validation of
+Dialogue: 0,0:04:06.60,0:04:09.60,Default,,0,0,0,, aesthetic recommendations remains a separate\Nrequirement.
+Dialogue: 0,0:04:10.22,0:04:15.06,Default,,0,0,0,, In conclusion, Colour and Place demonstrates\Nhow a classical Expert System
+Dialogue: 0,0:04:15.06,0:04:19.86,Default,,0,0,0,, can support interior design decisions through\Nspecialized knowledge, forward
+Dialogue: 0,0:04:19.86,0:04:25.42,Default,,0,0,0,, chaining, dynamic questioning, conflict\Nresolution, alternative solutions,
+Dialogue: 0,0:04:26.06,0:04:27.24,Default,,0,0,0,, and explainable recommendations.
+Dialogue: 0,0:04:28.28,0:04:28.68,Default,,0,0,0,, Thank you.

@@ -1,0 +1,83 @@
+[
+  {
+    "action": "click",
+    "label": "Restore consultation",
+    "time": 1796300729.0145044
+  },
+  {
+    "action": "click",
+    "label": "Room Analysis",
+    "time": 1796300732.624379
+  },
+  {
+    "action": "select",
+    "label": "Revise or add an optional field",
+    "value": "How would you like the space to feel?",
+    "time": 1796300733.934949
+  },
+  {
+    "action": "click",
+    "label": "Edit selected field",
+    "time": 1796300735.8089828
+  },
+  {
+    "action": "select",
+    "label": "Your answer",
+    "value": "A higher ceiling",
+    "time": 1796300737.113332
+  },
+  {
+    "action": "click",
+    "label": "Save and continue",
+    "time": 1796300738.9555693
+  },
+  {
+    "action": "select",
+    "label": "Revise or add an optional field",
+    "value": "What design direction feels like you?",
+    "time": 1796300740.2631721
+  },
+  {
+    "action": "click",
+    "label": "Edit selected field",
+    "time": 1796300742.1101367
+  },
+  {
+    "action": "select",
+    "label": "Your answer",
+    "value": "Rich & luxurious",
+    "time": 1796300743.4154797
+  },
+  {
+    "action": "click",
+    "label": "Save and continue",
+    "time": 1796300745.2504
+  },
+  {
+    "action": "select",
+    "label": "Revise or add an optional field",
+    "value": "What atmosphere would you like to create?",
+    "time": 1796300746.5567636
+  },
+  {
+    "action": "click",
+    "label": "Edit selected field",
+    "time": 1796300748.4100688
+  },
+  {
+    "action": "select",
+    "label": "Your answer",
+    "value": "Dramatic & intimate",
+    "time": 1796300749.7145264
+  },
+  {
+    "action": "click",
+    "label": "Save and continue",
+    "time": 1796300751.5512104
+  },
+  {
+    "action": "click",
+    "label": "Explore recommendations",
+    "time": 1796300758.173206
+  }
+]

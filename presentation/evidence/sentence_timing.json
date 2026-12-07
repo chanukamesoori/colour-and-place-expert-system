@@ -1,0 +1,182 @@
+[
+  {
+    "text": "Hello everyone.",
+    "start": 0.0,
+    "end": 0.72
+  },
+  {
+    "text": "This is Colour and Place, a classical Expert System developed to assist interior designers in selecting suitable colour combinations for architectural spaces.",
+    "start": 1.42,
+    "end": 10.48
+  },
+  {
+    "text": "The system is designed with particular attention to Sri Lankan interiors, tropical conditions, and practical design requirements.",
+    "start": 11.26,
+    "end": 18.86
+  },
+  {
+    "text": "Choosing interior colours involves much more than personal preference.",
+    "start": 19.82,
+    "end": 23.3
+  },
+  {
+    "text": "Designers must consider natural and artificial lighting, room dimensions, ceiling height, existing materials, furniture, room function, and the atmosphere expected by the client.",
+    "start": 24.06,
+    "end": 35.86
+  },
+  {
+    "text": "These factors can conflict with one another. For example, a client may prefer dark luxury colours in a small room with limited daylight.",
+    "start": 36.54,
+    "end": 44.46
+  },
+  {
+    "text": "A simple colour-matching application cannot adequately reason about all these requirements.",
+    "start": 45.2,
+    "end": 49.72
+  },
+  {
+    "text": "This is why we selected an Expert System approach.",
+    "start": 50.62,
+    "end": 53.3
+  },
+  {
+    "text": "Our application uses expert knowledge, production rules, and an inference engine to analyze design conditions, resolve conflicts, and recommend alternative solutions.",
+    "start": 54.0,
+    "end": 64.3
+  },
+  {
+    "text": "We selected CLIPS as our Expert System shell because it supports knowledge representation, forward chaining, rule-based reasoning, agenda management, and conflict resolution.",
+    "start": 65.4,
+    "end": 76.04
+  },
+  {
+    "text": "The application consists of three main components: a Streamlit user interface, a Python application layer, and the CLIPS inference engine.",
+    "start": 76.94,
+    "end": 85.72
+  },
+  {
+    "text": "The knowledge base was developed using twelve architectural, colour theory, lighting, and material reference sources.",
+    "start": 86.42,
+    "end": 93.82
+  },
+  {
+    "text": "It includes knowledge about colour harmony, spatial perception, materials, lighting, accessibility, and Sri Lankan architectural characteristics.",
+    "start": 94.54,
+    "end": 103.82
+  },
+  {
+    "text": "Now, let's demonstrate the application.",
+    "start": 104.82,
+    "end": 106.48
+  },
+  {
+    "text": "The consultation begins by identifying the room type and relevant design requirements.",
+    "start": 107.52,
+    "end": 111.8
+  },
+  {
+    "text": "Unlike a fixed questionnaire, the Expert System dynamically selects questions based on the available information and its reasoning requirements.",
+    "start": 112.66,
+    "end": 120.56
+  },
+  {
+    "text": "For this demonstration, we are designing a living room with limited natural daylight, existing timber finishes, and a preference for a relaxing tropical atmosphere.",
+    "start": 121.42,
+    "end": 130.34
+  },
+  {
+    "text": "As information is provided, CLIPS evaluates the relevant facts and activates applicable production rules.",
+    "start": 131.24,
+    "end": 137.36
+  },
+  {
+    "text": "When information is missing, the system can ask additional questions or explicitly retain uncertainty.",
+    "start": 138.18,
+    "end": 143.72
+  },
+  {
+    "text": "The system then generates alternative colour arrangements and evaluates them against the client's requirements.",
+    "start": 144.64,
+    "end": 150.18
+  },
+  {
+    "text": "Here, we can compare recommended palettes, inspect their colour combinations, and view conceptual room visualizations.",
+    "start": 151.22,
+    "end": 158.42
+  },
+  {
+    "text": "These recommendations are not selected randomly.",
+    "start": 159.28,
+    "end": 161.62
+  },
+  {
+    "text": "The inference engine considers relevant design requirements, evaluates competing alternatives, and prevents essential constraints from being overridden by aesthetic preferences.",
+    "start": 162.38,
+    "end": 172.58
+  },
+  {
+    "text": "One important characteristic is conflict resolution.",
+    "start": 173.48,
+    "end": 176.12
+  },
+  {
+    "text": "For example, when a desired dark palette conflicts with a room's lighting or spatial objectives, the system can evaluate alternative arrangements while preserving important client requirements.",
+    "start": 177.24,
+    "end": 187.98
+  },
+  {
+    "text": "Another characteristic is explainability.",
+    "start": 189.08,
+    "end": 191.32
+  },
+  {
+    "text": "The system provides reasons for its recommendations, identifies applicable rules, and distinguishes supported conclusions from information requiring further verification.",
+    "start": 191.76,
+    "end": 201.8
+  },
+  {
+    "text": "We can also inspect the reasoning trace to observe how facts lead to intermediate conclusions, candidate evaluations, and final recommendations.",
+    "start": 202.8,
+    "end": 211.28
+  },
+  {
+    "text": "The Knowledge Base Visualizer provides another important feature.",
+    "start": 212.24,
+    "end": 215.58
+  },
+  {
+    "text": "It displays the relationships between knowledge sources, rule families, executable production rules, and derived conclusions.",
+    "start": 216.26,
+    "end": 223.78
+  },
+  {
+    "text": "This helps demonstrate the separation between domain knowledge and problem-solving knowledge.",
+    "start": 224.8,
+    "end": 229.66
+  },
+  {
+    "text": "The system was tested using automated regression tests and thirty-four original acceptance scenarios.",
+    "start": 230.38,
+    "end": 236.02
+  },
+  {
+    "text": "Its CLIPS inference rules were also exercised through native execution tests.",
+    "start": 237.06,
+    "end": 241.28
+  },
+  {
+    "text": "These tests verify software behaviour, although professional validation of aesthetic recommendations remains a separate requirement.",
+    "start": 242.12,
+    "end": 249.5
+  },
+  {
+    "text": "In conclusion, Colour and Place demonstrates how a classical Expert System can support interior design decisions through specialized knowledge, forward chaining, dynamic questioning, conflict resolution, alternative solutions, and explainable recommendations.",
+    "start": 250.22,
+    "end": 267.14
+  },
+  {
+    "text": "Thank you.",
+    "start": 268.28,
+    "end": 268.62
+  }
+]

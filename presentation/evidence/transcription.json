@@ -1,0 +1,3498 @@
+[
+  {
+    "start": 0.0,
+    "end": 29.92,
+    "text": "Hello everyone. This is Colour and Place, a classical expert system developed to assist interior designers in selecting suitable colour combinations for architectural spaces. The system is designed with particular attention to Sri Lankan interiors, tropical conditions and practical design requirements. Choosing interior colours involves much more than personal preference. Designers must consider natural and artificial lighting, room dimensions, ceiling height,",
+    "words": [
+      {
+        "start": 0.0,
+        "end": 0.46,
+        "word": " Hello",
+        "probability": 0.9177720546722412
+      },
+      {
+        "start": 0.46,
+        "end": 0.72,
+        "word": " everyone.",
+        "probability": 0.7280496954917908
+      },
+      {
+        "start": 1.42,
+        "end": 1.58,
+        "word": " This",
+        "probability": 0.9929150342941284
+      },
+      {
+        "start": 1.58,
+        "end": 1.72,
+        "word": " is",
+        "probability": 0.9989591836929321
+      },
+      {
+        "start": 1.72,
+        "end": 1.98,
+        "word": " Colour",
+        "probability": 0.36934569478034973
+      },
+      {
+        "start": 1.98,
+        "end": 2.26,
+        "word": " and",
+        "probability": 0.006436330731958151
+      },
+      {
+        "start": 2.26,
+        "end": 2.54,
+        "word": " Place,",
+        "probability": 0.9664495587348938
+      },
+      {
+        "start": 3.0,
+        "end": 3.2,
+        "word": " a",
+        "probability": 0.9900312423706055
+      },
+      {
+        "start": 3.2,
+        "end": 3.44,
+        "word": " classical",
+        "probability": 0.963891863822937
+      },
+      {
+        "start": 3.44,
+        "end": 3.96,
+        "word": " expert",
+        "probability": 0.9693138599395752
+      },
+      {
+        "start": 3.96,
+        "end": 4.74,
+        "word": " system",
+        "probability": 0.9940420985221863
+      },
+      {
+        "start": 4.74,
+        "end": 5.04,
+        "word": " developed",
+        "probability": 0.9884604215621948
+      },
+      {
+        "start": 5.04,
+        "end": 5.38,
+        "word": " to",
+        "probability": 0.9992988109588623
+      },
+      {
+        "start": 5.38,
+        "end": 5.6,
+        "word": " assist",
+        "probability": 0.9991496801376343
+      },
+      {
+        "start": 5.6,
+        "end": 6.22,
+        "word": " interior",
+        "probability": 0.9454180002212524
+      },
+      {
+        "start": 6.22,
+        "end": 6.64,
+        "word": " designers",
+        "probability": 0.9974889755249023
+      },
+      {
+        "start": 6.64,
+        "end": 7.14,
+        "word": " in",
+        "probability": 0.9962479472160339
+      },
+      {
+        "start": 7.14,
+        "end": 7.44,
+        "word": " selecting",
+        "probability": 0.9969684481620789
+      },
+      {
+        "start": 7.44,
+        "end": 7.98,
+        "word": " suitable",
+        "probability": 0.9833920001983643
+      },
+      {
+        "start": 7.98,
+        "end": 8.48,
+        "word": " colour",
+        "probability": 0.6858042478561401
+      },
+      {
+        "start": 8.48,
+        "end": 8.98,
+        "word": " combinations",
+        "probability": 0.997093915939331
+      },
+      {
+        "start": 8.98,
+        "end": 9.48,
+        "word": " for",
+        "probability": 0.9984343647956848
+      },
+      {
+        "start": 9.48,
+        "end": 9.9,
+        "word": " architectural",
+        "probability": 0.9972293972969055
+      },
+      {
+        "start": 9.9,
+        "end": 10.48,
+        "word": " spaces.",
+        "probability": 0.9970834851264954
+      },
+      {
+        "start": 11.26,
+        "end": 11.56,
+        "word": " The",
+        "probability": 0.9932055473327637
+      },
+      {
+        "start": 11.56,
+        "end": 11.78,
+        "word": " system",
+        "probability": 0.9980815649032593
+      },
+      {
+        "start": 11.78,
+        "end": 12.0,
+        "word": " is",
+        "probability": 0.9992528557777405
+      },
+      {
+        "start": 12.0,
+        "end": 12.42,
+        "word": " designed",
+        "probability": 0.9983458518981934
+      },
+      {
+        "start": 12.42,
+        "end": 12.72,
+        "word": " with",
+        "probability": 0.9929900169372559
+      },
+      {
+        "start": 12.72,
+        "end": 13.16,
+        "word": " particular",
+        "probability": 0.996397852897644
+      },
+      {
+        "start": 13.16,
+        "end": 13.76,
+        "word": " attention",
+        "probability": 0.9959583878517151
+      },
+      {
+        "start": 13.76,
+        "end": 14.2,
+        "word": " to",
+        "probability": 0.9974856376647949
+      },
+      {
+        "start": 14.2,
+        "end": 14.36,
+        "word": " Sri",
+        "probability": 0.9837566614151001
+      },
+      {
+        "start": 14.36,
+        "end": 14.82,
+        "word": " Lankan",
+        "probability": 0.9948331415653229
+      },
+      {
+        "start": 14.82,
+        "end": 15.46,
+        "word": " interiors,",
+        "probability": 0.9876777529716492
+      },
+      {
+        "start": 16.0,
+        "end": 16.16,
+        "word": " tropical",
+        "probability": 0.9694752097129822
+      },
+      {
+        "start": 16.16,
+        "end": 16.72,
+        "word": " conditions",
+        "probability": 0.9986836314201355
+      },
+      {
+        "start": 16.72,
+        "end": 17.58,
+        "word": " and",
+        "probability": 0.680593729019165
+      },
+      {
+        "start": 17.58,
+        "end": 17.9,
+        "word": " practical",
+        "probability": 0.9974114298820496
+      },
+      {
+        "start": 17.9,
+        "end": 18.48,
+        "word": " design",
+        "probability": 0.9978111386299133
+      },
+      {
+        "start": 18.48,
+        "end": 18.86,
+        "word": " requirements.",
+        "probability": 0.9980975985527039
+      },
+      {
+        "start": 19.82,
+        "end": 20.08,
+        "word": " Choosing",
+        "probability": 0.9756732881069183
+      },
+      {
+        "start": 20.08,
+        "end": 20.5,
+        "word": " interior",
+        "probability": 0.9709292054176331
+      },
+      {
+        "start": 20.5,
+        "end": 20.96,
+        "word": " colours",
+        "probability": 0.9206638932228088
+      },
+      {
+        "start": 20.96,
+        "end": 21.4,
+        "word": " involves",
+        "probability": 0.9855467081069946
+      },
+      {
+        "start": 21.4,
+        "end": 21.96,
+        "word": " much",
+        "probability": 0.9928111433982849
+      },
+      {
+        "start": 21.96,
+        "end": 22.34,
+        "word": " more",
+        "probability": 0.9990782737731934
+      },
+      {
+        "start": 22.34,
+        "end": 22.52,
+        "word": " than",
+        "probability": 0.9904583692550659
+      },
+      {
+        "start": 22.52,
+        "end": 22.76,
+        "word": " personal",
+        "probability": 0.9876896142959595
+      },
+      {
+        "start": 22.76,
+        "end": 23.3,
+        "word": " preference.",
+        "probability": 0.995669960975647
+      },
+      {
+        "start": 24.06,
+        "end": 24.68,
+        "word": " Designers",
+        "probability": 0.9892272055149078
+      },
+      {
+        "start": 24.68,
+        "end": 24.84,
+        "word": " must",
+        "probability": 0.9994786381721497
+      },
+      {
+        "start": 24.84,
+        "end": 25.3,
+        "word": " consider",
+        "probability": 0.9982472658157349
+      },
+      {
+        "start": 25.3,
+        "end": 25.84,
+        "word": " natural",
+        "probability": 0.9520617127418518
+      },
+      {
+        "start": 25.84,
+        "end": 26.3,
+        "word": " and",
+        "probability": 0.9953815937042236
+      },
+      {
+        "start": 26.3,
+        "end": 26.72,
+        "word": " artificial",
+        "probability": 0.9974352717399597
+      },
+      {
+        "start": 26.72,
+        "end": 27.22,
+        "word": " lighting,",
+        "probability": 0.9967917799949646
+      },
+      {
+        "start": 27.78,
+        "end": 27.96,
+        "word": " room",
+        "probability": 0.9964150190353394
+      },
+      {
+        "start": 27.96,
+        "end": 28.4,
+        "word": " dimensions,",
+        "probability": 0.9917592406272888
+      },
+      {
+        "start": 29.16,
+        "end": 29.58,
+        "word": " ceiling",
+        "probability": 0.9456466436386108
+      },
+      {
+        "start": 29.58,
+        "end": 29.92,
+        "word": " height,",
+        "probability": 0.8084821105003357
+      }
+    ]
+  },
+  {
+    "start": 29.92,
+    "end": 37.44,
+    "text": "existing materials, furniture, room function and the atmosphere expected by the client. These factors can",
+    "words": [
+      {
+        "start": 29.92,
+        "end": 30.66,
+        "word": " existing",
+        "probability": 0.06747701019048691
+      },
+      {
+        "start": 30.66,
+        "end": 31.16,
+        "word": " materials,",
+        "probability": 0.9791465401649475
+      },
+      {
+        "start": 31.86,
+        "end": 32.18,
+        "word": " furniture,",
+        "probability": 0.9945380091667175
+      },
+      {
+        "start": 32.72,
+        "end": 32.98,
+        "word": " room",
+        "probability": 0.9940693378448486
+      },
+      {
+        "start": 32.98,
+        "end": 33.3,
+        "word": " function",
+        "probability": 0.9842895865440369
+      },
+      {
+        "start": 33.3,
+        "end": 34.1,
+        "word": " and",
+        "probability": 0.47533178329467773
+      },
+      {
+        "start": 34.1,
+        "end": 34.2,
+        "word": " the",
+        "probability": 0.9955326318740845
+      },
+      {
+        "start": 34.2,
+        "end": 34.64,
+        "word": " atmosphere",
+        "probability": 0.9942276477813721
+      },
+      {
+        "start": 34.64,
+        "end": 35.26,
+        "word": " expected",
+        "probability": 0.9653510451316833
+      },
+      {
+        "start": 35.26,
+        "end": 35.56,
+        "word": " by",
+        "probability": 0.998606264591217
+      },
+      {
+        "start": 35.56,
+        "end": 35.68,
+        "word": " the",
+        "probability": 0.9953010082244873
+      },
+      {
+        "start": 35.68,
+        "end": 35.86,
+        "word": " client.",
+        "probability": 0.991762638092041
+      },
+      {
+        "start": 36.54,
+        "end": 36.68,
+        "word": " These",
+        "probability": 0.9892940521240234
+      },
+      {
+        "start": 36.68,
+        "end": 37.08,
+        "word": " factors",
+        "probability": 0.9956468939781189
+      },
+      {
+        "start": 37.08,
+        "end": 37.44,
+        "word": " can",
+        "probability": 0.9949274063110352
+      }
+    ]
+  },
+  {
+    "start": 37.44,
+    "end": 43.78,
+    "text": "conflict with one another. For example, a client may prefer dark luxury colours in a small room with",
+    "words": [
+      {
+        "start": 37.44,
+        "end": 37.84,
+        "word": " conflict",
+        "probability": 0.9874760508537292
+      },
+      {
+        "start": 37.84,
+        "end": 38.12,
+        "word": " with",
+        "probability": 0.9984169006347656
+      },
+      {
+        "start": 38.12,
+        "end": 38.3,
+        "word": " one",
+        "probability": 0.993208110332489
+      },
+      {
+        "start": 38.3,
+        "end": 38.58,
+        "word": " another.",
+        "probability": 0.9980389475822449
+      },
+      {
+        "start": 39.18,
+        "end": 39.34,
+        "word": " For",
+        "probability": 0.9485583305358887
+      },
+      {
+        "start": 39.34,
+        "end": 39.6,
+        "word": " example,",
+        "probability": 0.9993448853492737
+      },
+      {
+        "start": 40.08,
+        "end": 40.22,
+        "word": " a",
+        "probability": 0.989795982837677
+      },
+      {
+        "start": 40.22,
+        "end": 40.56,
+        "word": " client",
+        "probability": 0.9983024597167969
+      },
+      {
+        "start": 40.56,
+        "end": 40.76,
+        "word": " may",
+        "probability": 0.9980663657188416
+      },
+      {
+        "start": 40.76,
+        "end": 41.08,
+        "word": " prefer",
+        "probability": 0.9970865845680237
+      },
+      {
+        "start": 41.08,
+        "end": 41.48,
+        "word": " dark",
+        "probability": 0.9915128350257874
+      },
+      {
+        "start": 41.48,
+        "end": 42.1,
+        "word": " luxury",
+        "probability": 0.8376588225364685
+      },
+      {
+        "start": 42.1,
+        "end": 42.44,
+        "word": " colours",
+        "probability": 0.4171718955039978
+      },
+      {
+        "start": 42.44,
+        "end": 42.74,
+        "word": " in",
+        "probability": 0.9856908917427063
+      },
+      {
+        "start": 42.74,
+        "end": 42.82,
+        "word": " a",
+        "probability": 0.9907379746437073
+      },
+      {
+        "start": 42.82,
+        "end": 43.08,
+        "word": " small",
+        "probability": 0.9977933168411255
+      },
+      {
+        "start": 43.08,
+        "end": 43.52,
+        "word": " room",
+        "probability": 0.9976868629455566
+      },
+      {
+        "start": 43.52,
+        "end": 43.78,
+        "word": " with",
+        "probability": 0.993675172328949
+      }
+    ]
+  },
+  {
+    "start": 43.78,
+    "end": 49.72,
+    "text": "limited daylight. A simple colour matching application cannot adequately reason about all these requirements.",
+    "words": [
+      {
+        "start": 43.78,
+        "end": 44.06,
+        "word": " limited",
+        "probability": 0.9862301349639893
+      },
+      {
+        "start": 44.06,
+        "end": 44.46,
+        "word": " daylight.",
+        "probability": 0.9870233535766602
+      },
+      {
+        "start": 45.2,
+        "end": 45.4,
+        "word": " A",
+        "probability": 0.9932073950767517
+      },
+      {
+        "start": 45.4,
+        "end": 45.68,
+        "word": " simple",
+        "probability": 0.9991286396980286
+      },
+      {
+        "start": 45.68,
+        "end": 46.0,
+        "word": " colour",
+        "probability": 0.9282869696617126
+      },
+      {
+        "start": 46.0,
+        "end": 46.38,
+        "word": " matching",
+        "probability": 0.7491589784622192
+      },
+      {
+        "start": 46.38,
+        "end": 46.9,
+        "word": " application",
+        "probability": 0.9979298114776611
+      },
+      {
+        "start": 46.9,
+        "end": 47.56,
+        "word": " cannot",
+        "probability": 0.9494954347610474
+      },
+      {
+        "start": 47.56,
+        "end": 48.22,
+        "word": " adequately",
+        "probability": 0.9947953820228577
+      },
+      {
+        "start": 48.22,
+        "end": 48.78,
+        "word": " reason",
+        "probability": 0.9952211976051331
+      },
+      {
+        "start": 48.78,
+        "end": 49.04,
+        "word": " about",
+        "probability": 0.9914379715919495
+      },
+      {
+        "start": 49.04,
+        "end": 49.26,
+        "word": " all",
+        "probability": 0.9916175007820129
+      },
+      {
+        "start": 49.26,
+        "end": 49.4,
+        "word": " these",
+        "probability": 0.9736044406890869
+      },
+      {
+        "start": 49.4,
+        "end": 49.72,
+        "word": " requirements.",
+        "probability": 0.997753918170929
+      }
+    ]
+  },
+  {
+    "start": 50.62,
+    "end": 56.34,
+    "text": "This is why we selected an expert system approach. Our application uses expert knowledge,",
+    "words": [
+      {
+        "start": 50.62,
+        "end": 50.88,
+        "word": " This",
+        "probability": 0.994361162185669
+      },
+      {
+        "start": 50.88,
+        "end": 50.98,
+        "word": " is",
+        "probability": 0.9979775547981262
+      },
+      {
+        "start": 50.98,
+        "end": 51.16,
+        "word": " why",
+        "probability": 0.9987608194351196
+      },
+      {
+        "start": 51.16,
+        "end": 51.3,
+        "word": " we",
+        "probability": 0.9990043044090271
+      },
+      {
+        "start": 51.3,
+        "end": 51.66,
+        "word": " selected",
+        "probability": 0.9946858882904053
+      },
+      {
+        "start": 51.66,
+        "end": 51.96,
+        "word": " an",
+        "probability": 0.9927318692207336
+      },
+      {
+        "start": 51.96,
+        "end": 52.4,
+        "word": " expert",
+        "probability": 0.531515896320343
+      },
+      {
+        "start": 52.4,
+        "end": 52.92,
+        "word": " system",
+        "probability": 0.9343006610870361
+      },
+      {
+        "start": 52.92,
+        "end": 53.3,
+        "word": " approach.",
+        "probability": 0.9990719556808472
+      },
+      {
+        "start": 54.0,
+        "end": 54.36,
+        "word": " Our",
+        "probability": 0.9965820908546448
+      },
+      {
+        "start": 54.36,
+        "end": 54.68,
+        "word": " application",
+        "probability": 0.9970205426216125
+      },
+      {
+        "start": 54.68,
+        "end": 55.32,
+        "word": " uses",
+        "probability": 0.9917588829994202
+      },
+      {
+        "start": 55.32,
+        "end": 55.68,
+        "word": " expert",
+        "probability": 0.9801405072212219
+      },
+      {
+        "start": 55.68,
+        "end": 56.34,
+        "word": " knowledge,",
+        "probability": 0.9935601949691772
+      }
+    ]
+  },
+  {
+    "start": 56.34,
+    "end": 63.22,
+    "text": "production rules and an inference engine to analyse design conditions, resolve conflicts and recommend",
+    "words": [
+      {
+        "start": 56.34,
+        "end": 57.2,
+        "word": " production",
+        "probability": 0.21729037165641785
+      },
+      {
+        "start": 57.2,
+        "end": 57.46,
+        "word": " rules",
+        "probability": 0.9903013706207275
+      },
+      {
+        "start": 57.46,
+        "end": 58.18,
+        "word": " and",
+        "probability": 0.3983122706413269
+      },
+      {
+        "start": 58.18,
+        "end": 58.26,
+        "word": " an",
+        "probability": 0.9825055599212646
+      },
+      {
+        "start": 58.26,
+        "end": 58.64,
+        "word": " inference",
+        "probability": 0.9892951846122742
+      },
+      {
+        "start": 58.64,
+        "end": 59.14,
+        "word": " engine",
+        "probability": 0.9950748085975647
+      },
+      {
+        "start": 59.14,
+        "end": 59.42,
+        "word": " to",
+        "probability": 0.9883137941360474
+      },
+      {
+        "start": 59.42,
+        "end": 59.72,
+        "word": " analyse",
+        "probability": 0.08120447397232056
+      },
+      {
+        "start": 59.72,
+        "end": 60.14,
+        "word": " design",
+        "probability": 0.9835668802261353
+      },
+      {
+        "start": 60.14,
+        "end": 60.72,
+        "word": " conditions,",
+        "probability": 0.9989134073257446
+      },
+      {
+        "start": 61.36,
+        "end": 61.62,
+        "word": " resolve",
+        "probability": 0.99625164270401
+      },
+      {
+        "start": 61.62,
+        "end": 62.2,
+        "word": " conflicts",
+        "probability": 0.9981377124786377
+      },
+      {
+        "start": 62.2,
+        "end": 62.92,
+        "word": " and",
+        "probability": 0.8323725461959839
+      },
+      {
+        "start": 62.92,
+        "end": 63.22,
+        "word": " recommend",
+        "probability": 0.9852638244628906
+      }
+    ]
+  },
+  {
+    "start": 63.22,
+    "end": 69.28,
+    "text": "alternative solutions. We selected CLPS as our expert system shell because it supports knowledge",
+    "words": [
+      {
+        "start": 63.22,
+        "end": 63.92,
+        "word": " alternative",
+        "probability": 0.9981429576873779
+      },
+      {
+        "start": 63.92,
+        "end": 64.3,
+        "word": " solutions.",
+        "probability": 0.9990997314453125
+      },
+      {
+        "start": 65.4,
+        "end": 65.5,
+        "word": " We",
+        "probability": 0.9969828724861145
+      },
+      {
+        "start": 65.5,
+        "end": 65.84,
+        "word": " selected",
+        "probability": 0.9976397752761841
+      },
+      {
+        "start": 65.84,
+        "end": 66.3,
+        "word": " CLPS",
+        "probability": 0.14944343268871307
+      },
+      {
+        "start": 66.3,
+        "end": 66.58,
+        "word": " as",
+        "probability": 0.9899851083755493
+      },
+      {
+        "start": 66.58,
+        "end": 66.7,
+        "word": " our",
+        "probability": 0.9900065660476685
+      },
+      {
+        "start": 66.7,
+        "end": 66.98,
+        "word": " expert",
+        "probability": 0.7099746465682983
+      },
+      {
+        "start": 66.98,
+        "end": 67.7,
+        "word": " system",
+        "probability": 0.8795186877250671
+      },
+      {
+        "start": 67.7,
+        "end": 67.94,
+        "word": " shell",
+        "probability": 0.9784449934959412
+      },
+      {
+        "start": 67.94,
+        "end": 68.34,
+        "word": " because",
+        "probability": 0.9172274470329285
+      },
+      {
+        "start": 68.34,
+        "end": 68.52,
+        "word": " it",
+        "probability": 0.9984709620475769
+      },
+      {
+        "start": 68.52,
+        "end": 68.82,
+        "word": " supports",
+        "probability": 0.995154857635498
+      },
+      {
+        "start": 68.82,
+        "end": 69.28,
+        "word": " knowledge",
+        "probability": 0.9808623194694519
+      }
+    ]
+  },
+  {
+    "start": 69.28,
+    "end": 76.04,
+    "text": "representation, forward chaining, rule based reasoning, agenda management and conflict resolution.",
+    "words": [
+      {
+        "start": 69.28,
+        "end": 69.86,
+        "word": " representation,",
+        "probability": 0.976051926612854
+      },
+      {
+        "start": 70.8,
+        "end": 71.08,
+        "word": " forward",
+        "probability": 0.9917032122612
+      },
+      {
+        "start": 71.08,
+        "end": 71.62,
+        "word": " chaining,",
+        "probability": 0.950115293264389
+      },
+      {
+        "start": 72.34,
+        "end": 72.38,
+        "word": " rule",
+        "probability": 0.9914587140083313
+      },
+      {
+        "start": 72.38,
+        "end": 72.7,
+        "word": " based",
+        "probability": 0.38980114459991455
+      },
+      {
+        "start": 72.7,
+        "end": 73.22,
+        "word": " reasoning,",
+        "probability": 0.9975805282592773
+      },
+      {
+        "start": 73.8,
+        "end": 74.02,
+        "word": " agenda",
+        "probability": 0.9723227024078369
+      },
+      {
+        "start": 74.02,
+        "end": 74.5,
+        "word": " management",
+        "probability": 0.9978871941566467
+      },
+      {
+        "start": 74.5,
+        "end": 75.18,
+        "word": " and",
+        "probability": 0.9006538391113281
+      },
+      {
+        "start": 75.18,
+        "end": 75.64,
+        "word": " conflict",
+        "probability": 0.9980500936508179
+      },
+      {
+        "start": 75.64,
+        "end": 76.04,
+        "word": " resolution.",
+        "probability": 0.9981289505958557
+      }
+    ]
+  },
+  {
+    "start": 76.94,
+    "end": 83.28,
+    "text": "The application consists of three main components, a Streamlit user interface, a Python application",
+    "words": [
+      {
+        "start": 76.94,
+        "end": 77.06,
+        "word": " The",
+        "probability": 0.9973548650741577
+      },
+      {
+        "start": 77.06,
+        "end": 77.44,
+        "word": " application",
+        "probability": 0.998085618019104
+      },
+      {
+        "start": 77.44,
+        "end": 78.04,
+        "word": " consists",
+        "probability": 0.9976556301116943
+      },
+      {
+        "start": 78.04,
+        "end": 78.46,
+        "word": " of",
+        "probability": 0.9981899857521057
+      },
+      {
+        "start": 78.46,
+        "end": 78.86,
+        "word": " three",
+        "probability": 0.9110783338546753
+      },
+      {
+        "start": 78.86,
+        "end": 79.14,
+        "word": " main",
+        "probability": 0.9988762736320496
+      },
+      {
+        "start": 79.14,
+        "end": 79.62,
+        "word": " components,",
+        "probability": 0.9995487332344055
+      },
+      {
+        "start": 80.58,
+        "end": 80.6,
+        "word": " a",
+        "probability": 0.9913614392280579
+      },
+      {
+        "start": 80.6,
+        "end": 81.08,
+        "word": " Streamlit",
+        "probability": 0.35363367199897766
+      },
+      {
+        "start": 81.08,
+        "end": 81.3,
+        "word": " user",
+        "probability": 0.8520368933677673
+      },
+      {
+        "start": 81.3,
+        "end": 81.82,
+        "word": " interface,",
+        "probability": 0.9967746138572693
+      },
+      {
+        "start": 82.52,
+        "end": 82.54,
+        "word": " a",
+        "probability": 0.9893679022789001
+      },
+      {
+        "start": 82.54,
+        "end": 82.76,
+        "word": " Python",
+        "probability": 0.9584588408470154
+      },
+      {
+        "start": 82.76,
+        "end": 83.28,
+        "word": " application",
+        "probability": 0.9880902767181396
+      }
+    ]
+  },
+  {
+    "start": 83.28,
+    "end": 89.58,
+    "text": "layer and the CLPS inference engine. The knowledge base was developed using 12 architectural,",
+    "words": [
+      {
+        "start": 83.28,
+        "end": 83.9,
+        "word": " layer",
+        "probability": 0.013749121688306332
+      },
+      {
+        "start": 83.9,
+        "end": 84.42,
+        "word": " and",
+        "probability": 0.637112021446228
+      },
+      {
+        "start": 84.42,
+        "end": 84.5,
+        "word": " the",
+        "probability": 0.9699631333351135
+      },
+      {
+        "start": 84.5,
+        "end": 84.92,
+        "word": " CLPS",
+        "probability": 0.08032510988414288
+      },
+      {
+        "start": 84.92,
+        "end": 85.22,
+        "word": " inference",
+        "probability": 0.8492110967636108
+      },
+      {
+        "start": 85.22,
+        "end": 85.72,
+        "word": " engine.",
+        "probability": 0.9810165762901306
+      },
+      {
+        "start": 86.42,
+        "end": 86.76,
+        "word": " The",
+        "probability": 0.9700720906257629
+      },
+      {
+        "start": 86.76,
+        "end": 87.0,
+        "word": " knowledge",
+        "probability": 0.8405942916870117
+      },
+      {
+        "start": 87.0,
+        "end": 87.32,
+        "word": " base",
+        "probability": 0.9689111709594727
+      },
+      {
+        "start": 87.32,
+        "end": 87.64,
+        "word": " was",
+        "probability": 0.9941376447677612
+      },
+      {
+        "start": 87.64,
+        "end": 87.94,
+        "word": " developed",
+        "probability": 0.9972091317176819
+      },
+      {
+        "start": 87.94,
+        "end": 88.36,
+        "word": " using",
+        "probability": 0.9980934262275696
+      },
+      {
+        "start": 88.36,
+        "end": 88.88,
+        "word": " 12",
+        "probability": 0.9280961155891418
+      },
+      {
+        "start": 88.88,
+        "end": 89.58,
+        "word": " architectural,",
+        "probability": 0.9482457637786865
+      }
+    ]
+  },
+  {
+    "start": 90.24,
+    "end": 96.16,
+    "text": "colour theory, lighting and material reference sources. It includes knowledge about colour",
+    "words": [
+      {
+        "start": 90.24,
+        "end": 90.46,
+        "word": " colour",
+        "probability": 0.37254321575164795
+      },
+      {
+        "start": 90.46,
+        "end": 90.96,
+        "word": " theory,",
+        "probability": 0.98868328332901
+      },
+      {
+        "start": 91.4,
+        "end": 91.66,
+        "word": " lighting",
+        "probability": 0.9919233918190002
+      },
+      {
+        "start": 91.66,
+        "end": 92.34,
+        "word": " and",
+        "probability": 0.750545859336853
+      },
+      {
+        "start": 92.34,
+        "end": 92.68,
+        "word": " material",
+        "probability": 0.9657725691795349
+      },
+      {
+        "start": 92.68,
+        "end": 93.12,
+        "word": " reference",
+        "probability": 0.9863157868385315
+      },
+      {
+        "start": 93.12,
+        "end": 93.82,
+        "word": " sources.",
+        "probability": 0.9951209425926208
+      },
+      {
+        "start": 94.54,
+        "end": 94.64,
+        "word": " It",
+        "probability": 0.9876195192337036
+      },
+      {
+        "start": 94.64,
+        "end": 94.88,
+        "word": " includes",
+        "probability": 0.997581958770752
+      },
+      {
+        "start": 94.88,
+        "end": 95.34,
+        "word": " knowledge",
+        "probability": 0.9896654486656189
+      },
+      {
+        "start": 95.34,
+        "end": 95.78,
+        "word": " about",
+        "probability": 0.9979339838027954
+      },
+      {
+        "start": 95.78,
+        "end": 96.16,
+        "word": " colour",
+        "probability": 0.8732020854949951
+      }
+    ]
+  },
+  {
+    "start": 96.16,
+    "end": 103.22,
+    "text": "harmony, spatial perception, materials, lighting, accessibility and Sri Lankan architectural",
+    "words": [
+      {
+        "start": 96.16,
+        "end": 96.62,
+        "word": " harmony,",
+        "probability": 0.9852445125579834
+      },
+      {
+        "start": 97.1,
+        "end": 97.34,
+        "word": " spatial",
+        "probability": 0.978021502494812
+      },
+      {
+        "start": 97.34,
+        "end": 97.84,
+        "word": " perception,",
+        "probability": 0.9973520040512085
+      },
+      {
+        "start": 98.48,
+        "end": 98.82,
+        "word": " materials,",
+        "probability": 0.9916588664054871
+      },
+      {
+        "start": 99.58,
+        "end": 100.06,
+        "word": " lighting,",
+        "probability": 0.9940400123596191
+      },
+      {
+        "start": 100.62,
+        "end": 100.94,
+        "word": " accessibility",
+        "probability": 0.9953599572181702
+      },
+      {
+        "start": 100.94,
+        "end": 101.98,
+        "word": " and",
+        "probability": 0.9092365503311157
+      },
+      {
+        "start": 101.98,
+        "end": 102.16,
+        "word": " Sri",
+        "probability": 0.987623929977417
+      },
+      {
+        "start": 102.16,
+        "end": 102.68,
+        "word": " Lankan",
+        "probability": 0.9836651384830475
+      },
+      {
+        "start": 102.68,
+        "end": 103.22,
+        "word": " architectural",
+        "probability": 0.9928082227706909
+      }
+    ]
+  },
+  {
+    "start": 103.22,
+    "end": 109.24,
+    "text": "characteristics. Now, let's demonstrate the application. The consultation begins by identifying",
+    "words": [
+      {
+        "start": 103.22,
+        "end": 103.82,
+        "word": " characteristics.",
+        "probability": 0.991913914680481
+      },
+      {
+        "start": 104.82,
+        "end": 104.96,
+        "word": " Now,",
+        "probability": 0.9688701033592224
+      },
+      {
+        "start": 105.34,
+        "end": 105.58,
+        "word": " let's",
+        "probability": 0.9810843765735626
+      },
+      {
+        "start": 105.58,
+        "end": 105.94,
+        "word": " demonstrate",
+        "probability": 0.9990279674530029
+      },
+      {
+        "start": 105.94,
+        "end": 106.24,
+        "word": " the",
+        "probability": 0.997925877571106
+      },
+      {
+        "start": 106.24,
+        "end": 106.48,
+        "word": " application.",
+        "probability": 0.9978159666061401
+      },
+      {
+        "start": 107.52,
+        "end": 107.6,
+        "word": " The",
+        "probability": 0.9915415644645691
+      },
+      {
+        "start": 107.6,
+        "end": 107.86,
+        "word": " consultation",
+        "probability": 0.995625376701355
+      },
+      {
+        "start": 107.86,
+        "end": 108.5,
+        "word": " begins",
+        "probability": 0.9965147972106934
+      },
+      {
+        "start": 108.5,
+        "end": 108.9,
+        "word": " by",
+        "probability": 0.9982932209968567
+      },
+      {
+        "start": 108.9,
+        "end": 109.24,
+        "word": " identifying",
+        "probability": 0.9972495436668396
+      }
+    ]
+  },
+  {
+    "start": 109.24,
+    "end": 115.64,
+    "text": "the room type and relevant design requirements. Unlike a fixed questionnaire, the expert system",
+    "words": [
+      {
+        "start": 109.24,
+        "end": 109.78,
+        "word": " the",
+        "probability": 0.06313561648130417
+      },
+      {
+        "start": 109.78,
+        "end": 109.98,
+        "word": " room",
+        "probability": 0.6034045219421387
+      },
+      {
+        "start": 109.98,
+        "end": 110.34,
+        "word": " type",
+        "probability": 0.833645761013031
+      },
+      {
+        "start": 110.34,
+        "end": 110.64,
+        "word": " and",
+        "probability": 0.9808639883995056
+      },
+      {
+        "start": 110.64,
+        "end": 110.92,
+        "word": " relevant",
+        "probability": 0.973173201084137
+      },
+      {
+        "start": 110.92,
+        "end": 111.38,
+        "word": " design",
+        "probability": 0.9958011507987976
+      },
+      {
+        "start": 111.38,
+        "end": 111.8,
+        "word": " requirements.",
+        "probability": 0.9928892850875854
+      },
+      {
+        "start": 112.66,
+        "end": 113.04,
+        "word": " Unlike",
+        "probability": 0.9967336654663086
+      },
+      {
+        "start": 113.04,
+        "end": 113.22,
+        "word": " a",
+        "probability": 0.9977320432662964
+      },
+      {
+        "start": 113.22,
+        "end": 113.5,
+        "word": " fixed",
+        "probability": 0.9751908183097839
+      },
+      {
+        "start": 113.5,
+        "end": 114.04,
+        "word": " questionnaire,",
+        "probability": 0.9731936454772949
+      },
+      {
+        "start": 114.7,
+        "end": 114.8,
+        "word": " the",
+        "probability": 0.9955052137374878
+      },
+      {
+        "start": 114.8,
+        "end": 115.12,
+        "word": " expert",
+        "probability": 0.8512277603149414
+      },
+      {
+        "start": 115.12,
+        "end": 115.64,
+        "word": " system",
+        "probability": 0.9954019784927368
+      }
+    ]
+  },
+  {
+    "start": 115.64,
+    "end": 120.56,
+    "text": "dynamically selects questions based on the available information and its reasoning requirements.",
+    "words": [
+      {
+        "start": 115.64,
+        "end": 116.14,
+        "word": " dynamically",
+        "probability": 0.9957547187805176
+      },
+      {
+        "start": 116.14,
+        "end": 116.8,
+        "word": " selects",
+        "probability": 0.9964608550071716
+      },
+      {
+        "start": 116.8,
+        "end": 117.44,
+        "word": " questions",
+        "probability": 0.9966126084327698
+      },
+      {
+        "start": 117.44,
+        "end": 117.8,
+        "word": " based",
+        "probability": 0.9917744994163513
+      },
+      {
+        "start": 117.8,
+        "end": 118.1,
+        "word": " on",
+        "probability": 0.9991402626037598
+      },
+      {
+        "start": 118.1,
+        "end": 118.2,
+        "word": " the",
+        "probability": 0.9945776462554932
+      },
+      {
+        "start": 118.2,
+        "end": 118.54,
+        "word": " available",
+        "probability": 0.9983500242233276
+      },
+      {
+        "start": 118.54,
+        "end": 119.08,
+        "word": " information",
+        "probability": 0.9987519979476929
+      },
+      {
+        "start": 119.08,
+        "end": 119.66,
+        "word": " and",
+        "probability": 0.988471269607544
+      },
+      {
+        "start": 119.66,
+        "end": 119.78,
+        "word": " its",
+        "probability": 0.8959469795227051
+      },
+      {
+        "start": 119.78,
+        "end": 120.18,
+        "word": " reasoning",
+        "probability": 0.9952648878097534
+      },
+      {
+        "start": 120.18,
+        "end": 120.56,
+        "word": " requirements.",
+        "probability": 0.9973547458648682
+      }
+    ]
+  },
+  {
+    "start": 121.42,
+    "end": 125.74,
+    "text": "For this demonstration, we are designing a living room with limited natural daylight,",
+    "words": [
+      {
+        "start": 121.42,
+        "end": 121.62,
+        "word": " For",
+        "probability": 0.9925580024719238
+      },
+      {
+        "start": 121.62,
+        "end": 121.74,
+        "word": " this",
+        "probability": 0.9991044402122498
+      },
+      {
+        "start": 121.74,
+        "end": 122.1,
+        "word": " demonstration,",
+        "probability": 0.9994053840637207
+      },
+      {
+        "start": 122.9,
+        "end": 123.06,
+        "word": " we",
+        "probability": 0.9987891316413879
+      },
+      {
+        "start": 123.06,
+        "end": 123.16,
+        "word": " are",
+        "probability": 0.9912471175193787
+      },
+      {
+        "start": 123.16,
+        "end": 123.48,
+        "word": " designing",
+        "probability": 0.9980838298797607
+      },
+      {
+        "start": 123.48,
+        "end": 123.72,
+        "word": " a",
+        "probability": 0.9988042116165161
+      },
+      {
+        "start": 123.72,
+        "end": 124.0,
+        "word": " living",
+        "probability": 0.9959837198257446
+      },
+      {
+        "start": 124.0,
+        "end": 124.3,
+        "word": " room",
+        "probability": 0.9958550333976746
+      },
+      {
+        "start": 124.3,
+        "end": 124.52,
+        "word": " with",
+        "probability": 0.9983261227607727
+      },
+      {
+        "start": 124.52,
+        "end": 124.86,
+        "word": " limited",
+        "probability": 0.9871752858161926
+      },
+      {
+        "start": 124.86,
+        "end": 125.4,
+        "word": " natural",
+        "probability": 0.9385626316070557
+      },
+      {
+        "start": 125.4,
+        "end": 125.74,
+        "word": " daylight,",
+        "probability": 0.9837065935134888
+      }
+    ]
+  },
+  {
+    "start": 126.32,
+    "end": 132.1,
+    "text": "existing timber finishes and a preference for a relaxing tropical atmosphere. As information is",
+    "words": [
+      {
+        "start": 126.32,
+        "end": 126.66,
+        "word": " existing",
+        "probability": 0.9984536170959473
+      },
+      {
+        "start": 126.66,
+        "end": 127.06,
+        "word": " timber",
+        "probability": 0.9869842529296875
+      },
+      {
+        "start": 127.06,
+        "end": 127.42,
+        "word": " finishes",
+        "probability": 0.9553150534629822
+      },
+      {
+        "start": 127.42,
+        "end": 128.1,
+        "word": " and",
+        "probability": 0.44290295243263245
+      },
+      {
+        "start": 128.1,
+        "end": 128.2,
+        "word": " a",
+        "probability": 0.9874172210693359
+      },
+      {
+        "start": 128.2,
+        "end": 128.5,
+        "word": " preference",
+        "probability": 0.9976310729980469
+      },
+      {
+        "start": 128.5,
+        "end": 128.88,
+        "word": " for",
+        "probability": 0.9985311031341553
+      },
+      {
+        "start": 128.88,
+        "end": 129.0,
+        "word": " a",
+        "probability": 0.991883397102356
+      },
+      {
+        "start": 129.0,
+        "end": 129.4,
+        "word": " relaxing",
+        "probability": 0.9941005110740662
+      },
+      {
+        "start": 129.4,
+        "end": 129.8,
+        "word": " tropical",
+        "probability": 0.8582707643508911
+      },
+      {
+        "start": 129.8,
+        "end": 130.34,
+        "word": " atmosphere.",
+        "probability": 0.9972461462020874
+      },
+      {
+        "start": 131.24,
+        "end": 131.44,
+        "word": " As",
+        "probability": 0.9976366758346558
+      },
+      {
+        "start": 131.44,
+        "end": 131.68,
+        "word": " information",
+        "probability": 0.9938963055610657
+      },
+      {
+        "start": 131.68,
+        "end": 132.1,
+        "word": " is",
+        "probability": 0.9987163543701172
+      }
+    ]
+  },
+  {
+    "start": 132.1,
+    "end": 138.42,
+    "text": "provided, CLPS evaluates the relevant facts and activates applicable production rules. When",
+    "words": [
+      {
+        "start": 132.1,
+        "end": 132.52,
+        "word": " provided,",
+        "probability": 0.999390721321106
+      },
+      {
+        "start": 133.06,
+        "end": 133.4,
+        "word": " CLPS",
+        "probability": 0.24508348107337952
+      },
+      {
+        "start": 133.4,
+        "end": 133.84,
+        "word": " evaluates",
+        "probability": 0.9718677997589111
+      },
+      {
+        "start": 133.84,
+        "end": 134.3,
+        "word": " the",
+        "probability": 0.9980564117431641
+      },
+      {
+        "start": 134.3,
+        "end": 134.56,
+        "word": " relevant",
+        "probability": 0.992402195930481
+      },
+      {
+        "start": 134.56,
+        "end": 134.96,
+        "word": " facts",
+        "probability": 0.9982722997665405
+      },
+      {
+        "start": 134.96,
+        "end": 135.48,
+        "word": " and",
+        "probability": 0.9949246644973755
+      },
+      {
+        "start": 135.48,
+        "end": 136.0,
+        "word": " activates",
+        "probability": 0.9517620801925659
+      },
+      {
+        "start": 136.0,
+        "end": 136.46,
+        "word": " applicable",
+        "probability": 0.9967226386070251
+      },
+      {
+        "start": 136.46,
+        "end": 137.0,
+        "word": " production",
+        "probability": 0.9984350800514221
+      },
+      {
+        "start": 137.0,
+        "end": 137.36,
+        "word": " rules.",
+        "probability": 0.997443675994873
+      },
+      {
+        "start": 138.18,
+        "end": 138.42,
+        "word": " When",
+        "probability": 0.9948298335075378
+      }
+    ]
+  },
+  {
+    "start": 138.42,
+    "end": 143.72,
+    "text": "information is missing, the system can ask additional questions or explicitly retain uncertainty.",
+    "words": [
+      {
+        "start": 138.42,
+        "end": 138.72,
+        "word": " information",
+        "probability": 0.009439549408853054
+      },
+      {
+        "start": 138.72,
+        "end": 139.08,
+        "word": " is",
+        "probability": 0.9963377714157104
+      },
+      {
+        "start": 139.08,
+        "end": 139.4,
+        "word": " missing,",
+        "probability": 0.999508261680603
+      },
+      {
+        "start": 139.86,
+        "end": 140.02,
+        "word": " the",
+        "probability": 0.997234046459198
+      },
+      {
+        "start": 140.02,
+        "end": 140.3,
+        "word": " system",
+        "probability": 0.9745948910713196
+      },
+      {
+        "start": 140.3,
+        "end": 140.52,
+        "word": " can",
+        "probability": 0.9989607334136963
+      },
+      {
+        "start": 140.52,
+        "end": 140.78,
+        "word": " ask",
+        "probability": 0.9980415105819702
+      },
+      {
+        "start": 140.78,
+        "end": 141.08,
+        "word": " additional",
+        "probability": 0.9980039000511169
+      },
+      {
+        "start": 141.08,
+        "end": 141.68,
+        "word": " questions",
+        "probability": 0.998823344707489
+      },
+      {
+        "start": 141.68,
+        "end": 142.14,
+        "word": " or",
+        "probability": 0.9309499859809875
+      },
+      {
+        "start": 142.14,
+        "end": 142.68,
+        "word": " explicitly",
+        "probability": 0.998770534992218
+      },
+      {
+        "start": 142.68,
+        "end": 143.18,
+        "word": " retain",
+        "probability": 0.9975192546844482
+      },
+      {
+        "start": 143.18,
+        "end": 143.72,
+        "word": " uncertainty.",
+        "probability": 0.9957299828529358
+      }
+    ]
+  },
+  {
+    "start": 144.64,
+    "end": 149.46,
+    "text": "The system then generates alternative colour arrangements and evaluates them against the",
+    "words": [
+      {
+        "start": 144.64,
+        "end": 144.74,
+        "word": " The",
+        "probability": 0.9905245900154114
+      },
+      {
+        "start": 144.74,
+        "end": 145.04,
+        "word": " system",
+        "probability": 0.9974560141563416
+      },
+      {
+        "start": 145.04,
+        "end": 145.32,
+        "word": " then",
+        "probability": 0.9941615462303162
+      },
+      {
+        "start": 145.32,
+        "end": 145.84,
+        "word": " generates",
+        "probability": 0.9987758994102478
+      },
+      {
+        "start": 145.84,
+        "end": 146.42,
+        "word": " alternative",
+        "probability": 0.99601149559021
+      },
+      {
+        "start": 146.42,
+        "end": 146.9,
+        "word": " colour",
+        "probability": 0.7256845235824585
+      },
+      {
+        "start": 146.9,
+        "end": 147.4,
+        "word": " arrangements",
+        "probability": 0.9951914548873901
+      },
+      {
+        "start": 147.4,
+        "end": 148.2,
+        "word": " and",
+        "probability": 0.9240387678146362
+      },
+      {
+        "start": 148.2,
+        "end": 148.52,
+        "word": " evaluates",
+        "probability": 0.9938481450080872
+      },
+      {
+        "start": 148.52,
+        "end": 149.0,
+        "word": " them",
+        "probability": 0.9967066645622253
+      },
+      {
+        "start": 149.0,
+        "end": 149.26,
+        "word": " against",
+        "probability": 0.9991087317466736
+      },
+      {
+        "start": 149.26,
+        "end": 149.46,
+        "word": " the",
+        "probability": 0.9973347783088684
+      }
+    ]
+  },
+  {
+    "start": 149.46,
+    "end": 155.08,
+    "text": "client's requirements. Here, we can compare recommended pallets, inspect their colour",
+    "words": [
+      {
+        "start": 149.46,
+        "end": 149.9,
+        "word": " client's",
+        "probability": 0.9548023343086243
+      },
+      {
+        "start": 149.9,
+        "end": 150.18,
+        "word": " requirements.",
+        "probability": 0.9980958104133606
+      },
+      {
+        "start": 151.22,
+        "end": 151.44,
+        "word": " Here,",
+        "probability": 0.9966589212417603
+      },
+      {
+        "start": 151.68,
+        "end": 151.98,
+        "word": " we",
+        "probability": 0.9992305040359497
+      },
+      {
+        "start": 151.98,
+        "end": 152.14,
+        "word": " can",
+        "probability": 0.9917654395103455
+      },
+      {
+        "start": 152.14,
+        "end": 152.56,
+        "word": " compare",
+        "probability": 0.998480498790741
+      },
+      {
+        "start": 152.56,
+        "end": 153.2,
+        "word": " recommended",
+        "probability": 0.9843955039978027
+      },
+      {
+        "start": 153.2,
+        "end": 153.78,
+        "word": " pallets,",
+        "probability": 0.6941758841276169
+      },
+      {
+        "start": 154.22,
+        "end": 154.5,
+        "word": " inspect",
+        "probability": 0.999114453792572
+      },
+      {
+        "start": 154.5,
+        "end": 154.82,
+        "word": " their",
+        "probability": 0.9936274290084839
+      },
+      {
+        "start": 154.82,
+        "end": 155.08,
+        "word": " colour",
+        "probability": 0.9802708625793457
+      }
+    ]
+  },
+  {
+    "start": 155.08,
+    "end": 161.08,
+    "text": "combinations and view conceptual room visualisations. These recommendations are not selected",
+    "words": [
+      {
+        "start": 155.08,
+        "end": 155.52,
+        "word": " combinations",
+        "probability": 0.9956589937210083
+      },
+      {
+        "start": 155.52,
+        "end": 156.44,
+        "word": " and",
+        "probability": 0.7215866446495056
+      },
+      {
+        "start": 156.44,
+        "end": 156.66,
+        "word": " view",
+        "probability": 0.9977837204933167
+      },
+      {
+        "start": 156.66,
+        "end": 157.16,
+        "word": " conceptual",
+        "probability": 0.9787432551383972
+      },
+      {
+        "start": 157.16,
+        "end": 157.66,
+        "word": " room",
+        "probability": 0.9700418710708618
+      },
+      {
+        "start": 157.66,
+        "end": 158.42,
+        "word": " visualisations.",
+        "probability": 0.7547112107276917
+      },
+      {
+        "start": 159.28,
+        "end": 159.5,
+        "word": " These",
+        "probability": 0.9953230023384094
+      },
+      {
+        "start": 159.5,
+        "end": 159.84,
+        "word": " recommendations",
+        "probability": 0.9959361553192139
+      },
+      {
+        "start": 159.84,
+        "end": 160.54,
+        "word": " are",
+        "probability": 0.9993504881858826
+      },
+      {
+        "start": 160.54,
+        "end": 160.68,
+        "word": " not",
+        "probability": 0.9994309544563293
+      },
+      {
+        "start": 160.68,
+        "end": 161.08,
+        "word": " selected",
+        "probability": 0.9991229176521301
+      }
+    ]
+  },
+  {
+    "start": 161.08,
+    "end": 167.52,
+    "text": "randomly. The inference engine considers relevant design requirements, evaluates competing alternatives,",
+    "words": [
+      {
+        "start": 161.08,
+        "end": 161.62,
+        "word": " randomly.",
+        "probability": 0.9943683743476868
+      },
+      {
+        "start": 162.38,
+        "end": 162.58,
+        "word": " The",
+        "probability": 0.9950802326202393
+      },
+      {
+        "start": 162.58,
+        "end": 162.92,
+        "word": " inference",
+        "probability": 0.854837954044342
+      },
+      {
+        "start": 162.92,
+        "end": 163.26,
+        "word": " engine",
+        "probability": 0.9863131046295166
+      },
+      {
+        "start": 163.26,
+        "end": 163.78,
+        "word": " considers",
+        "probability": 0.9983108043670654
+      },
+      {
+        "start": 163.78,
+        "end": 164.4,
+        "word": " relevant",
+        "probability": 0.9935529232025146
+      },
+      {
+        "start": 164.4,
+        "end": 164.82,
+        "word": " design",
+        "probability": 0.9984720349311829
+      },
+      {
+        "start": 164.82,
+        "end": 165.3,
+        "word": " requirements,",
+        "probability": 0.9992495179176331
+      },
+      {
+        "start": 166.5,
+        "end": 166.5,
+        "word": " evaluates",
+        "probability": 0.990371823310852
+      },
+      {
+        "start": 166.5,
+        "end": 167.1,
+        "word": " competing",
+        "probability": 0.995731770992279
+      },
+      {
+        "start": 167.1,
+        "end": 167.52,
+        "word": " alternatives,",
+        "probability": 0.9983605742454529
+      }
+    ]
+  },
+  {
+    "start": 168.18,
+    "end": 172.58,
+    "text": "and prevents essential constraints from being overridden by aesthetic preferences.",
+    "words": [
+      {
+        "start": 168.18,
+        "end": 168.62,
+        "word": " and",
+        "probability": 0.03949052467942238
+      },
+      {
+        "start": 168.62,
+        "end": 168.84,
+        "word": " prevents",
+        "probability": 0.9685754179954529
+      },
+      {
+        "start": 168.84,
+        "end": 169.18,
+        "word": " essential",
+        "probability": 0.9891278147697449
+      },
+      {
+        "start": 169.18,
+        "end": 169.96,
+        "word": " constraints",
+        "probability": 0.9800699949264526
+      },
+      {
+        "start": 169.96,
+        "end": 170.48,
+        "word": " from",
+        "probability": 0.9925960898399353
+      },
+      {
+        "start": 170.48,
+        "end": 170.7,
+        "word": " being",
+        "probability": 0.996920108795166
+      },
+      {
+        "start": 170.7,
+        "end": 171.46,
+        "word": " overridden",
+        "probability": 0.8656608760356903
+      },
+      {
+        "start": 171.46,
+        "end": 171.68,
+        "word": " by",
+        "probability": 0.998335063457489
+      },
+      {
+        "start": 171.68,
+        "end": 171.94,
+        "word": " aesthetic",
+        "probability": 0.9539810419082642
+      },
+      {
+        "start": 171.94,
+        "end": 172.58,
+        "word": " preferences.",
+        "probability": 0.99357008934021
+      }
+    ]
+  },
+  {
+    "start": 173.48,
+    "end": 179.3,
+    "text": "One important characteristic is conflict resolution. For example, when a desired dark",
+    "words": [
+      {
+        "start": 173.48,
+        "end": 173.62,
+        "word": " One",
+        "probability": 0.9855024814605713
+      },
+      {
+        "start": 173.62,
+        "end": 174.02,
+        "word": " important",
+        "probability": 0.9987313151359558
+      },
+      {
+        "start": 174.02,
+        "end": 174.44,
+        "word": " characteristic",
+        "probability": 0.9978622794151306
+      },
+      {
+        "start": 174.44,
+        "end": 175.12,
+        "word": " is",
+        "probability": 0.9976734519004822
+      },
+      {
+        "start": 175.12,
+        "end": 175.56,
+        "word": " conflict",
+        "probability": 0.8660340905189514
+      },
+      {
+        "start": 175.56,
+        "end": 176.12,
+        "word": " resolution.",
+        "probability": 0.9969533681869507
+      },
+      {
+        "start": 177.24,
+        "end": 177.36,
+        "word": " For",
+        "probability": 0.9942854046821594
+      },
+      {
+        "start": 177.36,
+        "end": 177.62,
+        "word": " example,",
+        "probability": 0.9992840886116028
+      },
+      {
+        "start": 178.08,
+        "end": 178.36,
+        "word": " when",
+        "probability": 0.9892259240150452
+      },
+      {
+        "start": 178.36,
+        "end": 178.44,
+        "word": " a",
+        "probability": 0.998506486415863
+      },
+      {
+        "start": 178.44,
+        "end": 178.86,
+        "word": " desired",
+        "probability": 0.9909189939498901
+      },
+      {
+        "start": 178.86,
+        "end": 179.3,
+        "word": " dark",
+        "probability": 0.986478328704834
+      }
+    ]
+  },
+  {
+    "start": 179.3,
+    "end": 184.46,
+    "text": "pallet conflicts with a room's lighting or spatial objectives, the system can evaluate",
+    "words": [
+      {
+        "start": 179.3,
+        "end": 179.86,
+        "word": " pallet",
+        "probability": 0.5564265921711922
+      },
+      {
+        "start": 179.86,
+        "end": 180.04,
+        "word": " conflicts",
+        "probability": 0.9927164912223816
+      },
+      {
+        "start": 180.04,
+        "end": 180.58,
+        "word": " with",
+        "probability": 0.9985835552215576
+      },
+      {
+        "start": 180.58,
+        "end": 180.62,
+        "word": " a",
+        "probability": 0.9600865244865417
+      },
+      {
+        "start": 180.62,
+        "end": 181.06,
+        "word": " room's",
+        "probability": 0.9655852019786835
+      },
+      {
+        "start": 181.06,
+        "end": 181.3,
+        "word": " lighting",
+        "probability": 0.994541585445404
+      },
+      {
+        "start": 181.3,
+        "end": 181.8,
+        "word": " or",
+        "probability": 0.9575862884521484
+      },
+      {
+        "start": 181.8,
+        "end": 182.1,
+        "word": " spatial",
+        "probability": 0.9563307166099548
+      },
+      {
+        "start": 182.1,
+        "end": 182.68,
+        "word": " objectives,",
+        "probability": 0.9534955620765686
+      },
+      {
+        "start": 183.42,
+        "end": 183.58,
+        "word": " the",
+        "probability": 0.9976735711097717
+      },
+      {
+        "start": 183.58,
+        "end": 183.88,
+        "word": " system",
+        "probability": 0.9968628883361816
+      },
+      {
+        "start": 183.88,
+        "end": 184.1,
+        "word": " can",
+        "probability": 0.9995891451835632
+      },
+      {
+        "start": 184.1,
+        "end": 184.46,
+        "word": " evaluate",
+        "probability": 0.9988922476768494
+      }
+    ]
+  },
+  {
+    "start": 184.46,
+    "end": 190.4,
+    "text": "alternative arrangements while preserving important client requirements. Another characteristic is",
+    "words": [
+      {
+        "start": 184.46,
+        "end": 185.16,
+        "word": " alternative",
+        "probability": 0.9941693544387817
+      },
+      {
+        "start": 185.16,
+        "end": 185.68,
+        "word": " arrangements",
+        "probability": 0.9966374635696411
+      },
+      {
+        "start": 185.68,
+        "end": 186.24,
+        "word": " while",
+        "probability": 0.963231086730957
+      },
+      {
+        "start": 186.24,
+        "end": 186.62,
+        "word": " preserving",
+        "probability": 0.9984580278396606
+      },
+      {
+        "start": 186.62,
+        "end": 187.1,
+        "word": " important",
+        "probability": 0.9982544779777527
+      },
+      {
+        "start": 187.1,
+        "end": 187.68,
+        "word": " client",
+        "probability": 0.9977033734321594
+      },
+      {
+        "start": 187.68,
+        "end": 187.98,
+        "word": " requirements.",
+        "probability": 0.999118983745575
+      },
+      {
+        "start": 189.08,
+        "end": 189.32,
+        "word": " Another",
+        "probability": 0.9914746284484863
+      },
+      {
+        "start": 189.32,
+        "end": 189.78,
+        "word": " characteristic",
+        "probability": 0.9985827207565308
+      },
+      {
+        "start": 189.78,
+        "end": 190.4,
+        "word": " is",
+        "probability": 0.9990426898002625
+      }
+    ]
+  },
+  {
+    "start": 190.4,
+    "end": 196.46,
+    "text": "explainability. The system provides reasons for its recommendations, identifies applicable rules,",
+    "words": [
+      {
+        "start": 190.4,
+        "end": 191.32,
+        "word": " explainability.",
+        "probability": 0.9923690855503082
+      },
+      {
+        "start": 191.76,
+        "end": 191.92,
+        "word": " The",
+        "probability": 0.9946685433387756
+      },
+      {
+        "start": 191.92,
+        "end": 192.2,
+        "word": " system",
+        "probability": 0.9981440305709839
+      },
+      {
+        "start": 192.2,
+        "end": 192.6,
+        "word": " provides",
+        "probability": 0.998547375202179
+      },
+      {
+        "start": 192.6,
+        "end": 193.18,
+        "word": " reasons",
+        "probability": 0.9930431842803955
+      },
+      {
+        "start": 193.18,
+        "end": 193.56,
+        "word": " for",
+        "probability": 0.9986416697502136
+      },
+      {
+        "start": 193.56,
+        "end": 193.68,
+        "word": " its",
+        "probability": 0.968123733997345
+      },
+      {
+        "start": 193.68,
+        "end": 194.06,
+        "word": " recommendations,",
+        "probability": 0.9944387674331665
+      },
+      {
+        "start": 195.1,
+        "end": 195.3,
+        "word": " identifies",
+        "probability": 0.9826270937919617
+      },
+      {
+        "start": 195.3,
+        "end": 195.98,
+        "word": " applicable",
+        "probability": 0.9987214207649231
+      },
+      {
+        "start": 195.98,
+        "end": 196.46,
+        "word": " rules,",
+        "probability": 0.9985907673835754
+      }
+    ]
+  },
+  {
+    "start": 196.74,
+    "end": 201.8,
+    "text": "and distinguishes supported conclusions from information requiring further verification.",
+    "words": [
+      {
+        "start": 196.74,
+        "end": 197.22,
+        "word": " and",
+        "probability": 0.30240288376808167
+      },
+      {
+        "start": 197.22,
+        "end": 197.7,
+        "word": " distinguishes",
+        "probability": 0.9577058553695679
+      },
+      {
+        "start": 197.7,
+        "end": 198.42,
+        "word": " supported",
+        "probability": 0.9679907560348511
+      },
+      {
+        "start": 198.42,
+        "end": 198.88,
+        "word": " conclusions",
+        "probability": 0.9959812164306641
+      },
+      {
+        "start": 198.88,
+        "end": 199.54,
+        "word": " from",
+        "probability": 0.9958130717277527
+      },
+      {
+        "start": 199.54,
+        "end": 200.1,
+        "word": " information",
+        "probability": 0.9969953298568726
+      },
+      {
+        "start": 200.1,
+        "end": 200.58,
+        "word": " requiring",
+        "probability": 0.995887815952301
+      },
+      {
+        "start": 200.58,
+        "end": 201.2,
+        "word": " further",
+        "probability": 0.9990549683570862
+      },
+      {
+        "start": 201.2,
+        "end": 201.8,
+        "word": " verification.",
+        "probability": 0.9953725934028625
+      }
+    ]
+  },
+  {
+    "start": 202.8,
+    "end": 207.7,
+    "text": "We can also inspect the reasoning trace to observe how facts lead to intermediate conclusions,",
+    "words": [
+      {
+        "start": 202.8,
+        "end": 202.9,
+        "word": " We",
+        "probability": 0.9958065748214722
+      },
+      {
+        "start": 202.9,
+        "end": 203.02,
+        "word": " can",
+        "probability": 0.9975685477256775
+      },
+      {
+        "start": 203.02,
+        "end": 203.22,
+        "word": " also",
+        "probability": 0.9992777705192566
+      },
+      {
+        "start": 203.22,
+        "end": 203.66,
+        "word": " inspect",
+        "probability": 0.9990831613540649
+      },
+      {
+        "start": 203.66,
+        "end": 203.94,
+        "word": " the",
+        "probability": 0.9990664124488831
+      },
+      {
+        "start": 203.94,
+        "end": 204.3,
+        "word": " reasoning",
+        "probability": 0.9811297059059143
+      },
+      {
+        "start": 204.3,
+        "end": 204.66,
+        "word": " trace",
+        "probability": 0.9756410121917725
+      },
+      {
+        "start": 204.66,
+        "end": 205.0,
+        "word": " to",
+        "probability": 0.9948074221611023
+      },
+      {
+        "start": 205.0,
+        "end": 205.16,
+        "word": " observe",
+        "probability": 0.9991301894187927
+      },
+      {
+        "start": 205.16,
+        "end": 205.66,
+        "word": " how",
+        "probability": 0.9988487958908081
+      },
+      {
+        "start": 205.66,
+        "end": 205.98,
+        "word": " facts",
+        "probability": 0.9929503202438354
+      },
+      {
+        "start": 205.98,
+        "end": 206.46,
+        "word": " lead",
+        "probability": 0.9961516261100769
+      },
+      {
+        "start": 206.46,
+        "end": 206.66,
+        "word": " to",
+        "probability": 0.9992648959159851
+      },
+      {
+        "start": 206.66,
+        "end": 207.22,
+        "word": " intermediate",
+        "probability": 0.9924014806747437
+      },
+      {
+        "start": 207.22,
+        "end": 207.7,
+        "word": " conclusions,",
+        "probability": 0.9976049661636353
+      }
+    ]
+  },
+  {
+    "start": 208.54,
+    "end": 214.6,
+    "text": "candidate evaluations, and final recommendations. The knowledge-based visualizer provides another",
+    "words": [
+      {
+        "start": 208.54,
+        "end": 208.94,
+        "word": " candidate",
+        "probability": 0.9882563948631287
+      },
+      {
+        "start": 208.94,
+        "end": 209.32,
+        "word": " evaluations,",
+        "probability": 0.996454119682312
+      },
+      {
+        "start": 210.38,
+        "end": 210.48,
+        "word": " and",
+        "probability": 0.9992396831512451
+      },
+      {
+        "start": 210.48,
+        "end": 210.72,
+        "word": " final",
+        "probability": 0.9986529350280762
+      },
+      {
+        "start": 210.72,
+        "end": 211.28,
+        "word": " recommendations.",
+        "probability": 0.9969748258590698
+      },
+      {
+        "start": 212.24,
+        "end": 212.32,
+        "word": " The",
+        "probability": 0.9877947568893433
+      },
+      {
+        "start": 212.32,
+        "end": 212.56,
+        "word": " knowledge",
+        "probability": 0.4140891432762146
+      },
+      {
+        "start": 212.56,
+        "end": 212.94,
+        "word": "-based",
+        "probability": 0.795226514339447
+      },
+      {
+        "start": 212.94,
+        "end": 213.76,
+        "word": " visualizer",
+        "probability": 0.9562504291534424
+      },
+      {
+        "start": 213.76,
+        "end": 214.06,
+        "word": " provides",
+        "probability": 0.9988890290260315
+      },
+      {
+        "start": 214.06,
+        "end": 214.6,
+        "word": " another",
+        "probability": 0.9983034133911133
+      }
+    ]
+  },
+  {
+    "start": 214.6,
+    "end": 220.24,
+    "text": "important feature. It displays the relationships between knowledge sources, rule families,",
+    "words": [
+      {
+        "start": 214.6,
+        "end": 214.96,
+        "word": " important",
+        "probability": 0.9975872039794922
+      },
+      {
+        "start": 214.96,
+        "end": 215.58,
+        "word": " feature.",
+        "probability": 0.9993476271629333
+      },
+      {
+        "start": 216.26,
+        "end": 216.4,
+        "word": " It",
+        "probability": 0.9960408210754395
+      },
+      {
+        "start": 216.4,
+        "end": 216.74,
+        "word": " displays",
+        "probability": 0.9992983341217041
+      },
+      {
+        "start": 216.74,
+        "end": 217.08,
+        "word": " the",
+        "probability": 0.9982967972755432
+      },
+      {
+        "start": 217.08,
+        "end": 217.6,
+        "word": " relationships",
+        "probability": 0.9959326386451721
+      },
+      {
+        "start": 217.6,
+        "end": 218.16,
+        "word": " between",
+        "probability": 0.999491810798645
+      },
+      {
+        "start": 218.16,
+        "end": 218.48,
+        "word": " knowledge",
+        "probability": 0.9855268001556396
+      },
+      {
+        "start": 218.48,
+        "end": 218.96,
+        "word": " sources,",
+        "probability": 0.9939382076263428
+      },
+      {
+        "start": 219.66,
+        "end": 219.74,
+        "word": " rule",
+        "probability": 0.9810686707496643
+      },
+      {
+        "start": 219.74,
+        "end": 220.24,
+        "word": " families,",
+        "probability": 0.982776403427124
+      }
+    ]
+  },
+  {
+    "start": 220.88,
+    "end": 226.62,
+    "text": "executable production rules, and derived conclusions. This helps demonstrate the separation",
+    "words": [
+      {
+        "start": 220.88,
+        "end": 221.36,
+        "word": " executable",
+        "probability": 0.00015460746362805367
+      },
+      {
+        "start": 221.36,
+        "end": 221.9,
+        "word": " production",
+        "probability": 0.9911370277404785
+      },
+      {
+        "start": 221.9,
+        "end": 222.38,
+        "word": " rules,",
+        "probability": 0.9868240356445312
+      },
+      {
+        "start": 222.86,
+        "end": 223.08,
+        "word": " and",
+        "probability": 0.9942116141319275
+      },
+      {
+        "start": 223.08,
+        "end": 223.38,
+        "word": " derived",
+        "probability": 0.9653053879737854
+      },
+      {
+        "start": 223.38,
+        "end": 223.78,
+        "word": " conclusions.",
+        "probability": 0.9965677261352539
+      },
+      {
+        "start": 224.8,
+        "end": 224.98,
+        "word": " This",
+        "probability": 0.9941021800041199
+      },
+      {
+        "start": 224.98,
+        "end": 225.2,
+        "word": " helps",
+        "probability": 0.9881023168563843
+      },
+      {
+        "start": 225.2,
+        "end": 225.48,
+        "word": " demonstrate",
+        "probability": 0.9923115372657776
+      },
+      {
+        "start": 225.48,
+        "end": 225.48,
+        "word": " the",
+        "probability": 0.9979777932167053
+      },
+      {
+        "start": 225.48,
+        "end": 226.62,
+        "word": " separation",
+        "probability": 0.9980358481407166
+      }
+    ]
+  },
+  {
+    "start": 226.62,
+    "end": 232.2,
+    "text": "between domain knowledge and problem-solving knowledge. The system was tested using automated",
+    "words": [
+      {
+        "start": 226.62,
+        "end": 227.06,
+        "word": " between",
+        "probability": 0.9989509582519531
+      },
+      {
+        "start": 227.06,
+        "end": 227.46,
+        "word": " domain",
+        "probability": 0.9911744594573975
+      },
+      {
+        "start": 227.46,
+        "end": 227.96,
+        "word": " knowledge",
+        "probability": 0.9856481552124023
+      },
+      {
+        "start": 227.96,
+        "end": 228.42,
+        "word": " and",
+        "probability": 0.9608694911003113
+      },
+      {
+        "start": 228.42,
+        "end": 228.82,
+        "word": " problem",
+        "probability": 0.9941588640213013
+      },
+      {
+        "start": 228.82,
+        "end": 229.22,
+        "word": "-solving",
+        "probability": 0.7969416181246439
+      },
+      {
+        "start": 229.22,
+        "end": 229.66,
+        "word": " knowledge.",
+        "probability": 0.9990776777267456
+      },
+      {
+        "start": 230.38,
+        "end": 230.52,
+        "word": " The",
+        "probability": 0.9921940565109253
+      },
+      {
+        "start": 230.52,
+        "end": 230.76,
+        "word": " system",
+        "probability": 0.9955971837043762
+      },
+      {
+        "start": 230.76,
+        "end": 230.98,
+        "word": " was",
+        "probability": 0.9989035129547119
+      },
+      {
+        "start": 230.98,
+        "end": 231.22,
+        "word": " tested",
+        "probability": 0.9989615678787231
+      },
+      {
+        "start": 231.22,
+        "end": 231.74,
+        "word": " using",
+        "probability": 0.9987322688102722
+      },
+      {
+        "start": 231.74,
+        "end": 232.2,
+        "word": " automated",
+        "probability": 0.9911773204803467
+      }
+    ]
+  },
+  {
+    "start": 232.2,
+    "end": 239.02,
+    "text": "regression tests and 34 original acceptance scenarios. Its clips inference rules were also",
+    "words": [
+      {
+        "start": 232.2,
+        "end": 232.74,
+        "word": " regression",
+        "probability": 0.9958380460739136
+      },
+      {
+        "start": 232.74,
+        "end": 233.4,
+        "word": " tests",
+        "probability": 0.9952017068862915
+      },
+      {
+        "start": 233.4,
+        "end": 233.7,
+        "word": " and",
+        "probability": 0.9336168169975281
+      },
+      {
+        "start": 233.7,
+        "end": 234.18,
+        "word": " 34",
+        "probability": 0.9536520838737488
+      },
+      {
+        "start": 234.18,
+        "end": 234.98,
+        "word": " original",
+        "probability": 0.9927517175674438
+      },
+      {
+        "start": 234.98,
+        "end": 235.38,
+        "word": " acceptance",
+        "probability": 0.994135856628418
+      },
+      {
+        "start": 235.38,
+        "end": 236.02,
+        "word": " scenarios.",
+        "probability": 0.9994538426399231
+      },
+      {
+        "start": 237.06,
+        "end": 237.26,
+        "word": " Its",
+        "probability": 0.9190769195556641
+      },
+      {
+        "start": 237.26,
+        "end": 237.48,
+        "word": " clips",
+        "probability": 0.25808095932006836
+      },
+      {
+        "start": 237.48,
+        "end": 237.92,
+        "word": " inference",
+        "probability": 0.834603488445282
+      },
+      {
+        "start": 237.92,
+        "end": 238.38,
+        "word": " rules",
+        "probability": 0.9950962662696838
+      },
+      {
+        "start": 238.38,
+        "end": 238.7,
+        "word": " were",
+        "probability": 0.9945740103721619
+      },
+      {
+        "start": 238.7,
+        "end": 239.02,
+        "word": " also",
+        "probability": 0.99824059009552
+      }
+    ]
+  },
+  {
+    "start": 239.02,
+    "end": 245.58,
+    "text": "exercised through native execution tests. These tests verify software behaviour, although professional",
+    "words": [
+      {
+        "start": 239.02,
+        "end": 239.32,
+        "word": " exercised",
+        "probability": 0.9940727353096008
+      },
+      {
+        "start": 239.32,
+        "end": 240.0,
+        "word": " through",
+        "probability": 0.9973546266555786
+      },
+      {
+        "start": 240.0,
+        "end": 240.3,
+        "word": " native",
+        "probability": 0.9859159588813782
+      },
+      {
+        "start": 240.3,
+        "end": 240.7,
+        "word": " execution",
+        "probability": 0.9950860142707825
+      },
+      {
+        "start": 240.7,
+        "end": 241.28,
+        "word": " tests.",
+        "probability": 0.9960229396820068
+      },
+      {
+        "start": 242.12,
+        "end": 242.34,
+        "word": " These",
+        "probability": 0.9976624250411987
+      },
+      {
+        "start": 242.34,
+        "end": 242.66,
+        "word": " tests",
+        "probability": 0.9938369393348694
+      },
+      {
+        "start": 242.66,
+        "end": 243.12,
+        "word": " verify",
+        "probability": 0.9345008134841919
+      },
+      {
+        "start": 243.12,
+        "end": 243.86,
+        "word": " software",
+        "probability": 0.9950213432312012
+      },
+      {
+        "start": 243.86,
+        "end": 244.36,
+        "word": " behaviour,",
+        "probability": 0.3342588543891907
+      },
+      {
+        "start": 244.94,
+        "end": 245.18,
+        "word": " although",
+        "probability": 0.9961282014846802
+      },
+      {
+        "start": 245.18,
+        "end": 245.58,
+        "word": " professional",
+        "probability": 0.995445966720581
+      }
+    ]
+  },
+  {
+    "start": 245.58,
+    "end": 250.7,
+    "text": "validation of aesthetic recommendations remains a separate requirement. In conclusion,",
+    "words": [
+      {
+        "start": 245.58,
+        "end": 246.46,
+        "word": " validation",
+        "probability": 0.0777105912566185
+      },
+      {
+        "start": 246.46,
+        "end": 246.6,
+        "word": " of",
+        "probability": 0.991333544254303
+      },
+      {
+        "start": 246.6,
+        "end": 246.78,
+        "word": " aesthetic",
+        "probability": 0.9442823529243469
+      },
+      {
+        "start": 246.78,
+        "end": 247.52,
+        "word": " recommendations",
+        "probability": 0.9930249452590942
+      },
+      {
+        "start": 247.52,
+        "end": 248.24,
+        "word": " remains",
+        "probability": 0.9681711792945862
+      },
+      {
+        "start": 248.24,
+        "end": 248.5,
+        "word": " a",
+        "probability": 0.9984285235404968
+      },
+      {
+        "start": 248.5,
+        "end": 248.86,
+        "word": " separate",
+        "probability": 0.998214602470398
+      },
+      {
+        "start": 248.86,
+        "end": 249.5,
+        "word": " requirement.",
+        "probability": 0.9993465542793274
+      },
+      {
+        "start": 250.22,
+        "end": 250.3,
+        "word": " In",
+        "probability": 0.994827926158905
+      },
+      {
+        "start": 250.3,
+        "end": 250.7,
+        "word": " conclusion,",
+        "probability": 0.9989136457443237
+      }
+    ]
+  },
+  {
+    "start": 251.36,
+    "end": 256.74,
+    "text": "color-in-place demonstrates how a classical expert system can support interior design",
+    "words": [
+      {
+        "start": 251.36,
+        "end": 251.72,
+        "word": " color",
+        "probability": 0.2156844586133957
+      },
+      {
+        "start": 251.72,
+        "end": 251.92,
+        "word": "-in",
+        "probability": 0.5184388346970081
+      },
+      {
+        "start": 251.92,
+        "end": 252.22,
+        "word": "-place",
+        "probability": 0.9917478859424591
+      },
+      {
+        "start": 252.22,
+        "end": 252.6,
+        "word": " demonstrates",
+        "probability": 0.9948663711547852
+      },
+      {
+        "start": 252.6,
+        "end": 253.3,
+        "word": " how",
+        "probability": 0.9986286163330078
+      },
+      {
+        "start": 253.3,
+        "end": 253.4,
+        "word": " a",
+        "probability": 0.9989665746688843
+      },
+      {
+        "start": 253.4,
+        "end": 253.86,
+        "word": " classical",
+        "probability": 0.9809699058532715
+      },
+      {
+        "start": 253.86,
+        "end": 254.24,
+        "word": " expert",
+        "probability": 0.963591456413269
+      },
+      {
+        "start": 254.24,
+        "end": 255.06,
+        "word": " system",
+        "probability": 0.9969508647918701
+      },
+      {
+        "start": 255.06,
+        "end": 255.28,
+        "word": " can",
+        "probability": 0.9985983967781067
+      },
+      {
+        "start": 255.28,
+        "end": 255.64,
+        "word": " support",
+        "probability": 0.9992778897285461
+      },
+      {
+        "start": 255.64,
+        "end": 256.3,
+        "word": " interior",
+        "probability": 0.9912325739860535
+      },
+      {
+        "start": 256.3,
+        "end": 256.74,
+        "word": " design",
+        "probability": 0.9333531856536865
+      }
+    ]
+  },
+  {
+    "start": 256.74,
+    "end": 263.54,
+    "text": "decisions through specialized knowledge, forward chaining, dynamic questioning, conflict resolution,",
+    "words": [
+      {
+        "start": 256.74,
+        "end": 257.18,
+        "word": " decisions",
+        "probability": 0.9976975321769714
+      },
+      {
+        "start": 257.18,
+        "end": 257.72,
+        "word": " through",
+        "probability": 0.994063675403595
+      },
+      {
+        "start": 257.72,
+        "end": 258.12,
+        "word": " specialized",
+        "probability": 0.8930566310882568
+      },
+      {
+        "start": 258.12,
+        "end": 258.9,
+        "word": " knowledge,",
+        "probability": 0.9991154074668884
+      },
+      {
+        "start": 259.3,
+        "end": 259.86,
+        "word": " forward",
+        "probability": 0.9913669228553772
+      },
+      {
+        "start": 259.86,
+        "end": 260.44,
+        "word": " chaining,",
+        "probability": 0.9000356793403625
+      },
+      {
+        "start": 260.98,
+        "end": 261.38,
+        "word": " dynamic",
+        "probability": 0.9975857734680176
+      },
+      {
+        "start": 261.38,
+        "end": 262.04,
+        "word": " questioning,",
+        "probability": 0.9968281388282776
+      },
+      {
+        "start": 262.68,
+        "end": 263.14,
+        "word": " conflict",
+        "probability": 0.9967104196548462
+      },
+      {
+        "start": 263.14,
+        "end": 263.54,
+        "word": " resolution,",
+        "probability": 0.9946921467781067
+      }
+    ]
+  },
+  {
+    "start": 264.42,
+    "end": 268.62,
+    "text": "alternative solutions, and explainable recommendations. Thank you.",
+    "words": [
+      {
+        "start": 264.42,
+        "end": 264.76,
+        "word": " alternative",
+        "probability": 0.9973948001861572
+      },
+      {
+        "start": 264.76,
+        "end": 265.32,
+        "word": " solutions,",
+        "probability": 0.998598039150238
+      },
+      {
+        "start": 266.06,
+        "end": 266.1,
+        "word": " and",
+        "probability": 0.9988402724266052
+      },
+      {
+        "start": 266.1,
+        "end": 266.72,
+        "word": " explainable",
+        "probability": 0.9908886551856995
+      },
+      {
+        "start": 266.72,
+        "end": 267.14,
+        "word": " recommendations.",
+        "probability": 0.9971829652786255
+      },
+      {
+        "start": 268.28,
+        "end": 268.38,
+        "word": " Thank",
+        "probability": 0.9952999353408813
+      },
+      {
+        "start": 268.38,
+        "end": 268.62,
+        "word": " you.",
+        "probability": 0.9888982176780701
+      }
+    ]
+  }
+]

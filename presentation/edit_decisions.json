@@ -1,0 +1,242 @@
+[
+  {
+    "start": 0,
+    "end": 19.4,
+    "asset": "slides/01_title.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 19.4,
+    "end": 36.2,
+    "asset": "slides/02_problem.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 36.2,
+    "end": 50.3,
+    "asset": "slides/03_conflict_problem.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 50.3,
+    "end": 64.8,
+    "asset": "slides/04_expert_system.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 64.8,
+    "end": 76.5,
+    "asset": "slides/05_clips.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 76.5,
+    "end": 86.1,
+    "asset": "slides/06_architecture.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 86.1,
+    "end": 94.2,
+    "asset": "slides/07_knowledge.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 94.2,
+    "end": 104.5,
+    "asset": "recordings/source_provenance_final.mp4",
+    "source_start": 0,
+    "source_duration": 9,
+    "callout": "TRACEABLE KNOWLEDGE  |  Sources remain evidence; coverage is partial"
+  },
+  {
+    "start": 104.5,
+    "end": 108.0,
+    "asset": "recordings/dashboard.mp4",
+    "source_start": 1,
+    "source_duration": 3.5,
+    "callout": "ACTUAL APPLICATION  |  Local Streamlit + native CLIPS"
+  },
+  {
+    "start": 108.0,
+    "end": 121.0,
+    "asset": "recordings/consultation.mp4",
+    "source_start": 3,
+    "source_duration": 17,
+    "callout": "DYNAMIC QUESTIONING  |  The next question follows the current facts"
+  },
+  {
+    "start": 121.0,
+    "end": 131.0,
+    "asset": "recordings/consultation.mp4",
+    "source_start": 19,
+    "source_duration": 13,
+    "callout": "LIVING ROOM  |  Limited daylight \u00b7 serene atmosphere \u00b7 tropical natural"
+  },
+  {
+    "start": 131.0,
+    "end": 138.0,
+    "asset": "slides/11_chain.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 138.0,
+    "end": 144.3,
+    "asset": "recordings/unknown_information.mp4",
+    "source_start": 2,
+    "source_duration": 7.5,
+    "callout": "INCOMPLETE INFORMATION  |  Skip now; revise the answer later"
+  },
+  {
+    "start": 144.3,
+    "end": 151.0,
+    "asset": "recordings/recommendations.mp4",
+    "source_start": 18,
+    "source_duration": 10,
+    "callout": "ALTERNATIVE SOLUTIONS  |  Three actual CLIPS selections \u00b7 provisional"
+  },
+  {
+    "start": 151.0,
+    "end": 159.0,
+    "asset": "recordings/palette_comparison_final.mp4",
+    "source_start": 2,
+    "source_duration": 12,
+    "callout": "COLOUR COMPOSITION + SURFACE ASSIGNMENT  |  Conceptual SVG previews"
+  },
+  {
+    "start": 159.0,
+    "end": 162.0,
+    "asset": "slides/09_palettes.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 162.0,
+    "end": 173.0,
+    "asset": "slides/10_gates.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 173.0,
+    "end": 177.0,
+    "asset": "recordings/conflict_resolution.mp4",
+    "source_start": -7,
+    "source_duration": 6,
+    "callout": "ESSENTIAL CONFLICT DEMO  |  Opposite essential spatial goals \u2192 no selection"
+  },
+  {
+    "start": 177.0,
+    "end": 188.5,
+    "asset": "recordings/dark_lighting_tradeoff.mp4",
+    "source_start": -14,
+    "source_duration": 13,
+    "callout": "LIGHTING + DRAMA  |  Fictional brief \u00b7 compare alternatives; verify samples"
+  },
+  {
+    "start": 188.5,
+    "end": 196.0,
+    "asset": "recordings/expert_explanation.mp4",
+    "source_start": 5,
+    "source_duration": 9,
+    "callout": "EXPLANATION FACILITY  |  Reasons, unresolved evidence and source links"
+  },
+  {
+    "start": 196.0,
+    "end": 202.3,
+    "asset": "slides/12_trace_terms.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 202.3,
+    "end": 207.0,
+    "asset": "recordings/inference_trace.mp4",
+    "source_start": 10,
+    "source_duration": 6,
+    "callout": "NATIVE CLIPS TRACE  |  Phase agenda and actual fired productions"
+  },
+  {
+    "start": 207.0,
+    "end": 212.0,
+    "asset": "recordings/live_trace.mp4",
+    "source_start": -14,
+    "source_duration": 12,
+    "callout": "OBSERVED INFERENCE  |  Current-consultation fact and firing evidence"
+  },
+  {
+    "start": 212.0,
+    "end": 216.0,
+    "asset": "recordings/knowledge_network.mp4",
+    "source_start": 3,
+    "source_duration": 4,
+    "callout": "KNOWLEDGE BASE VISUALIZER  |  Sources, rules and explicit coverage"
+  },
+  {
+    "start": 216.0,
+    "end": 221.0,
+    "asset": "recordings/knowledge_focus_final.mp4",
+    "source_start": 0,
+    "source_duration": 13,
+    "callout": "RULE NEIGHBOURHOOD  |  Focused inspection of real knowledge relationships"
+  },
+  {
+    "start": 221.0,
+    "end": 225.0,
+    "asset": "recordings/rule_details.mp4",
+    "source_start": 5,
+    "source_duration": 5,
+    "callout": "EXECUTABLE PRODUCTION  |  Actual IF conditions and THEN conclusion"
+  },
+  {
+    "start": 225.0,
+    "end": 230.0,
+    "asset": "slides/13_graphs.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 230.0,
+    "end": 242.0,
+    "asset": "slides/14_tests.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 242.0,
+    "end": 250.0,
+    "asset": "slides/14_tests.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  },
+  {
+    "start": 250.0,
+    "end": 269.133333,
+    "asset": "slides/15_end.png",
+    "source_start": 0,
+    "source_duration": null,
+    "callout": ""
+  }
+]

@@ -1,0 +1,43 @@
+[aist#0:0/pcm_s16le @ 0x5f3815abaa80] Guessed Channel Layout: mono
+Input #0, wav, from 'presentation/narration/colour_place_voiceover.wav':
+  Duration: 00:04:29.11, bitrate: 706 kb/s
+  Stream #0:0: Audio: pcm_s16le ([1][0][0][0] / 0x0001), 44100 Hz, mono, s16, 705 kb/s
+[Parsed_volumedetect_0 @ 0x5f3815abc140] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s16le (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf62.3.100
+  Stream #0:0: Audio: pcm_s16le, 44100 Hz, mono, s16, 705 kb/s
+    Metadata:
+      encoder         : Lavc62.11.100 pcm_s16le
+[silencedetect @ 0x70e810084700] silence_start: 10.877188
+[silencedetect @ 0x70e810084700] silence_end: 11.475057 | silence_duration: 0.597868
+[silencedetect @ 0x70e810084700] silence_start: 36.151361
+[silencedetect @ 0x70e810084700] silence_end: 36.630091 | silence_duration: 0.47873
+[silencedetect @ 0x70e810084700] silence_start: 50.225034
+[silencedetect @ 0x70e810084700] silence_end: 50.775646 | silence_duration: 0.550612
+[silencedetect @ 0x70e810084700] silence_start: 76.457098
+[silencedetect @ 0x70e810084700] silence_end: 77.015329 | silence_duration: 0.558231
+[silencedetect @ 0x70e810084700] silence_start: 94.000181
+[silencedetect @ 0x70e810084700] silence_end: 94.596644 | silence_duration: 0.596463
+[silencedetect @ 0x70e810084700] silence_start: 106.908186
+[silencedetect @ 0x70e810084700] silence_end: 107.576757 | silence_duration: 0.668571
+[silencedetect @ 0x70e810084700] silence_start: 161.867868
+[silencedetect @ 0x70e810084700] silence_end: 162.495828 | silence_duration: 0.627959
+[silencedetect @ 0x70e810084700] silence_start: 172.965601
+[silencedetect @ 0x70e810084700] silence_end: 173.53356 | silence_duration: 0.567959
+[silencedetect @ 0x70e810084700] silence_start: 229.898594
+[silencedetect @ 0x70e810084700] silence_end: 230.474014 | silence_duration: 0.57542
+[silencedetect @ 0x70e810084700] silence_start: 236.479252
+[silencedetect @ 0x70e810084700] silence_end: 237.131769 | silence_duration: 0.652517
+[silencedetect @ 0x70e810084700] silence_start: 259.128549
+[silencedetect @ 0x70e810084700] silence_end: 259.613333 | silence_duration: 0.484785
+[Parsed_volumedetect_0 @ 0x70e8100043c0] n_samples: 11867649
+[Parsed_volumedetect_0 @ 0x70e8100043c0] mean_volume: -15.7 dB
+[Parsed_volumedetect_0 @ 0x70e8100043c0] max_volume: -0.0 dB
+[Parsed_volumedetect_0 @ 0x70e8100043c0] histogram_0db: 6250
+[Parsed_volumedetect_0 @ 0x70e8100043c0] histogram_1db: 15471
+[out#0/null @ 0x5f3815abacc0] video:0KiB audio:23179KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:04:29.10 bitrate=N/A speed=5.19e+03x elapsed=0:00:00.05    

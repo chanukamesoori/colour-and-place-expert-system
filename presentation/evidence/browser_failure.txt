@@ -1,0 +1,124 @@
+Skip to main content
+Colour & Place
+THE INTERIOR COLOUR STUDIO
+
+YOUR WORKSPACE
+
+Dashboard
+
+Room Analysis
+
+Colour Recommendations
+
+Room Visualization
+
+Expert Explanation
+
+Knowledge Explorer
+
+Knowledge Base Visualizer
+
+CURRENT CONSULTATION
+
+A space waiting to take shape
+
+0 answers recorded · 0 sample records
+
+download
+
+Save consultation
+
+folder_open
+
+Open or reset a consultation
+
+Designed for Sri Lankan interiors. Runs locally with CLIPS; original knowledge sources stay traceable.
+
+Deploy
+A THOUGHTFUL APPROACH TO SRI LANKAN INTERIORS
+LOCAL & OFFLINE
+
+LIGHT. MATERIAL. A SENSE OF PLACE.
+
+A considered colour story,
+made for your space.
+
+Bring your room, your materials and your ideas. Explore colour alternatives with an expert system that makes its reasoning visible.
+
+arrow_forward
+
+Start New Consultation
+
+folder_open
+
+Continue Saved Consultation
+
+Conceptual illustration · no physical lighting simulation
+ILLUSTRATIVE COLOURS · YOUR RECOMMENDATIONS FOLLOW YOUR BRIEF
+FROM THE ROOM YOU HAVE TO A PALETTE YOU CAN EXPLAIN
+01
+Tell us about your space
+
+A contextual interview about light, materials and the way you live. Skip what you do not know.
+
+02
+Explore considered alternatives
+
+Compare surface colours and see the requirements each concept satisfies or leaves unresolved.
+
+03
+Understand every decision
+
+Follow the actual CLIPS rules, source references and checks needed before specification.
+
+A little colour inspiration
+arrow_outward
+
+Explore the library
+
+FROM THE ORIGINAL CATALOGUE
+Wada · 003
+Swatch 1
+#CCC298
+Swatch 2
+#9C4919
+
+B03-P003 · PDF p. 29 · uncalibrated scan colours, not room recommendations
+
+FROM THE ORIGINAL CATALOGUE
+Wada · 008
+Swatch 1
+#A55227
+Swatch 2
+#A19AC4
+
+B03-P008 · PDF p. 31 · uncalibrated scan colours, not room recommendations
+
+FROM THE ORIGINAL CATALOGUE
+Wada · 015
+Swatch 1
+#9E97C2
+Swatch 2
+#04707E
+
+B03-P015 · PDF p. 35 · uncalibrated scan colours, not room recommendations
+
+Design knowledge, made inspectable
+
+Catalogue palettes
+
+348
+
+CLIPS productions
+
+219
+
+Adopted policies
+
+20
+
+Source records
+
+346
+
+A classical, forward-chaining expert system. Knowledge coverage is partial and visible in the library. Screen previews are conceptual; actual materials and professional requirements need evidence.

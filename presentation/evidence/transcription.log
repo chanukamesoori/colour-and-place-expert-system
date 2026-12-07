@@ -1,0 +1,41 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+0.00-29.92  Hello everyone. This is Colour and Place, a classical expert system developed to assist interior designers in selecting suitable colour combinations for architectural spaces. The system is designed with particular attention to Sri Lankan interiors, tropical conditions and practical design requirements. Choosing interior colours involves much more than personal preference. Designers must consider natural and artificial lighting, room dimensions, ceiling height,
+29.92-37.44  existing materials, furniture, room function and the atmosphere expected by the client. These factors can
+37.44-43.78  conflict with one another. For example, a client may prefer dark luxury colours in a small room with
+43.78-49.72  limited daylight. A simple colour matching application cannot adequately reason about all these requirements.
+50.62-56.34  This is why we selected an expert system approach. Our application uses expert knowledge,
+56.34-63.22  production rules and an inference engine to analyse design conditions, resolve conflicts and recommend
+63.22-69.28  alternative solutions. We selected CLPS as our expert system shell because it supports knowledge
+69.28-76.04  representation, forward chaining, rule based reasoning, agenda management and conflict resolution.
+76.94-83.28  The application consists of three main components, a Streamlit user interface, a Python application
+83.28-89.58  layer and the CLPS inference engine. The knowledge base was developed using 12 architectural,
+90.24-96.16  colour theory, lighting and material reference sources. It includes knowledge about colour
+96.16-103.22  harmony, spatial perception, materials, lighting, accessibility and Sri Lankan architectural
+103.22-109.24  characteristics. Now, let's demonstrate the application. The consultation begins by identifying
+109.24-115.64  the room type and relevant design requirements. Unlike a fixed questionnaire, the expert system
+115.64-120.56  dynamically selects questions based on the available information and its reasoning requirements.
+121.42-125.74  For this demonstration, we are designing a living room with limited natural daylight,
+126.32-132.10  existing timber finishes and a preference for a relaxing tropical atmosphere. As information is
+132.10-138.42  provided, CLPS evaluates the relevant facts and activates applicable production rules. When
+138.42-143.72  information is missing, the system can ask additional questions or explicitly retain uncertainty.
+144.64-149.46  The system then generates alternative colour arrangements and evaluates them against the
+149.46-155.08  client's requirements. Here, we can compare recommended pallets, inspect their colour
+155.08-161.08  combinations and view conceptual room visualisations. These recommendations are not selected
+161.08-167.52  randomly. The inference engine considers relevant design requirements, evaluates competing alternatives,
+168.18-172.58  and prevents essential constraints from being overridden by aesthetic preferences.
+173.48-179.30  One important characteristic is conflict resolution. For example, when a desired dark
+179.30-184.46  pallet conflicts with a room's lighting or spatial objectives, the system can evaluate
+184.46-190.40  alternative arrangements while preserving important client requirements. Another characteristic is
+190.40-196.46  explainability. The system provides reasons for its recommendations, identifies applicable rules,
+196.74-201.80  and distinguishes supported conclusions from information requiring further verification.
+202.80-207.70  We can also inspect the reasoning trace to observe how facts lead to intermediate conclusions,
+208.54-214.60  candidate evaluations, and final recommendations. The knowledge-based visualizer provides another
+214.60-220.24  important feature. It displays the relationships between knowledge sources, rule families,
+220.88-226.62  executable production rules, and derived conclusions. This helps demonstrate the separation
+226.62-232.20  between domain knowledge and problem-solving knowledge. The system was tested using automated
+232.20-239.02  regression tests and 34 original acceptance scenarios. Its clips inference rules were also
+239.02-245.58  exercised through native execution tests. These tests verify software behaviour, although professional
+245.58-250.70  validation of aesthetic recommendations remains a separate requirement. In conclusion,
+251.36-256.74  color-in-place demonstrates how a classical expert system can support interior design
+256.74-263.54  decisions through specialized knowledge, forward chaining, dynamic questioning, conflict resolution,
+264.42-268.62  alternative solutions, and explainable recommendations. Thank you.
