@@ -4,6 +4,13 @@ A working offline Streamlit and CLI prototype for single-room interior colour se
 
 The original 346 source records, 240 families, 348 scanned palettes, 26 mood profiles, 20 policies and 34 acceptance specifications remain intact. There are now **219 compiled application productions**, including **79 advisory rules**; all are exercised by the production-firing audit. The latest increment repairs assurance and evidence persistence, adds native context/requirement/strategy chains, enforces essential and retained-surface requirements, introduces functional-task ranking, and expands bounded role proposals to 6,531 default schedules. This is partial knowledge implementation, not professional validation.
 
+
+## 🎬 Project Demonstration
+
+Watch the Colour & Place Expert System demonstration.
+
+[▶️ Watch Demo Video](https://youtu.be/Z1DUnokLNhA)
+
 ## Run locally (Python 3.11)
 
 ```bash
